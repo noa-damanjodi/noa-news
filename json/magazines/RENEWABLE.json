@@ -2,6 +2,22 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Eco Wave Power to explore potential wave energy expansion in Africa",
+      "category": "RENEWABLE",
+      "date": "2026-11-30T21:34:35+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/eco-wave-power-to-explore-potential-wave-energy-expansion-in-africa/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Minesto eyes shallow-water sites, high-speed tidal flows for new Dragon deployments",
+      "category": "RENEWABLE",
+      "date": "2026-11-30T19:17:00+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/minesto-eyes-shallow-water-sites-high-speed-tidal-flows-for-new-dragon-deployments/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Feds back $4B project to connect eastern and western electricity grids",
       "category": "RENEWABLE",
       "date": "2026-11-26T09:00:00+00:00",
@@ -4602,5 +4618,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-11-30T06:46:15.501842+00:00"
+  "last_updated_utc": "2026-12-01T01:19:04.168293+00:00"
 }

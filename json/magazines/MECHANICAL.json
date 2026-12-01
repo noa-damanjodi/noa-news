@@ -2,6 +2,62 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Engineering multi-part systems at scale",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T18:45:12+00:00",
+      "url": "https://www.engineering.com/engineering-multi-part-systems-at-scale/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Ati Robotics uses cloud simulation to validate Sherpa AMR",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T15:33:26+00:00",
+      "url": "https://www.engineering.com/ati-robotics-uses-cloud-simulation-to-validate-sherpa-amr/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "ENCY 3.3 adds GPU simulation, nesting and threading updates",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T11:20:24+00:00",
+      "url": "https://www.engineering.com/ency-3-3-adds-gpu-simulation-nesting-and-threading-updates/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "SimScale advances agentic engineering with NVIDIA technology",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T11:10:04+00:00",
+      "url": "https://www.engineering.com/simscale-advances-agentic-engineering-with-nvidia-technology/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Windhoff replaces legacy system with CONTACT Elements PLM",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T11:00:01+00:00",
+      "url": "https://www.engineering.com/windhoff-replaces-legacy-system-with-contact-elements-plm/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "AKM adopts Siemens software to reduce semiconductor test costs",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T10:52:53+00:00",
+      "url": "https://www.engineering.com/akm-adopts-siemens-software-to-reduce-semiconductor-test-costs/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser offers Lantronix Open-M 720G and 520G modules",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T10:39:07+00:00",
+      "url": "https://www.engineering.com/mouser-offers-lantronix-open-m-720g-and-520g-modules/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Invisibl Cloud awarded for best use of HPC/AI in the cloud in 2026",
       "category": "MECHANICAL",
       "date": "2026-11-25T20:40:26+00:00",
@@ -16586,5 +16642,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-11-30T06:46:15.501842+00:00"
+  "last_updated_utc": "2026-12-01T01:19:04.168293+00:00"
 }

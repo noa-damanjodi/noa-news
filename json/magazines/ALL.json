@@ -2,6 +2,150 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Eco Wave Power to explore potential wave energy expansion in Africa",
+      "category": "RENEWABLE",
+      "date": "2026-11-30T21:34:35+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/eco-wave-power-to-explore-potential-wave-energy-expansion-in-africa/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "As AMA voices support for limiting silica in engineered stone, OSHA questions California’s proposed ban",
+      "category": "SAFETY",
+      "date": "2026-11-30T20:54:07+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/as-ama-voices-support-for-limiting-silica-in-engineered-stone-osha-questions-californias-proposed-ban/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Survey of state DOTs yields data on worker PPE use, challenges",
+      "category": "SAFETY",
+      "date": "2026-11-30T20:37:53+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/survey-of-state-dots-yields-data-on-worker-ppe-use-challenges/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "NSC report: Worker buy-in to new AI a matter of TRUST",
+      "category": "SAFETY",
+      "date": "2026-11-30T19:28:22+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/nsc-report-worker-buy-in-to-new-ai-a-matter-of-trust/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Minesto eyes shallow-water sites, high-speed tidal flows for new Dragon deployments",
+      "category": "RENEWABLE",
+      "date": "2026-11-30T19:17:00+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/minesto-eyes-shallow-water-sites-high-speed-tidal-flows-for-new-dragon-deployments/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Engineering multi-part systems at scale",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T18:45:12+00:00",
+      "url": "https://www.engineering.com/engineering-multi-part-systems-at-scale/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Ati Robotics uses cloud simulation to validate Sherpa AMR",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T15:33:26+00:00",
+      "url": "https://www.engineering.com/ati-robotics-uses-cloud-simulation-to-validate-sherpa-amr/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Lindian completes mechanical works at Kangankunde beneficiation plant",
+      "category": "INDUSTRY",
+      "date": "2026-11-30T12:29:56+00:00",
+      "url": "https://www.mining-technology.com/news/lindian-completes-mechanical-works-kangankunde-plant/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Riversgold signs agreement to supply gold ore to Forrestania",
+      "category": "INDUSTRY",
+      "date": "2026-11-30T12:29:48+00:00",
+      "url": "https://www.mining-technology.com/news/riversgold-to-supply-gold-ore-forrestania/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "ENCY 3.3 adds GPU simulation, nesting and threading updates",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T11:20:24+00:00",
+      "url": "https://www.engineering.com/ency-3-3-adds-gpu-simulation-nesting-and-threading-updates/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "SimScale advances agentic engineering with NVIDIA technology",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T11:10:04+00:00",
+      "url": "https://www.engineering.com/simscale-advances-agentic-engineering-with-nvidia-technology/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Windhoff replaces legacy system with CONTACT Elements PLM",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T11:00:01+00:00",
+      "url": "https://www.engineering.com/windhoff-replaces-legacy-system-with-contact-elements-plm/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "AKM adopts Siemens software to reduce semiconductor test costs",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T10:52:53+00:00",
+      "url": "https://www.engineering.com/akm-adopts-siemens-software-to-reduce-semiconductor-test-costs/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser offers Lantronix Open-M 720G and 520G modules",
+      "category": "MECHANICAL",
+      "date": "2026-11-30T10:39:07+00:00",
+      "url": "https://www.engineering.com/mouser-offers-lantronix-open-m-720g-and-520g-modules/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Axion Minerals concludes phase 1 exploration at Cranberry Creek",
+      "category": "INDUSTRY",
+      "date": "2026-11-30T10:25:26+00:00",
+      "url": "https://www.mining-technology.com/news/axion-phase-1-exploration-cranberry-creek/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Element 29 secures three-year access at Flor de Cobre, Perú",
+      "category": "INDUSTRY",
+      "date": "2026-11-30T08:05:27+00:00",
+      "url": "https://www.mining-technology.com/news/element-29-three-year-access-flor-de-cobre/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Queensland grants 25-year lease for Lake Vermont extension",
+      "category": "INDUSTRY",
+      "date": "2026-11-30T08:05:18+00:00",
+      "url": "https://www.mining-technology.com/news/queensland-25-year-lease-lake-vermont-extension/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Critical minerals processing: can alternative supply chains compete with China?",
+      "category": "INDUSTRY",
+      "date": "2026-11-30T07:00:00+00:00",
+      "url": "https://www.mining-technology.com/analysis/critical-minerals-processing-can-alternative-supply-chains-compete-with-china/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Prevent frozen pipes this winter",
       "category": "SAFETY",
       "date": "2026-11-29T08:00:51+00:00",
@@ -58338,5 +58482,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-11-30T06:46:15.501842+00:00"
+  "last_updated_utc": "2026-12-01T01:19:04.168293+00:00"
 }
