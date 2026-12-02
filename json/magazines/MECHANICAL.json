@@ -2,6 +2,78 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Humanoid Robots Expand in Semiconductor Manufacturing",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T22:23:14+00:00",
+      "url": "https://www.engineering.com/humanoid-robots-expand-in-semiconductor-manufacturing/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "PTC updates Windchill, Codebeamer, Arena and Orbit",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T14:44:55+00:00",
+      "url": "https://www.engineering.com/ptc-updates-windchill-codebeamer-arena-and-orbit/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "PTC adds AI tools to Creo and Onshape workflows",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T14:09:04+00:00",
+      "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens adds 600 A DC contactor for grid applications",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T13:55:06+00:00",
+      "url": "https://www.engineering.com/siemens-adds-600-a-dc-contactor-for-grid-applications/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "3D Systems secures $9 million aerospace 3D printing order",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:45:47+00:00",
+      "url": "https://www.engineering.com/3d-systems-secures-9-million-aerospace-3d-printing-order/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Deloitte and AWS expand collaboration to advance enterprise AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:38:52+00:00",
+      "url": "https://www.engineering.com/deloitte-and-aws-expand-collaboration-to-advance-enterprise-ai/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser adds Nexperia 650V GANC050 GaN FETs",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:23:44+00:00",
+      "url": "https://www.engineering.com/mouser-adds-nexperia-650v-ganc050-gan-fets/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser signs global distribution agreement with Schaltbau",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:11:00+00:00",
+      "url": "https://www.engineering.com/mouser-signs-global-distribution-agreement-with-schaltbau/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Design Validation Starts Long Before the Final Prototype",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:00:00+00:00",
+      "url": "https://www.engineering.com/design-validation-starts-long-before-the-final-prototype/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Engineering multi-part systems at scale",
       "category": "MECHANICAL",
       "date": "2026-11-30T18:45:12+00:00",
@@ -16642,5 +16714,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-01T01:19:04.168293+00:00"
+  "last_updated_utc": "2026-12-02T01:29:21.694611+00:00"
 }

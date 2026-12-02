@@ -2,6 +2,174 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Humanoid Robots Expand in Semiconductor Manufacturing",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T22:23:14+00:00",
+      "url": "https://www.engineering.com/humanoid-robots-expand-in-semiconductor-manufacturing/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Ontario investing nearly $2 million to help manufacturers adopt new technologies",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-01T19:47:15+00:00",
+      "url": "https://www.automationmag.com/ontario-investing-nearly-2-million-to-help-manufacturers-adopt-new-technologies/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Budget 2026: Reinforcement, not revolution",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-01T19:03:27+00:00",
+      "url": "https://www.automationmag.com/budget-2026-reinforcement-not-revolution/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Chemical Safety Board renews call for remote isolation of process equipment",
+      "category": "SAFETY",
+      "date": "2026-12-01T19:02:59+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/chemical-safety-board-renews-call-for-remote-isolation-of-process-equipment/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "New webinar from OSHA will address holiday safety",
+      "category": "SAFETY",
+      "date": "2026-12-01T18:58:43+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/new-webinar-from-osha-will-address-holiday-safety/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Shift work disorder: New guidelines aimed at managing the condition",
+      "category": "SAFETY",
+      "date": "2026-12-01T18:55:00+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/shift-work-disorder-new-guidelines-aimed-at-managing-the-condition/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Manufacturing sector production fell again in November: S&P Global",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-01T15:32:35+00:00",
+      "url": "https://www.automationmag.com/manufacturing-sector-production-fell-again-in-november-sp-global/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "PTC updates Windchill, Codebeamer, Arena and Orbit",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T14:44:55+00:00",
+      "url": "https://www.engineering.com/ptc-updates-windchill-codebeamer-arena-and-orbit/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "PTC adds AI tools to Creo and Onshape workflows",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T14:09:04+00:00",
+      "url": "https://www.engineering.com/ptc-adds-ai-tools-to-creo-and-onshape-workflows/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens adds 600 A DC contactor for grid applications",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T13:55:06+00:00",
+      "url": "https://www.engineering.com/siemens-adds-600-a-dc-contactor-for-grid-applications/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "St George to supply Araxá rare earths carbonate to Phoenix Tailings",
+      "category": "INDUSTRY",
+      "date": "2026-12-01T12:20:34+00:00",
+      "url": "https://www.mining-technology.com/news/st-george-supply-araxa-rare-earths-phoenix/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Thor signs mining convention and approves FID on Douta gold project",
+      "category": "INDUSTRY",
+      "date": "2026-12-01T12:16:43+00:00",
+      "url": "https://www.mining-technology.com/news/thor-mining-convention-fid-douta-project/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Pan American Silver to sell non-core assets for up to $300m",
+      "category": "INDUSTRY",
+      "date": "2026-12-01T09:55:23+00:00",
+      "url": "https://www.mining-technology.com/news/pan-american-to-sell-non-core-assets-300m/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "3D Systems secures $9 million aerospace 3D printing order",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:45:47+00:00",
+      "url": "https://www.engineering.com/3d-systems-secures-9-million-aerospace-3d-printing-order/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Deloitte and AWS expand collaboration to advance enterprise AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:38:52+00:00",
+      "url": "https://www.engineering.com/deloitte-and-aws-expand-collaboration-to-advance-enterprise-ai/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser adds Nexperia 650V GANC050 GaN FETs",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:23:44+00:00",
+      "url": "https://www.engineering.com/mouser-adds-nexperia-650v-ganc050-gan-fets/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser signs global distribution agreement with Schaltbau",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:11:00+00:00",
+      "url": "https://www.engineering.com/mouser-signs-global-distribution-agreement-with-schaltbau/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Design Validation Starts Long Before the Final Prototype",
+      "category": "MECHANICAL",
+      "date": "2026-12-01T08:00:00+00:00",
+      "url": "https://www.engineering.com/design-validation-starts-long-before-the-final-prototype/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mali approves large-scale mining permit for Roscan’s Kandiolé project",
+      "category": "INDUSTRY",
+      "date": "2026-12-01T07:33:58+00:00",
+      "url": "https://www.mining-technology.com/news/mali-mining-permit-roscans-kandiole-project/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Majestic Gold to buy 25% stake in Tuvatu project in Fiji",
+      "category": "INDUSTRY",
+      "date": "2026-12-01T07:31:08+00:00",
+      "url": "https://www.mining-technology.com/news/majestic-gold-to-buy-stake-tuvatu-project-fiji/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Bridging the operational gap between exploration and production",
+      "category": "INDUSTRY",
+      "date": "2026-11-30T23:01:00+00:00",
+      "url": "https://www.mining-technology.com/analysis/bridging-the-operational-gap-between-exploration-and-production/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Eco Wave Power to explore potential wave energy expansion in Africa",
       "category": "RENEWABLE",
       "date": "2026-11-30T21:34:35+00:00",
@@ -47,6 +215,22 @@
       "date": "2026-11-30T18:45:12+00:00",
       "url": "https://www.engineering.com/engineering-multi-part-systems-at-scale/",
       "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Government of Canada investing $52 million in Ottawa businesses",
+      "category": "INSTRUMENTATION",
+      "date": "2026-11-30T17:45:52+00:00",
+      "url": "https://www.automationmag.com/government-of-canada-investing-52-million-in-ottawa-businesses/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Ontario unveils its AI Industrial Strategy and Data Centre Playbook",
+      "category": "INSTRUMENTATION",
+      "date": "2026-11-30T15:36:58+00:00",
+      "url": "https://www.automationmag.com/ontario-unveils-its-ai-industrial-strategy-and-data-centre-playbook/",
+      "source": "Manufacturing AUTOMATION",
       "type": "magazine"
     },
     {
@@ -534,6 +718,14 @@
       "category": "INSTRUMENTATION",
       "date": "2026-11-24T15:39:04+00:00",
       "url": "https://www.automationmag.com/site-visit-automation-in-motion/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Site visit: Automation in motion with igus",
+      "category": "INSTRUMENTATION",
+      "date": "2026-11-24T15:39:04+00:00",
+      "url": "https://www.automationmag.com/site-visit-automation-in-motion-with-igus/",
       "source": "Manufacturing AUTOMATION",
       "type": "magazine"
     },
@@ -58482,5 +58674,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-01T01:19:04.168293+00:00"
+  "last_updated_utc": "2026-12-02T01:29:21.694611+00:00"
 }
