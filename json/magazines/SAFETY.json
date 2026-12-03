@@ -2,6 +2,30 @@
   "category": "SAFETY",
   "items": [
     {
+      "title": "Injured federal workers may soon have more choices for medical care",
+      "category": "SAFETY",
+      "date": "2026-12-02T17:38:25+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/injured-federal-workers-may-soon-have-more-choices-for-medical-care/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "New York state deploying more speed cameras in construction work zones",
+      "category": "SAFETY",
+      "date": "2026-12-02T17:18:43+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/new-york-state-deploying-more-speed-cameras-in-construction-work-zones/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "NIOSH creates webpage on correctional worker safety",
+      "category": "SAFETY",
+      "date": "2026-12-02T15:49:04+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/niosh-creates-webpage-on-correctional-worker-safety/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Chemical Safety Board renews call for remote isolation of process equipment",
       "category": "SAFETY",
       "date": "2026-12-01T19:02:59+00:00",
@@ -6338,5 +6362,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-02T01:29:21.694611+00:00"
+  "last_updated_utc": "2026-12-03T06:29:03.547074+00:00"
 }

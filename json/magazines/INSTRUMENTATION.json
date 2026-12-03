@@ -2,6 +2,22 @@
   "category": "INSTRUMENTATION",
   "items": [
     {
+      "title": "OMRON Robotics announces start of orders for new LD Series AMRs",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-02T17:40:34+00:00",
+      "url": "https://www.automationmag.com/omron-robotics-announces-start-of-orders-for-new-ld-series-amrs/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "binder M5 now field wireable",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-02T17:34:28+00:00",
+      "url": "https://www.automationmag.com/binder-m5-now-field-wireable/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
       "title": "Ontario investing nearly $2 million to help manufacturers adopt new technologies",
       "category": "INSTRUMENTATION",
       "date": "2026-12-01T19:47:15+00:00",
@@ -3586,5 +3602,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-02T01:29:21.694611+00:00"
+  "last_updated_utc": "2026-12-03T06:29:03.547074+00:00"
 }

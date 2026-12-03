@@ -2,6 +2,22 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Do data centers drive up energy prices? Well, it depends",
+      "category": "RENEWABLE",
+      "date": "2026-12-02T19:53:31+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "BAAJA passes in the House; landmark federal permitting reform bill heads to the President’s desk",
+      "category": "RENEWABLE",
+      "date": "2026-12-02T17:07:46+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/baaja-passes-in-the-house-landmark-federal-permitting-reform-bill-heads-to-the-presidents-desk/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Eco Wave Power to explore potential wave energy expansion in Africa",
       "category": "RENEWABLE",
       "date": "2026-11-30T21:34:35+00:00",
@@ -4618,5 +4634,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-02T01:29:21.694611+00:00"
+  "last_updated_utc": "2026-12-03T06:29:03.547074+00:00"
 }

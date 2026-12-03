@@ -2,10 +2,50 @@
   "category": "ELECTRICAL",
   "items": [
     {
+      "title": "TRMS Digital Multimeter Model KM-2257",
+      "category": "ELECTRICAL",
+      "date": "2026-10-25T04:54:14+00:00",
+      "url": "https://www.electricalindia.in/trms-digital-multimeter-model-km-2257/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Industrial Energy Efficiency Starts Where Electricity Becomes Motion",
+      "category": "ELECTRICAL",
+      "date": "2026-10-25T04:50:24+00:00",
+      "url": "https://www.electricalindia.in/industrial-energy-efficiency-starts-where-electricity-becomes-motion/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Static Stabilizers in India: Why the Move Away from Oil-Cooled Servo Units has Begun",
+      "category": "ELECTRICAL",
+      "date": "2026-10-25T04:44:39+00:00",
+      "url": "https://www.electricalindia.in/static-stabilizers-in-india-why-the-move-away-from-oil-cooled-servo-units-has-begun/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Industry: Electrical & Energy Efficiency",
       "category": "ELECTRICAL",
       "date": "2026-10-22T04:52:29+00:00",
       "url": "https://www.electricalindia.in/industry-electrical-energy-efficiency/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Kusam-Meco Intrinsically Safe Two-in-one, Ring Laser  Infrared Thermometer Model IRL 8 EX",
+      "category": "ELECTRICAL",
+      "date": "2026-10-22T04:41:23+00:00",
+      "url": "https://www.electricalindia.in/kusam-meco-intrinsically-safe-two-in-one-ring-laser-infrared-thermometer-model-irl-8-ex/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "CPX 200 – One Device. Infinite Possibilities",
+      "category": "ELECTRICAL",
+      "date": "2026-10-22T04:32:52+00:00",
+      "url": "https://www.electricalindia.in/cpx-200-one-device-infinite-possibilities-2/",
       "source": "Electrical India Magazine",
       "type": "magazine"
     },
@@ -30,6 +70,22 @@
       "category": "ELECTRICAL",
       "date": "2026-10-20T02:32:42+00:00",
       "url": "https://www.electricalindia.in/medium-and-low-voltage-switchgear/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Smart Starts, Smooth Runs",
+      "category": "ELECTRICAL",
+      "date": "2026-10-20T02:12:18+00:00",
+      "url": "https://www.electricalindia.in/smart-starts-smooth-runs/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "GRID-AWARE SMART EV CHARGING",
+      "category": "ELECTRICAL",
+      "date": "2026-10-20T00:24:10+00:00",
+      "url": "https://www.electricalindia.in/grid-aware-smart-ev-charging/",
       "source": "Electrical India Magazine",
       "type": "magazine"
     },
@@ -3002,5 +3058,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-02T01:29:21.694611+00:00"
+  "last_updated_utc": "2026-12-03T06:29:03.547074+00:00"
 }

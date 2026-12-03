@@ -2,6 +2,158 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Do data centers drive up energy prices? Well, it depends",
+      "category": "RENEWABLE",
+      "date": "2026-12-02T19:53:31+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/smart-grids/do-data-centers-drive-up-energy-prices-well-it-depends/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "OMRON Robotics announces start of orders for new LD Series AMRs",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-02T17:40:34+00:00",
+      "url": "https://www.automationmag.com/omron-robotics-announces-start-of-orders-for-new-ld-series-amrs/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Injured federal workers may soon have more choices for medical care",
+      "category": "SAFETY",
+      "date": "2026-12-02T17:38:25+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/injured-federal-workers-may-soon-have-more-choices-for-medical-care/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "binder M5 now field wireable",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-02T17:34:28+00:00",
+      "url": "https://www.automationmag.com/binder-m5-now-field-wireable/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "New York state deploying more speed cameras in construction work zones",
+      "category": "SAFETY",
+      "date": "2026-12-02T17:18:43+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/new-york-state-deploying-more-speed-cameras-in-construction-work-zones/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "BAAJA passes in the House; landmark federal permitting reform bill heads to the President’s desk",
+      "category": "RENEWABLE",
+      "date": "2026-12-02T17:07:46+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/baaja-passes-in-the-house-landmark-federal-permitting-reform-bill-heads-to-the-presidents-desk/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "PTC adds AI capabilities to ServiceMax and Servigistics",
+      "category": "MECHANICAL",
+      "date": "2026-12-02T15:55:21+00:00",
+      "url": "https://www.engineering.com/ptc-adds-ai-capabilities-to-servicemax-and-servigistics/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "NIOSH creates webpage on correctional worker safety",
+      "category": "SAFETY",
+      "date": "2026-12-02T15:49:04+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/niosh-creates-webpage-on-correctional-worker-safety/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "NOVAGOLD acquires full ownership of Donlin Gold project in Alaska",
+      "category": "INDUSTRY",
+      "date": "2026-12-02T12:47:07+00:00",
+      "url": "https://www.mining-technology.com/news/novagold-acquires-full-ownership-donlin-gold/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Generation Mining secures $911m for Marathon project in Ontario",
+      "category": "INDUSTRY",
+      "date": "2026-12-02T12:46:57+00:00",
+      "url": "https://www.mining-technology.com/news/generation-mining-911m-marathon-project-ontario/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Dangote Group to invest $15bn in African copper and bauxite mining",
+      "category": "INDUSTRY",
+      "date": "2026-12-02T10:27:53+00:00",
+      "url": "https://www.mining-technology.com/news/dangote-to-invest-15bn-african-copper-bauxite/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "AWS previews high-frequency Graviton5 EC2 instances",
+      "category": "MECHANICAL",
+      "date": "2026-12-02T09:07:55+00:00",
+      "url": "https://www.engineering.com/aws-previews-high-frequency-graviton5-ec2-instances/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Hexagon named positioning technology partner for Ocean Race 2027",
+      "category": "MECHANICAL",
+      "date": "2026-12-02T08:48:06+00:00",
+      "url": "https://www.engineering.com/hexagon-named-positioning-technology-partner-for-ocean-race-2027/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "DigiKey rises to No. 160 on Forbes private companies list",
+      "category": "MECHANICAL",
+      "date": "2026-12-02T08:41:38+00:00",
+      "url": "https://www.engineering.com/digikey-rises-to-no-160-on-forbes-private-companies-list/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Manning signs option for two Newfoundland gold-antimony projects",
+      "category": "INDUSTRY",
+      "date": "2026-12-02T07:54:57+00:00",
+      "url": "https://www.mining-technology.com/news/manning-signs-option-newfoundland-gold-antimony/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Kodiak reports shallow mineralisation at MPD’s West deposit",
+      "category": "INDUSTRY",
+      "date": "2026-12-02T07:54:45+00:00",
+      "url": "https://www.mining-technology.com/news/kodiak-shallow-mineralisation-mpds-west/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Accenture and Volkswagen to transform IAV with AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-02T06:28:47+00:00",
+      "url": "https://www.engineering.com/accenture-and-volkswagen-to-transform-iav-with-ai/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Synopsys and NVIDIA expand AI engineering at GTC D.C.",
+      "category": "MECHANICAL",
+      "date": "2026-12-02T05:48:41+00:00",
+      "url": "https://www.engineering.com/synopsys-and-nvidia-expand-ai-engineering-at-gtc-d-c/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "binder expands M5 portfolio with field-wireable cable connectors",
+      "category": "MECHANICAL",
+      "date": "2026-12-02T05:19:03+00:00",
+      "url": "https://www.engineering.com/binder-expands-m5-portfolio-with-field-wireable-cable-connectors/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Humanoid Robots Expand in Semiconductor Manufacturing",
       "category": "MECHANICAL",
       "date": "2026-12-01T22:23:14+00:00",
@@ -4506,6 +4658,30 @@
       "type": "magazine"
     },
     {
+      "title": "TRMS Digital Multimeter Model KM-2257",
+      "category": "ELECTRICAL",
+      "date": "2026-10-25T04:54:14+00:00",
+      "url": "https://www.electricalindia.in/trms-digital-multimeter-model-km-2257/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Industrial Energy Efficiency Starts Where Electricity Becomes Motion",
+      "category": "ELECTRICAL",
+      "date": "2026-10-25T04:50:24+00:00",
+      "url": "https://www.electricalindia.in/industrial-energy-efficiency-starts-where-electricity-becomes-motion/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Static Stabilizers in India: Why the Move Away from Oil-Cooled Servo Units has Begun",
+      "category": "ELECTRICAL",
+      "date": "2026-10-25T04:44:39+00:00",
+      "url": "https://www.electricalindia.in/static-stabilizers-in-india-why-the-move-away-from-oil-cooled-servo-units-has-begun/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Trump again targets offshore wind, risking deal to speed approvals of new energy projects",
       "category": "RENEWABLE",
       "date": "2026-10-23T19:43:51+00:00",
@@ -4858,6 +5034,22 @@
       "type": "magazine"
     },
     {
+      "title": "Kusam-Meco Intrinsically Safe Two-in-one, Ring Laser  Infrared Thermometer Model IRL 8 EX",
+      "category": "ELECTRICAL",
+      "date": "2026-10-22T04:41:23+00:00",
+      "url": "https://www.electricalindia.in/kusam-meco-intrinsically-safe-two-in-one-ring-laser-infrared-thermometer-model-irl-8-ex/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "CPX 200 – One Device. Infinite Possibilities",
+      "category": "ELECTRICAL",
+      "date": "2026-10-22T04:32:52+00:00",
+      "url": "https://www.electricalindia.in/cpx-200-one-device-infinite-possibilities-2/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "In conversation with the head of HP Additive Manufacturing",
       "category": "MECHANICAL",
       "date": "2026-10-21T20:27:12+00:00",
@@ -5174,6 +5366,22 @@
       "category": "ELECTRICAL",
       "date": "2026-10-20T02:32:42+00:00",
       "url": "https://www.electricalindia.in/medium-and-low-voltage-switchgear/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Smart Starts, Smooth Runs",
+      "category": "ELECTRICAL",
+      "date": "2026-10-20T02:12:18+00:00",
+      "url": "https://www.electricalindia.in/smart-starts-smooth-runs/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "GRID-AWARE SMART EV CHARGING",
+      "category": "ELECTRICAL",
+      "date": "2026-10-20T00:24:10+00:00",
+      "url": "https://www.electricalindia.in/grid-aware-smart-ev-charging/",
       "source": "Electrical India Magazine",
       "type": "magazine"
     },
@@ -58674,5 +58882,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-02T01:29:21.694611+00:00"
+  "last_updated_utc": "2026-12-03T06:29:03.547074+00:00"
 }
