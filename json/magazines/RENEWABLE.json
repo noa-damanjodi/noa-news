@@ -2,6 +2,22 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Puerto Rican utility aims to address outages with new grid project",
+      "category": "RENEWABLE",
+      "date": "2026-12-03T19:35:22+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/puerto-rican-utility-aims-to-address-outages-with-new-grid-project/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Case study: Delivering grid‑scale renewable power through integrated HVDC transmission at SunZia Wind",
+      "category": "RENEWABLE",
+      "date": "2026-12-03T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/wind-power/case-study-delivering-grid-scale-renewable-power-through-integrated-hvdc-transmission-at-sunzia-wind/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Do data centers drive up energy prices? Well, it depends",
       "category": "RENEWABLE",
       "date": "2026-12-02T19:53:31+00:00",
@@ -4634,5 +4650,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-03T06:29:03.547074+00:00"
+  "last_updated_utc": "2026-12-04T07:34:40.654994+00:00"
 }

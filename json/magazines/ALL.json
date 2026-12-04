@@ -2,6 +2,174 @@
   "category": "ALL",
   "items": [
     {
+      "title": "From induction to workforce readiness: the evolution of LAAMP",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T20:42:31+00:00",
+      "url": "https://www.mining-technology.com/features/from-induction-to-workforce-readiness-the-evolution-of-laamp/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Puerto Rican utility aims to address outages with new grid project",
+      "category": "RENEWABLE",
+      "date": "2026-12-03T19:35:22+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/puerto-rican-utility-aims-to-address-outages-with-new-grid-project/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Additive software update: Axtra3D, Nikon SLM Solutions, Renishaw, and more",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T18:56:42+00:00",
+      "url": "https://www.engineering.com/additive-software-update-axtra3d-nikon-slm-solutions-renishaw-and-more/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "What happens to 30 years of know-how when your best engineer retires?",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T18:35:57+00:00",
+      "url": "https://www.engineering.com/what-happens-to-30-years-of-know-how-when-your-best-engineer-retires/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Resourcing Tomorrow: existing mines carry copper supply to 2030",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T16:35:07+00:00",
+      "url": "https://www.mining-technology.com/analysis/resourcing-tomorrow-existing-mines-carry-copper-supply-to-2030/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "NVIDIA introduces Space Computing for orbital data centers",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T15:29:59+00:00",
+      "url": "https://www.engineering.com/nvidia-introduces-space-computing-for-orbital-data-centers/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens, NVIDIA and STULZ unveil AI data center blueprint",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T15:24:46+00:00",
+      "url": "https://www.engineering.com/siemens-nvidia-and-stulz-unveil-ai-data-center-blueprint/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Emerson adds agentic AI to AspenTech AVA",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T15:08:27+00:00",
+      "url": "https://www.engineering.com/emerson-adds-agentic-ai-to-aspentech-ava/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T14:01:43+00:00",
+      "url": "https://www.mining-technology.com/news/bhp-lundin-8-7bn-stage-1-vicuna-project/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Fortescue deploys first battery-electric haul truck at Eliwana mine",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T14:01:34+00:00",
+      "url": "https://www.mining-technology.com/news/fortescue-deploys-first-battery-truck-eliwana-mine/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "New ‘Healthy Home’ tool has advice for improving indoor air quality",
+      "category": "SAFETY",
+      "date": "2026-12-03T13:45:18+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/new-healthy-home-tool-has-advice-for-improving-indoor-air-quality/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Trimble adds Beard Equipment to technology outlet network",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T11:42:22+00:00",
+      "url": "https://www.engineering.com/trimble-adds-beard-equipment-to-technology-outlet-network/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "AMD and HPE expand collaboration on AI infrastructure",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T11:37:30+00:00",
+      "url": "https://www.engineering.com/amd-and-hpe-expand-collaboration-on-ai-infrastructure/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser stocks Renesas RZ/G3L microprocessors",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T11:24:53+00:00",
+      "url": "https://www.engineering.com/mouser-stocks-renesas-rz-g3l-microprocessors/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Cognite connects industrial data platform to AWS Quick",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T11:19:28+00:00",
+      "url": "https://www.engineering.com/cognite-connects-industrial-data-platform-to-aws-quick/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Accenture launches Lakehouse Lab for federal agencies",
+      "category": "MECHANICAL",
+      "date": "2026-12-03T11:14:44+00:00",
+      "url": "https://www.engineering.com/accenture-launches-lakehouse-lab-for-federal-agencies/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Case study: Delivering grid‑scale renewable power through integrated HVDC transmission at SunZia Wind",
+      "category": "RENEWABLE",
+      "date": "2026-12-03T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/wind-power/case-study-delivering-grid-scale-renewable-power-through-integrated-hvdc-transmission-at-sunzia-wind/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Endeavour Mining discovers gold resource at Kawsara Main in Senegal",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T10:55:30+00:00",
+      "url": "https://www.mining-technology.com/news/endeavour-gold-resource-kawsara-main-senegal/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Origen begins auger drilling at Brazil’s Campo de Cima project",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T08:22:03+00:00",
+      "url": "https://www.mining-technology.com/news/origen-auger-drilling-brazils-campo-de-cima/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Blue Moon Metals finalises sale of Norwegian subsidiary to ACG",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T08:21:53+00:00",
+      "url": "https://www.mining-technology.com/news/blue-moon-sale-norwegian-subsidiary-acg/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Roy Hill enters second decade of running Pilbara ore mine from Perth",
+      "category": "INDUSTRY",
+      "date": "2026-12-03T08:00:00+00:00",
+      "url": "https://www.mining-technology.com/analysis/roy-hill-enters-second-decade-of-running-pilbara-ore-mine-from-perth/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Do data centers drive up energy prices? Well, it depends",
       "category": "RENEWABLE",
       "date": "2026-12-02T19:53:31+00:00",
@@ -58882,5 +59050,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-03T06:29:03.547074+00:00"
+  "last_updated_utc": "2026-12-04T07:34:40.654994+00:00"
 }
