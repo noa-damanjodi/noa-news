@@ -2,6 +2,22 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "What would a post-BAAJA America look like? — This Week in Cleantech",
+      "category": "RENEWABLE",
+      "date": "2026-12-04T16:45:13+00:00",
+      "url": "https://www.renewableenergyworld.com/podcasts/what-would-a-post-baaja-america-look-like-this-week-in-cleantech/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "How are data center developers navigating speed-to-power timing and energy infrastructure logistics?",
+      "category": "RENEWABLE",
+      "date": "2026-12-04T14:16:25+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/how-are-data-center-developers-navigating-speed-to-power-timing-and-energy-infrastructure-logistics/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Puerto Rican utility aims to address outages with new grid project",
       "category": "RENEWABLE",
       "date": "2026-12-03T19:35:22+00:00",
@@ -4650,5 +4666,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-04T07:34:40.654994+00:00"
+  "last_updated_utc": "2026-12-04T20:26:14.078278+00:00"
 }

@@ -2,6 +2,14 @@
   "category": "ELECTRICAL",
   "items": [
     {
+      "title": "LogiMAT 2026: igus Presents New Energy Supply for Vertical Material Handling",
+      "category": "ELECTRICAL",
+      "date": "2026-11-05T09:35:49+00:00",
+      "url": "https://www.electricalindia.in/logimat-2026-igus-presents-new-energy-supply-for-vertical-material-handling/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "TRMS Digital Multimeter Model KM-2257",
       "category": "ELECTRICAL",
       "date": "2026-10-25T04:54:14+00:00",
@@ -3058,5 +3066,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-04T07:34:40.654994+00:00"
+  "last_updated_utc": "2026-12-04T20:26:14.078278+00:00"
 }

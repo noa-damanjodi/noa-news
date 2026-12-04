@@ -2,6 +2,62 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Trimble expands Earthworks autos on Liebherr excavators",
+      "category": "MECHANICAL",
+      "date": "2026-12-04T14:27:44+00:00",
+      "url": "https://www.engineering.com/trimble-expands-earthworks-autos-on-liebherr-excavators/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "PTC adds AI platform, new products at NEXT Barcelona",
+      "category": "MECHANICAL",
+      "date": "2026-12-04T14:23:08+00:00",
+      "url": "https://www.engineering.com/ptc-adds-ai-platform-new-products-at-next-barcelona/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "ABB launches low-voltage motor with built-in intelligence",
+      "category": "MECHANICAL",
+      "date": "2026-12-04T12:06:06+00:00",
+      "url": "https://www.engineering.com/abb-launches-low-voltage-motor-with-built-in-intelligence/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Cognex completes acquisition of RealSense",
+      "category": "MECHANICAL",
+      "date": "2026-12-04T11:33:49+00:00",
+      "url": "https://www.engineering.com/cognex-completes-acquisition-of-realsense/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "NVIDIA expands U.S. manufacturing and workforce development",
+      "category": "MECHANICAL",
+      "date": "2026-12-04T11:14:51+00:00",
+      "url": "https://www.engineering.com/nvidia-expands-u-s-manufacturing-and-workforce-development/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Murata and Accenture partner to transform manufacturing with AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-04T11:06:37+00:00",
+      "url": "https://www.engineering.com/murata-and-accenture-partner-to-transform-manufacturing-with-ai/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "NVIDIA expands open AI models for enterprise and industry use",
+      "category": "MECHANICAL",
+      "date": "2026-12-04T10:54:47+00:00",
+      "url": "https://www.engineering.com/nvidia-expands-open-ai-models-for-enterprise-and-industry-use/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Additive software update: Axtra3D, Nikon SLM Solutions, Renishaw, and more",
       "category": "MECHANICAL",
       "date": "2026-12-03T18:56:42+00:00",
@@ -16850,5 +16906,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-04T07:34:40.654994+00:00"
+  "last_updated_utc": "2026-12-04T20:26:14.078278+00:00"
 }
