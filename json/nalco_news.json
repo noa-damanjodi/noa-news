@@ -1,5 +1,806 @@
 {
-  "updated_at": "2026-12-07T05:41:03.016102Z",
-  "count": 0,
-  "items": []
+  "updated_at": "2026-12-07T21:16:01.635810Z",
+  "count": 100,
+  "items": [
+    {
+      "source": "Google News",
+      "title": "Nalco to commission fifth refinery stream in Q4 FY27, load trials in Jan - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0JnRDAtWUVyc2hSRDFHZ0ZXVV9wVlVieGpWNHAySnZ1OTRjanZIb0Y5UHpFd0Q2eXhHWXc1V0toUGNzc1JWd21DbVV1aHhDYkRfNlVwRU84RmIycmJYdGRTQXl5ZUNHYnVONXJERGJSN3JBSE8wSXdZREFLVWU0N2xmWjN6cXBhVjZWbmprSC03XzV5R29pc1FZRlcyejlmeG41WFBHRzBjWWU1YklCZTZYOWFJTVpQOGZaQjFMcnhybVJjd2VTcTdPaVVOOVQzc1dINGdJa9IB3AFBVV95cUxNS05rWC1MUXF2dVAyVlltMXhsLXFDWm9QWVdPRVhRUUJmbzlwYkV3Z3pwbnBUOEt6cjlEQnVhTWlUU3g5eUtPM05Ia2tLUjBNQXlmM3FNRFJiZUJFVjZGeTl2MkVUWDl2dXFzakZzT0dac3dGX3BjOS1xblVVY0xuZkFjYWJaQ3FwY09wM1U3VldTNjhyTXpsS0JxNGQ5MFhaUWNfaFpjMG51QTFwVDZWRE5lQjQtTlI3WGNfSWJpeTFaWFl2ODFHVUFDZVB1UndwdHlkNVlXc25tUUta?oc=5",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T11:17:48+00:00",
+      "summary": "Nalco to commission fifth refinery stream in Q4 FY27, load trials in Jan&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Targets Alumina Export Growth Via Middle East And Russia Long-Term Contracts - Sahi",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObG9KSl9jOFVZYUppVnJ4a2JIMjRHQ3lXWlBnZ210MmhxQWViajBqbl9JemlzYjBnOXhKV0VDRzZWYm53STI4RUFWYnAzendwNDloNlNGTjBSVVJ5a3hIUEdoN3BJc3BFVEdwRldaVG1sQXNnUXdWMzJTUDFLUHhrUTBmdzhZRFM2Q3lBX0doYm93bjZ1TjZNR1FXM000MlRlT2RiOFVHMkVxMWNU?oc=5",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T07:01:05+00:00",
+      "summary": "NALCO Targets Alumina Export Growth Via Middle East And Russia Long-Term Contracts&nbsp;&nbsp;Sahi"
+    },
+    {
+      "source": "Google News",
+      "title": "Aluminium Demand And Prices: What Moves Hindalco And NALCO Shares - Life Beyond Numbers",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1FoRExYMXZ3MHNid1JyQmR0TkZycVBRNFBJZlU5NmFIa2Ntc2hoTktTMlBmU0xqY1VzRXBLczEwRlY1N2VYc1VDYzMwdG55NG1qXzJLcElFeHQ0RzYtYXc4YWNqZTZmY1JlUGtUX2NTWV9KVHZuM09mSjV3UGVHTXFQWmVHdWNhaXJldjkzMkxlR09MZjA2UFlYQQ?oc=5",
+      "date": "2026-12-05",
+      "timestamp": "2026-12-05T13:06:13+00:00",
+      "summary": "Aluminium Demand And Prices: What Moves Hindalco And NALCO Shares&nbsp;&nbsp;Life Beyond Numbers"
+    },
+    {
+      "source": "Google News",
+      "title": "National Aluminium Company Share Price Falls 2.61% Today - Univest",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2pzeGxBaFJUdzVNUGVDR1dFYUItZU1kWHZYTi1TZlRyZC0tZEtQUUcxSVJBSXh1eFpGVEVUZklYQlZud1dSd3JxdDQwYXNvT19RWVJJaFE4ajFfeEI0XzhBMkRiVnRuT1JpUFFjZkkzb01ZSUdyNlN4X1o4QjV2MmxxVDdmMmNZdkI0?oc=5",
+      "date": "2026-12-04",
+      "timestamp": "2026-12-04T22:01:27+00:00",
+      "summary": "National Aluminium Company Share Price Falls 2.61% Today&nbsp;&nbsp;Univest"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO urges shareholders to review notice on IEPF share transfers - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHZQbUNyM3Y5c1lFVlRiV0FfT0lkdEx5Y2JoRW16R1VTckdqbUxRampPZWxuRzl6aGF3d2RCa28zRVV2dUhRX3VfVkdYcTRGcVhfZDZrNWxvdGV1b2hoVkJQa0JFcWlxLTJTdnUzcWhuNjFwaG94WWlvdzlNbG1ZV0x4LTA2cC1VdUNGRHNqWUFnd2V5SFU1OHNYSk5ZanJfd2sxXw?oc=5",
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T18:00:00+00:00",
+      "summary": "NALCO urges shareholders to review notice on IEPF share transfers&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NIT Rourkela Partners with NALCO and Canada’s University of British Columbia to Drive Critical Mineral Recovery and Sustainable Innovation - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sM0xJNnpQNlR5ckZ4eHkwNkc4NUlycTA4RDVoNGdQamM2STd4M2dOV21MMVZQekdKcU9VMTdadzFKbEZSS0xWelZDRFd3Zkd6aFR1YWxldVJVdFpiVXpkcTRXYTFIM1dO?oc=5",
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T15:40:00+00:00",
+      "summary": "NIT Rourkela Partners with NALCO and Canada’s University of British Columbia to Drive Critical Mineral Recovery and Sustainable Innovation&nbsp;&nbsp;www.pib.gov.in"
+    },
+    {
+      "source": "Google News",
+      "title": "NIT Rourkela Partners with NALCO and Canada’s University of British Columbia to Advance Materials Research and Innovation - Odisha Diary",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHUxcllaSkExT2pNY1lZSERVYzhWV1daYm1CN2hoX2o0NENrZG5sSDZBZG9TU2dUN2o5Vktldl9zTGJLcVY1WkQzVWlnb3d1eUFKZXhSaTVaQ0l1S1FISklPaUcxbzY0a0VqVVNPeDY4S2tmazZSeHl3MXVfYnNLNWk2Q2xaNzZoNXBjeDVWdGFIRk5JLW56TklZRkdXdi10SXVjSVNXRzhhQmNzbFZXS25XdEJHS2x6MGxidXZNelZGZFBJX05ZTFY5ck1GRVJaV0RpbU5LLWo0aTZkdHc?oc=5",
+      "date": "2026-12-03",
+      "timestamp": "2026-12-03T14:47:09+00:00",
+      "summary": "NIT Rourkela Partners with NALCO and Canada’s University of British Columbia to Advance Materials Research and Innovation&nbsp;&nbsp;Odisha Diary"
+    },
+    {
+      "source": "Google News",
+      "title": "Supreme Court Upholds Employer Status of National Aluminium Company Limited Over School Employees Due to Control and Financial Support Established. Employees of Schools Not Considered Employees of NALCO as Management Resided with Indepe - Lawtext",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJeXNYNlpoWEZpNldTMmtlOS01N1lZclFMcnRFVlE4NUg0NnBoOC11OHlBamctcE5RQ052dk10U0tqQ3lFWkRGS19DQ3paZDhBWG5wdw?oc=5",
+      "date": "2026-12-01",
+      "timestamp": "2026-12-01T16:06:23+00:00",
+      "summary": "Supreme Court Upholds Employer Status of National Aluminium Company Limited Over School Employees Due to Control and Financial Support Established. Employees of Schools Not Considered Employees of NALCO as Management Resided with Indepe&nbsp;&nbsp;Lawtext"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco fined ₹12.6 lakh by BSE and NSE for SEBI LODR non-compliance - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFRlWFFNNUg0UW1XbFUzd2RKeHlGVzZGVDhVZWpWTVFNRW4wc0dUcnZpbllRRktJS3c5LURPT1dGY0gyLVpuWEJxRWZFc2tzUmwzdFlCYVhFcGZfNmcwWmZ2bFBBTjBTTEQzb2RDN2RBQk4wdlpWMFF0OXlHakJXdmk5bE54Rk9HLU5WZVNFbC10eVJrT2xVM0xaVGhBMmlOYUFUT3lSSDZadE5zSlNlTg?oc=5",
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T06:42:45+00:00",
+      "summary": "Nalco fined ₹12.6 lakh by BSE and NSE for SEBI LODR non-compliance&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "NLC India and NALCO incorporate 1,080 MW thermal power JV - Power Peak Digest",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3ZES2JscTFFenRLQnJEdFc4aDIxU2MweGhRYjUzZ2pkeTVIQWdqTjRNUGlCUHNWV1hGblNMd0ZaWVpSNi0xOElISnFzSm0tbm5lVlBqMVZxbDNNVmpTNnBKbW9GalFEVjQwU085NVFPd0hPclJUTEVmMWhZQ3JxNg?oc=5",
+      "date": "2026-11-24",
+      "timestamp": "2026-11-24T10:41:28+00:00",
+      "summary": "NLC India and NALCO incorporate 1,080 MW thermal power JV&nbsp;&nbsp;Power Peak Digest"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO-NLC India 1,080 MW power JV eyes 0.5 MTPA aluminium expansion - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZsU0t2Y05GRTJ4NXpEVU11c01RRGx3ODJfT1pNTkhnNVNad0RHa3p0SmdhYnVYR1Y2MHMzS0pkRmFyX210aG5ELTMtbTVwdlRxY2FleXhGNjlvVlllN3J1TE9CZGs4YTREaFVwWnRoU044Y2xLVlFGbS1kYllsWmlObk51ZWhDSzdJcktEM2ZhUUo5WHVPcGZ3dE1qLUwwZl8yVHlVSQ?oc=5",
+      "date": "2026-11-24",
+      "timestamp": "2026-11-24T08:00:00+00:00",
+      "summary": "NALCO-NLC India 1,080 MW power JV eyes 0.5 MTPA aluminium expansion&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NLC India incorporates JV with NALCO for 1,080 MW captive power plant - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnE1emxhQ3pCTmJNZGw4VG5PUUtYUmNjQVJpN3hQY2R0U3VaRmZtekQybDdBNUdtdUoyQUtWcHNxZlQyZThlZm96X3hIWktyN0NELW9ONFZMaVNHVC1DWUs4M2lpSXVxTWZ0eGphWmNaRkhNVWtoNXcyUEVJOHZURTd2cEc5WmREaGFjdzRfanRuLXZXc1BpYUM3QjZOUEdiY2ROQ0daVWpsZ2QwMnJJMVBEbnlPWjg4?oc=5",
+      "date": "2026-11-23",
+      "timestamp": "2026-11-23T17:00:38+00:00",
+      "summary": "NLC India incorporates JV with NALCO for 1,080 MW captive power plant&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "NLC India NLCINDIA JV With NALCO: 1080 MW Power Plant - Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVVWT2JxVUl6SHNBaXRzOFdJWS1CbHNLRGg1Z1RXT0lGR01GaW5WdGMwNHhvUnMzaHkxZGV5M2czN2daRUNIMlVyNGlpdFQ0NGQ4RWt2S1JaTDJzRHJvZ25hRy1mX0xtM1RPUy1jX2NJaTVvQVA3aVpFTThYcGtWOHN2aUxkcWI2Ym1FRDVsRmdzOUV1aUkwaEU1RWJ2M0JPY1BHTnlnUUtUU3FwVEt5d1RYd2k?oc=5",
+      "date": "2026-11-23",
+      "timestamp": "2026-11-23T16:18:00+00:00",
+      "summary": "NLC India NLCINDIA JV With NALCO: 1080 MW Power Plant&nbsp;&nbsp;Kalkine India"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO and NLC India Form Joint Venture for 1,080 MW Power Plant in Odisha - Sahi",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0I1U2JadG1yUzdjT2pGTnJVYjNsVXhmSjV5UWtBZEJCZTVKY0ZsSEw3QkU2MlpUUXBaVUQxQUdWdG1PQlE3eWRKN1JSZklyNmlwaDg4Wnl5ZTIzbEttYXVSN2hxSmxsWGhLUGVsdC1SUHczV2NZQXcwYllTS2N6NTdEbUpVV1hpczNvWnFTNWdnQWtEVThjRE9SN0FQbTYx?oc=5",
+      "date": "2026-11-23",
+      "timestamp": "2026-11-23T14:25:57+00:00",
+      "summary": "NALCO and NLC India Form Joint Venture for 1,080 MW Power Plant in Odisha&nbsp;&nbsp;Sahi"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO, NLC India incorporate JV for 1,080 MW power plant - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOWx0MlZMY2VDSXhWWnF2U2s3SDJQd0h4UTdGY28yVDVsVkJ2M0tzUEdDWVZCLW1VbnNJSkdfcEljUWdJc29jZEFuOF8yWEYybjN6Z3JLZE12U1VDZDl6dnpsc19FR2x5ODRmYjdxODVGZ1VZZjJUOEJ0anNpTm1BemZXR05mR08zOGd6VGN2TzBsc2FPQjBGTzdiOXY1dmRKQ21PV2JBdTFhMHRYa3F2bg?oc=5",
+      "date": "2026-11-23",
+      "timestamp": "2026-11-23T08:00:00+00:00",
+      "summary": "NALCO, NLC India incorporate JV for 1,080 MW power plant&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "National Aluminium NATIONALUM: New 1,080 MW Power JV With NLCIL - Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM3lzTHY5Qm5Wb2pRZk9oRHMxTXc5OTk4UENXYlRfSkJfanlkTkNud0VsVGN5VU51SnE1bHBYUzRFSVlQRjd4Q0cyaW5kcG80NHAxODlfZFpEVXFBNjdQNHBLVW9GX051cldKdVdxMWRCUEFhejc4RDFnX1lydWZwaVE2ajlwWlpocTJ3VU11ZEhOUjZqV3RwSEt4T2tWSENTMXdQcnRrVjZuOFZwZWh0Z2hhT19yWFNya1dDeQ?oc=5",
+      "date": "2026-11-23",
+      "timestamp": "2026-11-23T08:00:00+00:00",
+      "summary": "National Aluminium NATIONALUM: New 1,080 MW Power JV With NLCIL&nbsp;&nbsp;Kalkine India"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO initiated process for Anugola Smelter Brownfield Expansion Project - India Whispers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdFpSbmFJR2UwcUF0bHFoTzZ4SWMtbTBPRnRIcmZuSThXd3FjNzdvdzl0ODY4T2Npam1RVXQwNmNRUVl5Qmx2M0draDJfLWstU3hnSUFvTGpOMDZDWXEzR0RMWC0yaUNPNGF6eEdTb3A1c2ZDTVVzQzNaQk84MUxlZXppY2V0RllaMjd1UnhodmptUmRqc3pRYnh2ZGNEUWI3ME5GU1U1OG9HZHQxVkpR?oc=5",
+      "date": "2026-11-21",
+      "timestamp": "2026-11-21T08:00:00+00:00",
+      "summary": "NALCO initiated process for Anugola Smelter Brownfield Expansion Project&nbsp;&nbsp;India Whispers"
+    },
+    {
+      "source": "Google News",
+      "title": "Vedanta vs National Aluminium Company - Univest",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcjMzWnBEeWNEREhMV0JPS1lsNlFVd1BSeFVWckZUUzBqVDJ3WS1EeEt5ZTJqTVNUTUxhanFGMUhWMzJwXzd3ZF9fUjBySWwxXzFaQThyc3p6UXJraE1DV0ZtRjZELXRGcVl0Z0lYYTQ2MzA4cHNKQUsxTE5Md0NUTS1pVk9nbl9nSG1v?oc=5",
+      "date": "2026-11-21",
+      "timestamp": "2026-11-21T08:00:00+00:00",
+      "summary": "Vedanta vs National Aluminium Company&nbsp;&nbsp;Univest"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO and Rusal to Study Scandium Recovery from Red Mud - GK Today",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVNXOEROdS1QdlJ5TXd1V2piWjdqX1ZTWDdHb201RXI5eXFuWHc3UkUyaU9rTWJObUFjUVBKcTNXanp1UEZuLU5KZ2IxVnFNUFZuSXE1aDdidjZHUGtOQ1hOckhZdUhkay1fSTlaaXF2MlZjbFZNOGNSeEtweTd2cWJ0YUJTZw?oc=5",
+      "date": "2026-11-19",
+      "timestamp": "2026-11-19T08:00:00+00:00",
+      "summary": "NALCO and Rusal to Study Scandium Recovery from Red Mud&nbsp;&nbsp;GK Today"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO signs MoU with RUSAL for scandium recovery from red mud - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlFtTlJ5N2xnTVA1ckIzNFJDV24zc0lWMnRjZl9OWHdJS1JBREVSQWJBSk1LVDNnQ1dzdjB1MEtDbVp5WC1ILUZUX1hSek9ydUJHRHV1eHNhMGlWNE42dDlnd19JNnpaVmh1elUtN2szNGRDQ0V3eGZQWGlqWUZndGxsM0ZrVzAwVVpLbDFVeThnckRGWFJXWDdoM24tUC1KQVlZbEZUVQ?oc=5",
+      "date": "2026-11-18",
+      "timestamp": "2026-11-18T12:41:47+00:00",
+      "summary": "NALCO signs MoU with RUSAL for scandium recovery from red mud&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO MoU with RUSAL for Scandium Recovery from Red Mud - Kalkine India",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYll5Y3pKek9falcyanBBdTJXX1JHazBYN0JRQ091bTB2Tm5IQmgwdTFPQUdaSHhUYndfTFV4Ni11WDJITzBFcWs5cS1pci03blBkUlZaMUdKdEVtalZkbGtrcnRPUGVtb21VZElJTmVmdlFoXzNVWnNIRzFYRG9CRFN0U3FFb2RIejdhWGJ3Vk1kSE0zZ1dZZHZJVV9EWFBqajlWOWNUdTNMcWVuR2ZyMDJWOHdscGRiNnU5R2JGMWJaazN3YmF6M05IbkxpNnR2?oc=5",
+      "date": "2026-11-18",
+      "timestamp": "2026-11-18T12:06:00+00:00",
+      "summary": "NALCO MoU with RUSAL for Scandium Recovery from Red Mud&nbsp;&nbsp;Kalkine India"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO signs MoU with RUSAL for collaboration in scandium recovery from red mud; shares fall 5% in a month - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZi1pTWR3dGNVQ1VESlI2YWZNMEc5cjBiRTVhZEN5T1lVSjViNk1vdTl1enl1bnlIWnpNYllGQ0VZdVZSSU5oUnh3ZjkySzZHWEVSY1VrNWh5eFU5NjhDX1dudWtxUTRoT3R1QzlYX2FqN2FhREVDTjB5Sy1MV2NjNEptM3UwVjBDYUptbVZBaFNtX19fLXVxMTVoWWlhcG1McXk3ZlhpeUhkeXcxVi1peHlxbjZpT0xOYnNxVjhxS1R5WTJYdDROSmRIZklHdEt4bnVNWHRIRDZINEtabWFldDN1NjNJaXI5WGUzb3MxQm5iLWg1X2c?oc=5",
+      "date": "2026-11-18",
+      "timestamp": "2026-11-18T08:00:00+00:00",
+      "summary": "NALCO signs MoU with RUSAL for collaboration in scandium recovery from red mud; shares fall 5% in a month&nbsp;&nbsp;Upstox"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO signs MoU with RUSAL to explore scandium recovery from red mud - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTXNoNDBKcVZzbXo4NFlJNzgzWHNBTll1Nnl3aFVKTXNGemZVRGsxcjVURm9tVkd5OEFMaWRBVUZvSU41YVF0c2I5VmpSX2JfMk9UNC1jc3ZCNFliMTdfT3Z3VTYzTEp2Mi1sYmZjNWt1R2huT3hRSFoxdFBXdmd2ZXZtdUMwa29xLXliaVZFOGJkczlTYUctUDBMYWl0RkJuT2xB0gGwAUFVX3lxTFAtZ2xkRjViaGZHcTl0ZDh0aEFwMnlPUXF0YUhmb0JDTXptUDhHTWYyZ0VVNEZxeHMtUFhuTldBN2pGN015VG5tb2JDUXZ0dTZscHd5OE82dlFpbFBGYmRiM3hhZ1hLSk9lR3dwYnU5ZGJUZ3BNdWJKMlNXR01CT2h3QWpDMXk1bzBKV195ZThEbW9NQlBWM1FwZ2tHbmxmY0hNNGowdUY2NGFHZmdYY01L?oc=5",
+      "date": "2026-11-18",
+      "timestamp": "2026-11-18T08:00:00+00:00",
+      "summary": "NALCO signs MoU with RUSAL to explore scandium recovery from red mud&nbsp;&nbsp;PSU Watch"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO signs MoU with RUSAL for Scandium Recovery from Red Mud - India Whispers",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzIwU3oyaUtmX3RkNmZrWVN1bEZ3NC1pRGlGRThQLWtIa2lFOVN4ZnB2QVZqMy11cHM5X1FaeFNTYXJGNXpLNVFpTUxRdUJNRHd6WG5lbUFua0l1bWprRkJpZ2F1eV9GVHhPWGpYcW04R1dtWWsxZTBGd1h5VlJIclZOdmc2dVNNOEd6S09naVdyVXFpSkphdkxJYVBEaXlE?oc=5",
+      "date": "2026-11-18",
+      "timestamp": "2026-11-18T08:00:00+00:00",
+      "summary": "NALCO signs MoU with RUSAL for Scandium Recovery from Red Mud&nbsp;&nbsp;India Whispers"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO weighs new aluminium smelter as ₹30,000 crore Angul expansion advances - Maritime Gateway",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXBTLUozcjhfdGlBUmJpQWV5RnotZW5rRkVOSHl5RHd2dHRsMTczeElNU3RLcE5BYkp2Y1ZqR2JnSXo1Vjc3elI4Y21QMk14d1FTel9TWTVLLTNKS0pETEVVRkhKMFZmQ05FOGhkcW0zc1FpODA2U2pqb3hKZHloSnRWVjdPczNfUTlTdVhIQVo0cVVDdHhYNEJyUWR4THlNWHNVS0VIM0RCVnE4TE9VYzRkSjVROVE?oc=5",
+      "date": "2026-11-16",
+      "timestamp": "2026-11-16T08:00:00+00:00",
+      "summary": "NALCO weighs new aluminium smelter as ₹30,000 crore Angul expansion advances&nbsp;&nbsp;Maritime Gateway"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO evaluates sites for 500kt aluminium smelter in India - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZMQWRFMmlodGNnWlRFckRnVVFtWVlTaVN5eHc3ajM1RWNtZ1l3bHNLYV9LZ1RuT3BXZ0ZzWTRwS3FsbU9jTkxNbnVBN3dHeTZYaFptMmJ2bEhRVlBsWUp3dWw4TTRTbDNxeDZhUV8xQzFGeVdQNnBvUHdDZHZPM2dBUFkwV2owUEFlUFVvdm9qYkdxNzlGM245Zw?oc=5",
+      "date": "2026-11-16",
+      "timestamp": "2026-11-16T08:00:00+00:00",
+      "summary": "NALCO evaluates sites for 500kt aluminium smelter in India&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "BJD MP Sasmit Patra questions NALCO CMD over proposed 50:50 joint venture with NLCIL - ET EnergyWorld",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQendza3VYcWJtSmpQUDItb1RfQUJtNTg5VHRvci15UDZNS0lTak91dmNlenVMTFNDamJfUGVFTjlDelBOcGRialRWaUNzYlpEWUVHYWQxcC1TVG1LcWkxMjZKd01zTFBmcGRHY2hULWJja3dsSmxIT1JOanNWY0JnQkMyeXgzdkhvaFpBQ2tzUnBOQ1UyUFU5Tkt1bVR0US1xMk1sY2dXR2dXbkRtM1B3SE5WWEF5ZlEtR2RCUm9TWnk0SmlCUE1mY2I5V1ItTGFnQzUwdk5HdGFHUnNxUU9jQXRB0gHnAUFVX3lxTE1OWXhRbHM2WHdzTS03a09BRlZuTkhOSFlaNU5DelZmNExCTFdZYm40M1pDOVZJVlBVNnpuelhhbVFCRkY3eFZlTjNMUXZGbzJsLTVYTmRTR09uSnBDMnJPQkpXblI0bThKZ2JRVG5GMTlGZ3hnTXlWY2lRem9UR1lMR2RJd00wS19NNjJRWjZLbHJNVi0yWk5qOEdvOW91N1NTSTlGQjJmQjNZRzU1MGhrWWl1SWJVTmZGZnowTUhPU3VKVGUzdTBBX3ZMbXhpS2dYRlE4b0pxS3owbDJUS3FmQlp1X2NFMA?oc=5",
+      "date": "2026-11-16",
+      "timestamp": "2026-11-16T08:00:00+00:00",
+      "summary": "BJD MP Sasmit Patra questions NALCO CMD over proposed 50:50 joint venture with NLCIL&nbsp;&nbsp;ET EnergyWorld"
+    },
+    {
+      "source": "Google News",
+      "title": "Amid Andhra buzz, NALCO says\nexploring greenfield projects - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTlluM2Q4VkVfSXdVdFRPdS1oT1ZDOVY2Y29MOXd1bTVIUHY4dTBzQzNCZ0F3eVd3M0dUZS1sNWpMb280RmZFalc1Vk5qQ3lxZ2hlZmxBNDluUTYyX0E2bF91NGgzU1J4ZU5iNnkzWTAyR0VSak56S1FCTE1xZVVSMXVGTEFEOXFMSXV2Z1Q0bFdOYmhnU1FjVzYyc3I0SXFiZ05Qak1wX3VoeGRRc2xZQkg3VTFWQdIBwwFBVV95cUxQSERuUVhaQzFFS1htc2dtLXNGNjh5UFV1VHRGY3hwaWFwVks0ZkczNEY1Wi1GazRaMXJTWUpoWDN5MWZkS3ZOdmFDcnRyT1VrTEZIa3pmckZBd19BVmJvczM4aVg5RjhzT0Ixb3RTbDZYcVZoTnN6ZS1WYWdHZl9fLUxpYkdlUWRPMlF1VVhMQXdpZlc0Q2pVS3ZodXdjcjYwVzBlUFowZl84NXItR2lPbHFBZ093TzZTYldnTFZHYVpXanc?oc=5",
+      "date": "2026-11-14",
+      "timestamp": "2026-11-14T08:00:00+00:00",
+      "summary": "Amid Andhra buzz, NALCO says\nexploring greenfield projects&nbsp;&nbsp;The New Indian Express"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO set to double Aluminium Smelting Capacity to 1 MTPA by 2030 - India Whispers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHFCdV96UzJvcElUMDVENHRPN3RrYm5xU292ZFdiRE5yeDEyeHZvQnMtU21oVEU2bUo0NkNYc0lNTWFiUzZQSHVveEs2blhGel9KMEw3QlQ1NDZNcmZxUVZsYjl4eHFKXzhKVTBXamctZkZrZ3lEb3NvckFBMmlTMFBCUmVEbkxaRUpYNUJUR1lTRmN1NFA4Ty1Qd2JGMTB6MmVQTS1R?oc=5",
+      "date": "2026-11-13",
+      "timestamp": "2026-11-13T08:00:00+00:00",
+      "summary": "NALCO set to double Aluminium Smelting Capacity to 1 MTPA by 2030&nbsp;&nbsp;India Whispers"
+    },
+    {
+      "source": "Google News",
+      "title": "Higher costs dent NALCO’s Q2 momentum despite revenue growth - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVmFJZkZnQ2MwelJYZVpDU1N4LXlGdE42VlV1a0xzejd1bVBmeWU5TzZiWHRDNVphUDZYYzNZMDh0YWItdVJpVkpSV1BzY25uMlM4bzFDWXlheEI0b0FEQm9DdkdTcl8yWDM4N1Uwak93VkVUZ3BLOWZ0UUFLcnByZmNuUWhEUWVDcjhlQzhBbmpwUDJkMXhj0gGkAUFVX3lxTE9HVElhbDdvM3l3dWU3Wk1LVTFXcHVHWERhdnM2SXFFbkRhektTU3pPOFM3WjVTVFQtbGZ6Qk5maXRPSWhnYl95eF9xMVhmOEVpTWItWTZwVW5BNlAwelYydmo3Wnh5RHMxM2tHbFlTcGZEX3JHTi1jUDRlN2JvVUplYnZ4OTIxNmh5a2ItYTJVUXQ4MTQ3bnU5dEk5c0FyMmVhMkxO?oc=5",
+      "date": "2026-11-13",
+      "timestamp": "2026-11-13T08:00:00+00:00",
+      "summary": "Higher costs dent NALCO’s Q2 momentum despite revenue growth&nbsp;&nbsp;PSU Watch"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Hosts “Media Connect 2026”, Highlights Expansion Roadmap and Growth Vision - orissadiary.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVRYVVcwUlptaFp6N3h0OVI0SFh4R2pkdndDem1TNWJiUDhWS3N2VXhqZV8wYWNBNjkwU1AzRVpRMEMwdE43ME1iMmtIckx6c1g5aklxOHpGV1NwMHBvRmhzUXFZOGxLQVNiYWtKb0w3anEtS1M5SlYtWkZReDFwRWhjei1iWVpQbzdXQ0JTZ0J3Qi1ZQjc2REplYWlsVEh3NEpRSw?oc=5",
+      "date": "2026-11-13",
+      "timestamp": "2026-11-13T08:00:00+00:00",
+      "summary": "NALCO Hosts “Media Connect 2026”, Highlights Expansion Roadmap and Growth Vision&nbsp;&nbsp;orissadiary.com"
+    },
+    {
+      "source": "Google News",
+      "title": "No plan to shift Angul smelting plant to Andhra Pradesh: NALCO CMD - Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZk1LckJNcG9qVlU3eWo0eUlLQzVKYm9wb3pkdWdIRVRMTmRRUzVGM1dxbjVmQVJzNTkyMk1scmpNd1hJXzRNdVpENjl0RGVNUnFkWGRaT2ZReURwQUtIZjFqa2I4N09ob3pwem1NOWdCVnBmMWFWT3Q1TVJGbllkdjJoZFJLOW9yU2lzYnpjMzQydDY1X001eThsNGlsY2V6ZjFTc1lOR2k?oc=5",
+      "date": "2026-11-13",
+      "timestamp": "2026-11-13T08:00:00+00:00",
+      "summary": "No plan to shift Angul smelting plant to Andhra Pradesh: NALCO CMD&nbsp;&nbsp;Industry Odisha"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Advances ₹30,000-Crore Smelter Expansion in Odisha’s Anugola - OdishaPlus",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM043bzByTmNCU1hiTkFvWTBzczBBaWo0R24tamRGX0xmYkVwaFg2aml3eUhoWjVzTzlyQ05pamVNdnJKWUk4eGIxelpvTVJZWG5RVkwyWkgySTJUOUxzYUstajcycklvTVBLcmdscE04dlFBZDh0LWRiMzFuazVjaXZueW9xUXdRaWVReU1WSVlfdw?oc=5",
+      "date": "2026-11-13",
+      "timestamp": "2026-11-13T08:00:00+00:00",
+      "summary": "NALCO Advances ₹30,000-Crore Smelter Expansion in Odisha’s Anugola&nbsp;&nbsp;OdishaPlus"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Advances Plans for ₹30,000 Crore Anugola Aluminium Smelter Expansion - Machine Maker",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMWlyWG90YUw4REY2aGhSNlRkamVFX0dxUFJkYnhSMGZ2Y2NpLVhwMWVHVkxsNkhuVmlxdTFBU0RaLWRhbm5YOHNOSlNQaC0ycnJrM2NaalRITWJRN3VGeEhsM0tkWTVSM0xBcWNnbkItM1J6R0Z4V1lQdUNwdXRKa0pCcFpVU25fdEV3ZHdMVHlrWTdUcHdSamNRd2l2b0xQS3RXLTVQRHd5RzZ1cW9OcVRlV3Zzdw?oc=5",
+      "date": "2026-11-10",
+      "timestamp": "2026-11-10T05:31:06+00:00",
+      "summary": "NALCO Advances Plans for ₹30,000 Crore Anugola Aluminium Smelter Expansion&nbsp;&nbsp;Machine Maker"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Sees Stable H2 Alumina Margins Despite Higher Costs - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTk2enpEbGgwYVVNYVZWdVhIZGwxc2lnalpMY1Z3amZ3d01VWGFfVG1EU01Rc1Q2eVNyQmFKZXc2aWQtcFl1UmliREstV2pCcC1YRkNFYmpKMmdWZHc1aDB4dGJ1VENLSlZjcWo2cTA4UE5zZXNRaWcxQ29WTEtSWHRGZ2cya21uV0JDcVZRNl9TbDFXalFkYTRmNXBFTVJPX2xNWnk1N0ktV0xpU3c?oc=5",
+      "date": "2026-11-09",
+      "timestamp": "2026-11-09T08:00:00+00:00",
+      "summary": "NALCO Sees Stable H2 Alumina Margins Despite Higher Costs&nbsp;&nbsp;Multibagg AI"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO explains ₹317 crore first-half power cost increase - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTl9LdFlwV2hjLWFUb2hZVGJNY05XNU9CTm5MN2syNGRVUGVSY29ER254TEZTa3A2dHNjbkg4R2NTazBGM21tU3JQemNkMmFWVzhJTWV2c2JNUXJQOTdJeUotaV94OUw2TW1Gb0p5ZGpfNXRBNWs2SzZ4bFNrdWY2U1VRSElTMy0xdHU2YXNOTWdmQmZZVlBERWVDX0lROWU3OGVRMVprYkRXbjg?oc=5",
+      "date": "2026-11-09",
+      "timestamp": "2026-11-09T08:00:00+00:00",
+      "summary": "NALCO explains ₹317 crore first-half power cost increase&nbsp;&nbsp;Multibagg AI"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO targets FY31 Angul commissioning after refinery start - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNk04aDlBdEdVd2taT1ZQNzNBUmM4OUN4Z1hmV1hRY21tVWhDOWJqcnVTRmR1WDZKTUtaWUFNbHBqYWhROGh3YjB0dFRxaG0wQ1ZNTDVPWDBDYWhCbllPNjh5enVXNjhtSVVIMHllUlVUNkE4TlU2MjZyX2pERDJzLVMzWTZHTDlTdUpfQm01UFJFV1dKOUxxX3NkSklXSVVWMTFoRmVzeE9jVFJOdWlIQkkxNVZHdXB2S2c?oc=5",
+      "date": "2026-11-09",
+      "timestamp": "2026-11-09T08:00:00+00:00",
+      "summary": "NALCO targets FY31 Angul commissioning after refinery start&nbsp;&nbsp;Multibagg AI"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO targets six November vessels after October disruption - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnZad3NaTVdpODRTeDhDZ3B6LXlXU2pfV1BVUUUwQ0wxbzNic3JPUzhUN1RGWGFmVGl5bzlRU3hiZ3A0ZVQtU0pLUkFrQnBTdmdCdnVyMnMwbUl1MTRrcVFJa1hxNXlBU2FXRjAzYXppT2p0czdFQ3VpYkFYZjluWl9MVy1yLVN3N1dBbTA4Sk9sY1ctWGZ6RkVOQ3h2OVJJY0Z1OWNLUWZrd3VLbDV5TTlvYV91OUxEQmc?oc=5",
+      "date": "2026-11-09",
+      "timestamp": "2026-11-09T06:43:00+00:00",
+      "summary": "NALCO targets six November vessels after October disruption&nbsp;&nbsp;Multibagg AI"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco's ₹30,000 cr brownfield aluminium smelter expansion gathers pace - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV3B0alJGdGwzT2lGcWVzZFBBMUJQazlfS1o1Q0dvbmV6YXFNazdsTlB3WkpjWHV5MkdNSzQtSmx6S0pfVGxockJ1MVNhVS1FNHZYYmJLblQ0b3hvaDE2b0Nuc3c2ZEtUb3B6c1g4RnRwOEotWEpnVG9mcXdOSk9MV3lNQ3lLSVVpeURmTEIwd3BZN3NpamNFNGdDZzlEN21oUF82cUhKUHpLbVNORVNKeWhiMWJnMDhpUFR3VmwxWWxFQlE0X3JydjJCblptVy1NbHlndNIB2gFBVV95cUxNbUh5VnBFWWd4T0t2aE4tOHFJXzdkS1oxNktBRGo1WkxmYTJibzlkUkNqTHVzZ1FYdUI5WTNPN2VQYWZNOWRla0JNX0M3QXBZM2hfd2ZTcTNJZnRFaU9nUE5hVEFkc1VJelV1Z1pXUWlad0UwcEc5VUtXWWM3bXRUbm1naDJmMzNTQjdIa05VOTZNS0xScUdsTFJhYkhSSE1fVDgzU0xncUpiZE9kREpFbkVsbGNxVTk1MzlXZWFkZ0JlclZ3MjREU2NDc2ZVOU5JUFZlX0V6ZmRUZw?oc=5",
+      "date": "2026-11-05",
+      "timestamp": "2026-11-05T08:00:00+00:00",
+      "summary": "Nalco's ₹30,000 cr brownfield aluminium smelter expansion gathers pace&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Pushes $3.15B Aluminium Smelter Expansion in Odisha, Aiming for 2030-31 Launch - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd2FqaF9HNTdYOHhfeF9jMWZ4akRvMWEya1JDd185YXhDczFVZEo1Yl9oM25wVTJLU2Z6ZElwYjlWYTd0a09yazNtTmhHV2tjYUFrRWo1S1QwajM0cW9ndURFaDk0elA2WUlTS3FWY0pIaV9lVEcwSlV5QmF0eERfTlBYTGNQTlprSzhRakN4SzJ3Z0ZkUlQ3Wm5aVHdXZUdxT3NydUV6NkhiTm5uS1puN19sdTZCUEVIRVNlMU1CSF96NWpWeEJPZEF6UXBsQlIyal8teVc1SVU3b3dhRFdSZUdGbXFfNlFPTU13QQ?oc=5",
+      "date": "2026-11-05",
+      "timestamp": "2026-11-05T08:00:00+00:00",
+      "summary": "NALCO Pushes $3.15B Aluminium Smelter Expansion in Odisha, Aiming for 2030-31 Launch&nbsp;&nbsp;Shanghai Metals Market"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO marks ₹300b Angul aluminium smelter progress with 1 MTPA ramp-up approval - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmRfZkZmODBTQ3B2TzN3bDVKSzVVNGhNTDVxaGJEWnFTZS1UMW5GNGhZVXE3ejJoOGo0WkN1T0kxSXhvSW45aEI5OW05QWFEcnRZQ2dfX3AtcXhLdGp2VERWZml0YXZLaElOdmJPdVF2ZXFMY2dybG43YkdDb2QzU051NU1meEJhZ2pubjkyN3ZCcEg2Q09HSmFnTGhsSkdva0U5cmluVUZuaHNyNS1pcFdvVkJiUQ?oc=5",
+      "date": "2026-11-05",
+      "timestamp": "2026-11-05T08:00:00+00:00",
+      "summary": "NALCO marks ₹300b Angul aluminium smelter progress with 1 MTPA ramp-up approval&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO targets 2030–31 for ₹30,000 crore Angul smelter expansion, with surplus alumina earmarked for export - Maritime Gateway",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRS10NkVxMW9xb0pEODV1SGNiNTdBMkpHVU9fVWxVTURHRFZpbmJXUHJvLTl2ZWVMZGstdFZJX2pqWWliYWdFMGN1NkZYeFc5LXRtSXpRZVVEMURQOUxaOUo5b1dTN05xQS1VSy1CcUhfb0xoMDZkNFdjNk5PeW5uVFNjUER4enctWHM3VURmMHo5X2tQdzI0dl81akVZR080eW5wM2RHLXZMM0t4UFhsU0Znak4zSmVQU1JVWlcwc1pYRnU0OXhySTlpUHhpY0N4aEZyWjBXRV8ydTFmWlE?oc=5",
+      "date": "2026-11-05",
+      "timestamp": "2026-11-05T08:00:00+00:00",
+      "summary": "NALCO targets 2030–31 for ₹30,000 crore Angul smelter expansion, with surplus alumina earmarked for export&nbsp;&nbsp;Maritime Gateway"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO’s Rs 30,000 crore Anugola Smelter expansion project gains momentum - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGZVNTl1MHdmTDlKZVRUV2JELXlZTG45SE1MNUJ2TWg5d3pvU0xtR0g0WlBheG5CazVYMFR1eURNd0FGNks5djZ5bTAwdzNpcWdRMU1VMUFvdzdCUWVTQU1KOWxYNlppN3R2bDZ6bVFKcHQwaVRWeGtzcmlmMXZzY3JJLXoydE54LWtmSHljejRpNGRxSnVpOXNWSl9LVDhQdXIwZUpn0gGzAUFVX3lxTE1IZGZxZ2l1RmVhRnJQelpCN0dtUW5ROWtVajVaWWxMMlhiUDJWaTJVTUV1eXI2cVJlMzRVam51S2x6SklkX3dzVnM0RzRZTkZMWlRrdUp5R2c0bDhSX2huX3lqUEdBZDd0bGd5dDRJQmxoX0ljam5KejBSTlF5dW5saWthdzJJUEVKOUZRcENHeDVzcXEtVnhhdHJBdXZUS0wyRDVkdkxVY19VdEpCMkRTc2Zr?oc=5",
+      "date": "2026-11-04",
+      "timestamp": "2026-11-04T08:00:00+00:00",
+      "summary": "NALCO’s Rs 30,000 crore Anugola Smelter expansion project gains momentum&nbsp;&nbsp;PSU Watch"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO plans ₹30,000 crore smelter expansion to double capacity - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlVJSmJ0SmRsTElLaFk1Z0J3bHJKU3NudmtjR0RMM0g4RkxpenlxTGNmbmdBWFR0ZkZ1dDdIZlNxdGpiWGZPUk05MWhSUk1heGh4dVJ6RTRIYjlHRWtQV0o3eDNHM01pMFlrczFPQ29la3JTTXhodE9nNk5PUU1FbC1zVnBTc01PaF9kR09RdWtMOFRacjZ6dWdScUtWMHFwbFVuZmlkOTNaODFRdzZDenRJUkt5UQ?oc=5",
+      "date": "2026-11-04",
+      "timestamp": "2026-11-04T08:00:00+00:00",
+      "summary": "NALCO plans ₹30,000 crore smelter expansion to double capacity&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco’s Anugola smelter expansion progresses with approvals and partnerships - TaxGuru",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0NSOUNONzMwN0lfd0toT1hQeUVjY1JubUNLYWpJWFFseWVKS1BURFBRenhjaE9jWG9RTFJEQ19CcGhDU3BPTWN0RVlJWFl2NDJROXZCS0lYU25XbjFvWkJWQlVTWkdqX2x0RlB4U2ZUbmFiRk1NSXNPVTdEb0pGNGlXWnRUR0I2Y0l6ZEFWWE1OVDNFd3p3all4bUlTME9xbUxVZzZnejBHNkVSdlVwNzZKcGlLUlU?oc=5",
+      "date": "2026-11-04",
+      "timestamp": "2026-11-04T08:00:00+00:00",
+      "summary": "Nalco’s Anugola smelter expansion progresses with approvals and partnerships&nbsp;&nbsp;TaxGuru"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO sees $2,950-$3,150 Q4 aluminium average on low stocks - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFFsUXNVZE1iX1dfUnhSNklGdWdyVnBveTlhT3p5T1Zjbk1MTFlOT3p3blJyeWhucEFkVEExZkxsTmpsU2NfLXA3bDAwNXRuTVV2UkIzRGxWVGNlaUFTVFNUM2hkRXZXRmZYakJXVmp2OFVkc0g1SXN0RlNZS2lWZGdxOTVhb3VQYmdSS0QwMmp5LWIxb2FqNUZQM0tWX2t2TFBPNmE3QjFhaFNCeXc?oc=5",
+      "date": "2026-11-04",
+      "timestamp": "2026-11-04T00:30:46+00:00",
+      "summary": "NALCO sees $2,950-$3,150 Q4 aluminium average on low stocks&nbsp;&nbsp;Multibagg AI"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Q2 net sales rise 26.2% to Rs 5,380 crore; alumina exports fall 16.4% YoY - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUxRbnQ2STkwN2JIbWxISzNzTVR4N0tnUG92a3lwVkhJd1dEcU13Y25pUXFSS29hYjBhQ1gyWUFUeEVwTHczSjhMc0RVTW9PVEs1VXExRUU3eXpFakFmbWFKN1ZZQmlINk5nTWNUSWVYeUJLYW55aVJQLTZ0QXpkVWtHNGJMV2thN3VVS1hEM3dBTlF2U3BuWEM2X1A4RVdRM3hYbl9LLUhzM01mMTVnb3NfT2N0V2NpX0E?oc=5",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T08:34:00+00:00",
+      "summary": "NALCO Q2 net sales rise 26.2% to Rs 5,380 crore; alumina exports fall 16.4% YoY&nbsp;&nbsp;Shanghai Metals Market"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO H1 Results: Net Profit Jumps 54% to ₹3,837 Crore - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQci1WbTF4TGtzbXBaLTdvRDA5Ti1vTG9PT1hpeWJ6THpqcG8tNl93NXk3SXpsV2xIS0Z4SGhTU2MzS08tRGkzRnZTZ0d4NXBqb1ZfOUdEUjZBODdXQjFlLXVFWTlpMTdlWDdOMDJoNnZFNWd2M0pqNTlSSTBCTE9zSkRJbFlTQQ?oc=5",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T08:00:00+00:00",
+      "summary": "NALCO H1 Results: Net Profit Jumps 54% to ₹3,837 Crore&nbsp;&nbsp;Kotak Neo"
+    },
+    {
+      "source": "Google News",
+      "title": "Earnings call transcript: NALCO posts record Q2 2027 profit as stock slips - Investing.com India",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVFlU2Qxa045RkYtY0tjMy10bWVGUVF6VW5GQnUteWRKX3JHdi0xcUI5cS00ZHRFVnFuakdkWnQyZkdGWk94cTNtZUFJUTl5cmJKd1RiVklkRGFQVEJEYUh5S2d3OFRkbEwycXdIbWxUNmtwcFpfWmtiMVRGcV9IWnAzY19BaW5wZGFMWUp0LTdUcnFzRzBCOFJ0WG1MclpwbG9KbmR6V3V0cEpSQzEtV1I4c0daaVUtN2htYzJNd1hmcGtmOWd0MnI3ekVnR1E?oc=5",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T08:00:00+00:00",
+      "summary": "Earnings call transcript: NALCO posts record Q2 2027 profit as stock slips&nbsp;&nbsp;Investing.com India"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO reports Q2 FY27 net sales of INR 53.8b, up 26.2% year-on-year - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjktU2E2ZGxnMWhRbEJ4OVVjSG1oWWlLSzcxVnBMRUxPNnFHV1lfNGZxbUlFNGRlZWpUZWo2RHhTNXA1MVhtOW5kMThGdnNDYUVnUkFUMGkxUlBDTGs2cEdpYTM2b2NnUzdPTGVWLWJZdFQySmJmbUg4aTRqa1Bpdmx0cjk5dWMwREREQTdxZFo2d1FSSV9PS00yTnhpNjFLel8xTw?oc=5",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T08:00:00+00:00",
+      "summary": "NALCO reports Q2 FY27 net sales of INR 53.8b, up 26.2% year-on-year&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO reports record H1 profit of Rs 3,837 crore, up 54% YoY - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMkV4NXlCcWlYcFFjNHh5VE1iWWE4Mm9BelhlNFhCQW5hWWJ3cHlYNTE4YlZaRnFQNkoxeV9PU2Zidm9hTjFaT3NUMURYVlBQa29HYWhRMlo2RU8wX0dkS2tYa0VISW1RZUtRdTR0WVZ6QTlYSW1GUUtwSGRNN3R4Q1k1c0pPY1VVQnViYmRzSnAyajlh0gGiAUFVX3lxTE5BS0NITTJIdDlROTVHT3pDZk5oQWhhZEU5WXBjdnlmWUZqRkxWbXVmUE9tMEpzNlRpZjAxLWN1VVZQckZET2NRbE9xeGg0ZWQxM3JubmNDWmFwV1k5WThHZGhfMWc2aHhNYlVwWjlkLWM5aENXU0N6dVV3cHI3THNwRFJYOEo3Uk9vWE5hR0ZNQnRzai0yRS1pdG9tTW1iZWhjQQ?oc=5",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T08:00:00+00:00",
+      "summary": "NALCO reports record H1 profit of Rs 3,837 crore, up 54% YoY&nbsp;&nbsp;PSU Watch"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO sets Rs 4.50 interim dividend, November 6 record date - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNHl0RktuRzJWcW5NbG93eTdSWDNWMjlsTEVsdXRXZC15eXVFMkdGaUZsWi1DM1R4SHRDbVlXVk8wUDdoYndqNmg3Q0FyR2xWQlJMSzJxdmZKTlc4RXNZTDVvY1VPRmxFeFloUU83My1GTC1KNTRPaTNXNnVLczNWV2lfVEo1ZmkwbEVsVGJaWWowRURETWQzSlE0bXY1QzJxRkcxRzhjcG5mb1lXenJBV3FLLXRIZFNYdnIxY25YSFZwb2s?oc=5",
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T08:00:00+00:00",
+      "summary": "NALCO sets Rs 4.50 interim dividend, November 6 record date&nbsp;&nbsp;Multibagg AI"
+    },
+    {
+      "source": "Google News",
+      "title": "Hindalco, Vedanta & NALCO shares fall as EGA restarts Al Taweelah smelter; aluminium prices forcast at $2,800/t in CY27 - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWHdpQVJhYW1VOFFOaVRsOGNia2dwbDBYWjVKQ2FHMXNvMzZLNUdyWEpIRDV2aUh6NkJEdGpibVJySkxLUTVGenZIcDlLY1QyS0NtMDF1aTR3Tkc5a1VpRVNJN0V6MUpSNFZ6NkVPekVobzVlOGNtbWNQb3lXVDJlMFlKUlN6MFRHNHYzcVNJRWhtckZJLUswZ29oQ0JxREVvdHFkOWJYWlcyWWlaMDNqMm5YdVRRRzBDZTZnZDlhVHA4RkN2NWV6THNQR3B0QlBTQURvWGJ2eW1QdnJRS1NPQlZ3?oc=5",
+      "date": "2026-10-26",
+      "timestamp": "2026-10-26T07:00:00+00:00",
+      "summary": "Hindalco, Vedanta & NALCO shares fall as EGA restarts Al Taweelah smelter; aluminium prices forcast at $2,800/t in CY27&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "Here's why Vedanta Aluminium, Hindalco and NALCO shares fell over 3% on Friday - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSzlRN3l5WV9WMXBTalhGbHhYOFI0Vjh2YTlQYUJSLUpLM09xY3otb0RJeFdjb1E1NEdCN0d1YUp5OUVib3pVblF3c1Q2WGtwQVIzeGJ6Zkt4NEpXeERzTjhQWmYwdXMxN1VMRHJsbXIxQmtjbURVWHdmTDBXVXhTRWxjUFozcndsb2lUR3ZOR0VIZTRYRFVhY3dHOVlYaFc4RV9oT1JIeHkyS1ROTV9pNGFoYVRKMTJRam1hMHJFYmhQYXZaMHlwOXZR0gHPAUFVX3lxTE5oT0dMX3ZiR3B6aGVVbE0wTXZDMlhxSmtGUzc2a0VzclphS1lPZHRkZFlvQTZiVzBtTS02VHVfZjFjTC1sUC1jVDRMQ0U0RnFUR0VDbkNMUVRVWUc2MVd0TTQ5Z0pyVmhhMmVnVllkLUt4X2hhbXpheXBNMktHeWt2UjdQcGtyTl9rdWQ4OWwtMENYMDF2N2dHaFZkOVFqRzA0enJFQjd0dVJwa1hnU1JmVmpRS2x3ZEJrWmFDdFZjeEVhbWloZExNMFJxcGFMaw?oc=5",
+      "date": "2026-10-23",
+      "timestamp": "2026-10-23T07:00:00+00:00",
+      "summary": "Here's why Vedanta Aluminium, Hindalco and NALCO shares fell over 3% on Friday&nbsp;&nbsp;CNBC TV18"
+    },
+    {
+      "source": "Google News",
+      "title": "As Angul smelter expands to 0.96 MTPA, NALCO turns to aluminium fluoride supply security - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXU5VDZXZWdvMnpTVWxSaGtTU09kQjYwLXpBcmlyYjZZd2QwLTdOVnFqYnk1VmRWYUVXR1dXWngta095VGtITFZ4eExOcGVmcGRxdkFOVWRPVjFaeWoyU0lONWhweHZfYXRfVUplNjVGd09XdzJlaEV0Q3JuSWZ0akljVl91MUpuOV9RV3RGM0F1dnpHOXFRMkhXajZDVEljQmtKaHJQYU9ld2FrZGJGRjlsS1hZd1pHblV3Sm10S1U0dw?oc=5",
+      "date": "2026-10-14",
+      "timestamp": "2026-10-14T07:00:00+00:00",
+      "summary": "As Angul smelter expands to 0.96 MTPA, NALCO turns to aluminium fluoride supply security&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Extends EOI Deadline for Aluminium Smelter Raw Materials to Oct 30 - Shanghai Metals Market",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbVBsZXpsN1dMcGtOOGJjeWtOdk01X21zWENMS25FZ2J3dEtiTm05VFpORk9RRVJBSWhJUUc2dThvOHBCZHV4WUZLWjlXNjRSV1VzbEdKdHh2Q1RDb1VnTEZDTXRlMy1TcTdFQ3lxY3FnUDVoYXM3eWNJZk44OWFSUlpSdFNjd3k0aUlDOTNYT2dOZHZ5d3RpSkJ0djlZODZ0Q2xLTFhxLU5UZC14dFFiMW5PTDFxaGJZeE9URWw4MC1mMHI0Ymg4TzV6T1A1akVyYUtuX0t6VWlydHMzRGtjNA?oc=5",
+      "date": "2026-10-14",
+      "timestamp": "2026-10-14T07:00:00+00:00",
+      "summary": "NALCO Extends EOI Deadline for Aluminium Smelter Raw Materials to Oct 30&nbsp;&nbsp;Shanghai Metals Market"
+    },
+    {
+      "source": "Google News",
+      "title": "Indian Hotels, NALCO among Ajit Mishra's 3 stock recommendations for today - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTHJHeUtfWE94RGx4ZDBrSW8tNi1zeVJKVmhuNDVVdmhISHNiVDdQRk13QWYtZkpjSnNqWUtzcm53YXJGTEFsUHVMQnJ3QlM2R0s5ZlhGUnV1WXBKelNEY0ZaNVhrNDdtN2VfNWhySzNuc3MtQmlYazhrMURFcWh3aWxhNEdwbDFWT3FyM0kxeEV3Q1BZR2pPMjMxa0w3UmVkNDl1ZUR2VVh3dGFUWWpKTU1ONUV1amdDZVJlUjV5NktTWmlSamhBemgxS1p2cFBvcHpSOXR30gHbAUFVX3lxTE40U3JUb3FJWE5iQXFLa3RlbzROeHRFQ0dlN2VCU1FHVWRPU1VCYk9aNEwwWUVzZUZ3V2dEMlJhX1NoQ1JoWFFnR2djRXowRmhKT3hvb2NhNHozZ1NSd3dreE5ScEJMLVpKaDJIWmQ4SzA1dlpIcm9vb1M2M3d3Y1pGZ2k0bTlWMnJRQXFZOGFVN1pwd1d3cGxXQWp4cEVqcHZDV2o2WUhLQXhfdHhoT0xZOUlIWm03c1RaT3pRY1BlTzBsdnctcUs0QnFKWmNzcUl5VWQ4NzVSUFk3Zw?oc=5",
+      "date": "2026-10-08",
+      "timestamp": "2026-10-08T07:00:00+00:00",
+      "summary": "Indian Hotels, NALCO among Ajit Mishra's 3 stock recommendations for today&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO to reach ₹190-200 billion revenue as ₹250 billion FY31 expansion target progresses - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMV93b2Y3c1duU2FkTDJ2bWZud05LWENGNkhQSlJUQUxFVnhFYTFKZ0xGZFMtdFBfS0paZ1R1VWZSTjZ4eEI5N2dMYlBXMExackQyQ1RwRWFmaTNsTS1ZUHlPbFdpaF9CRnRRZmNJMGlTLTVlZVdMTkJpb3dMTHI4VDFTY01MZy05bFBxR0x2N0ItWnFoMUVVcXdLVFVWRy1sUGw4SjRHWWFoZDljVVdDMXpBcHF1RVFnUDZpM2JncW0?oc=5",
+      "date": "2026-09-30",
+      "timestamp": "2026-09-30T07:00:00+00:00",
+      "summary": "NALCO to reach ₹190-200 billion revenue as ₹250 billion FY31 expansion target progresses&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco sets sights on expansion: Rs 25,000-crore capex drives capacity growth by FY31 - Telegraph India",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbVNMNlJHMUgzaVZ2RjVCSmhUTGp0R0dXM2I5NUFDQ0g4NzEyUGpyaGM1bHVPNFJjZ1FYVXhBU2NYbmZuT25fY1BmYmpnandXdHRyODZDQ1dkV3g5Z0d6QU9RbXZCcXFyZW01NnJzdzVlVi1zOUIxcjREMFhzZXl6ekdyeFJfX1VmSXhTVUZpM3VETXo5ZUpCTVhBWUh5N1hTRDQwTHcxd191WE9HVXg0Wjk5Tm8xQjEzcjdzNC0xd1NrV3BNSFhGX0x3alMyV2NLREHSAdcBQVVfeXFMTXVlUTRGemV1cHpIMENwYWw4LW1QNk91S2RPVmF1U1NIMVNteFlJeWRaSk80WFJzdHp1RV9Lc3BKVE5lX0k0YUcyZmFIdmdELWZiMXN2eVBFcDZIdkJHa0UyZVktT0xIWkpZTnVSQXA4NHhtVFpRQlRzYVJiOTRKQ21Scng1TWpEYWNQYldPRFBQcld0TzA3NkpTemNMVi1saGpxWWpka0IxcGRORlQ5aTYtZEliay1DUnpmY09SVGRhT09rdzFfVERpNDBWS0tINDVZbTVRcW8?oc=5",
+      "date": "2026-09-30",
+      "timestamp": "2026-09-30T07:00:00+00:00",
+      "summary": "Nalco sets sights on expansion: Rs 25,000-crore capex drives capacity growth by FY31&nbsp;&nbsp;Telegraph India"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO pays record ₹11b dividend to government as Angul Aluminium Park draws investor interest - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT3Z0LTJQTV9BY0Fxd0dVZXhka3kxQ2ZlMWNjbFVuc3pTQWFFSGNTZFVDeUZFS0xPZ3dhMGtIVkFZY2pfdXB3YTdEendSc3Y0TVpveklvdEJkX2ZHNG5RamFDVlhUZVdvcFg1dHl5WHJkd3pSSnYxTGhITlNTRUtURXJBSTg1bTdDQ1I0VWUwUFFWX2pZekZQQVh3eExqM0J6NzduZFNveGlhQ3JKbWVWTWlfMlJOOE10WXNvTTJ2VkRvVFg2ZmhCbA?oc=5",
+      "date": "2026-09-29",
+      "timestamp": "2026-09-29T07:00:00+00:00",
+      "summary": "NALCO pays record ₹11b dividend to government as Angul Aluminium Park draws investor interest&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO’s Angul Aluminium Park targets deeper value addition through downstream manufacturing - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSkpva1NPelZ5REZONUlYQUJPNkVmd3pSLUpjVWlRa0hCUDJDdkZvZzlaUGk2bVplcmp0d2VScFp1R0tGbWozNHNvaGdCODRWSHdJX0F3bnU5c2ZjTkZ3T2NjYU1TREU4SjJUeTVncFdhandKRE1QcXpZT2JobVowTFA1Y0pjX0F5MDgxRVE2NkN1VG5QdXFqOUNwT0J2a3RJdVJUVnFWQmpQTDFwUVhWYjY3WXhZallISTM3eTVxQzhpbzJkdmc?oc=5",
+      "date": "2026-09-29",
+      "timestamp": "2026-09-29T07:00:00+00:00",
+      "summary": "NALCO’s Angul Aluminium Park targets deeper value addition through downstream manufacturing&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO showcases investment Opportunities at Angul Aluminium Park at Investor Roadshow in Kolkata - Odisha Barta",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWE9ack9PRnNvaTNqX3VaSElKcFNjNTEtUTB5aHdXSmktRUtaaTg1ZzdJNWl0OXJFdXRMYWpScHVOYUpHWkppUTZQd1hDUmczcjlkeHc5aVVkNllUWXVTbjdDZDEtalVQUDBabXIwekNhenRMZXcwckJXTndtalB2a1pUWElkN0N0Q3NVT3dYX2Q0TmUwZHlnNEY2ekZlNFB6Q1FBaXNHUjFfd2VvQ1BZNE5SRngzamtQcElGVXFB?oc=5",
+      "date": "2026-09-29",
+      "timestamp": "2026-09-29T02:10:02+00:00",
+      "summary": "NALCO showcases investment Opportunities at Angul Aluminium Park at Investor Roadshow in Kolkata&nbsp;&nbsp;Odisha Barta"
+    },
+    {
+      "source": "Google News",
+      "title": "Sustainable mining spotlight: NALCO’s Panchpatmali wins 2025-26 environment award - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2xZeTBhTjVkdEliWGNVSUxXUWhJUUVtRnU4ejdGSndISzZNdXVpTWRkOHdzY2Y2al9rRGhTMXQxZW9nMUtyNlk4VUZwaTMxUWtkSFN1WDB1U3hlQ0JXRllLTjQ2NDA1Q0t4STRRU2F6dXJDRnB4SmhlTHN5WWlVTFQ0Szlna2gzWkc0cUwzOGpzTFFOeHVtcTltbGgtejJzZlNhdjJENUhnZzlrRExxSk16blJXWG8?oc=5",
+      "date": "2026-09-25",
+      "timestamp": "2026-09-25T07:00:00+00:00",
+      "summary": "Sustainable mining spotlight: NALCO’s Panchpatmali wins 2025-26 environment award&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco promotes five executives to director roles - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV19PcS1nVlQyR0gwdXYyZzlGQlFzNENZY0RfX0dZb1N0UF96TjQyTGxTUzdhLXFHdjJPMFo0NXlXekozeXpnaGM1WHJMZVJVNnFVenRCeHhJV3lhM0FtaWNUU09sNmNvbHVsQUROSFhLMktoejRyS1Nsdl9mYTRzQ3JYc2s1NF93b3BlTGJVWkoxMHVVZUFBX0trY3dCRUx2Nndieg?oc=5",
+      "date": "2026-09-25",
+      "timestamp": "2026-09-25T07:00:00+00:00",
+      "summary": "Nalco promotes five executives to director roles&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO to cut the import cord; invites EoI for aluminium fluoride and smelter inputs - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDkwQmZDTW9TWVJQRHotOWJQT3ZGSVNQTEhhLVpRZnFUMXZNa19BUXhlVjdZMTZQRm9Sb3o2N2JhWFBfRl9OVjdQRVRxbVhSMjEyVDJ2LUdoMW94ZS1HWWpkNFNKTzZiUHZrRVFvVWVLS1Jxa0M1b1pDY291czI2QjlMNHNTWjFNTzZ5RkRHbUFBRjRXam9EVFdBVTZXcm1lUW5nc2R5cFl4dzJabTJTNDYzZ09BRUZzTHJZ?oc=5",
+      "date": "2026-09-21",
+      "timestamp": "2026-09-21T07:00:00+00:00",
+      "summary": "NALCO to cut the import cord; invites EoI for aluminium fluoride and smelter inputs&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Signs Technology Deal with EGA for Angul Smelter Expansion in Odisha - My City Links",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNDEwX3ZLZkhvbDFUSmF2S0cwNEdOVlNQcFdpcm9vOURNaUZEWXdxU0xzLUFVNzhPbFhtUkpwUGZaSGM4am83Z2s4MkV4cnFUQlI2UGZJVWxRMk92M3h6bjB4a3NoaE5JQU5BQkdnZ09ZcmdzS3NUSGNLR0ZVYUpNZzFVaVotbUlPZUJVS0xnR0FJY0E4cjhTY3hCbkR2TFlhWU8w?oc=5",
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09T07:00:00+00:00",
+      "summary": "NALCO Signs Technology Deal with EGA for Angul Smelter Expansion in Odisha&nbsp;&nbsp;My City Links"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO shares investor presentation ahead of September 16 analyst meet - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR05uSUwyanBxeFAyMHJRQmNvOGNtRXdCSWtNbDVZZ3R1Q3luOGNKR2FUX09FWHc3LUl2enFEWUM2Z3Z4cm84RXcyVFBSX2dLemJGbVp5aVoyaDllTElzdzR2aEtHbi1semQtT2x4dkQ1M1dQMnF2dGFySkFjQktPOXlHZ3NmLWJtazEycmxkaThpckw5a0V4NXpiRXNmT21fdTAzLQ?oc=5",
+      "date": "2026-09-08",
+      "timestamp": "2026-09-08T09:07:24+00:00",
+      "summary": "NALCO shares investor presentation ahead of September 16 analyst meet&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO picks EGA’s DX+ Ultra for 0.5 MTPA Angul aluminium smelter expansion - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYkk4b1E1OUFwUERXTHA2M1UtYkM5blZXSkpiT1dEQmk0d1BXVTV0YlpGbU1fRjJMVEthNTZyWkRLclgydWNXVjV5S3E0TkIzNnJMbUM1TEU3cEIwa3hkRHhYVXlqbEUyNGM0S1hDMGNQUHREY05hT25rMWl1Nk5pWkxvZ3hwT1FJNW44QTNUR0QyOEhfYlRBWmxoUExTWEtoMGwyWE5GVDlWd1k0dUE?oc=5",
+      "date": "2026-09-08",
+      "timestamp": "2026-09-08T07:00:00+00:00",
+      "summary": "NALCO picks EGA’s DX+ Ultra for 0.5 MTPA Angul aluminium smelter expansion&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO partners with EGA for Odisha smelter expansion - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFh2TV8zVHhtd1hVY2Nwd1N1Y29pUi1DZ2RfUnpPc281VFRtRlpmcHlMMl9zMVdOUmpQcmlrSlhzWGRfZzA1Um1WY3dwdWRyM1BxdlFsZEVpb0ZMOWRaT2I1ZGUtb0RGWVgwc2Z0WFlybHo0NzdUNFJfamMwWXBDbHBranpURGNjSjVmZkpQUHpfY1hodjVV?oc=5",
+      "date": "2026-09-08",
+      "timestamp": "2026-09-08T07:00:00+00:00",
+      "summary": "NALCO partners with EGA for Odisha smelter expansion&nbsp;&nbsp;Kotak Neo"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco ties up with UAE's EGA for aluminium smelter expansion in Odisha - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONFczdVplblJ0TnE0NGtoZmtVNmdyenNKcENkQjlLQWg1b1gtekhfSmtuV09PdXNwckVTLUNzRm4tdzVMYzJuaEE0S21PdHp0RmVQYnBmRU9SQjA4Nzl0U1JpakxzMTQ3dG90eU9UZnNBYzlyOWNQd1VRa2c2c1VjSFY2QjJvX3NaTzRSb19nT2RzaHFwZjJET0lOVkFJbnNJS2Q1cEZtalRWdng3ZWRGZ09yOXRxNEU3dEJmNDh1SUd6QnptNlR4Q3hyWmdsc2xjWkk2X3hn0gHbAUFVX3lxTE1jdzJzQmYxVVg1MlcwaXY1anp4UkZ1bnZIZ1FPdUpUTVVIT29PR0ZocDBxQUJCOVN0NGhVRVRTazRMc2hDa2NFaHRwUEJGaUxyeVhvdDNmSEd3ZnJYMDhBUi1YTmJpNC10QVhCZ3ktRGRReVFBZVZPQlV1T21ZZDhHYlNKYlVhQVI3blk3ampTUXJ4b1QxMjVQdmpQeFZneFdjMWhXa3JwcENYdzJldUozU2lva29aRmJwUTFHQ1RaODNZcnFGYmFnbkhXUnlILXRKSjhoZmJVSGlPWQ?oc=5",
+      "date": "2026-09-07",
+      "timestamp": "2026-09-07T07:00:00+00:00",
+      "summary": "Nalco ties up with UAE's EGA for aluminium smelter expansion in Odisha&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO signs EGA technology deal for 0.5 MTPA Odisha smelter expansion - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3JraWkxUjdMWWFUMy1ER29YcGFrVHBaaURBd3NpcmNuWWpqcW5aeExWRGlmdFk1Q09raXpNZE9KRXdoaFFOc0FkdEhDQjMwZklqTkJlWk84aXIwX2kwVjNJYXJuMl9HMURTUDRVaktjdkltcU1jZGZ0TXRPRU8xUXFWNFNYZUdaRDh3QW9CVGc1cldad2tMMDZHeXJkT1VqNzNvNGxQOEdzLTBIR0NJTjZ6QXBlTjJtUG1V?oc=5",
+      "date": "2026-09-07",
+      "timestamp": "2026-09-07T07:00:00+00:00",
+      "summary": "NALCO signs EGA technology deal for 0.5 MTPA Odisha smelter expansion&nbsp;&nbsp;ANI News"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO signs EGA technology pact for 0.5-MTPA Angul smelter expansion - PSU Watch",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkZXN0Rtb3BWZWpqakhUM2NEbExHZWlaa2VQRVVoN29NZUZrSnNfM3h1LXhSNjFTNEp0Q2QtNjlXR2ZnS2ZBRGVlQ1Z0ZXNfUjl4eDl6elhFM3YzeDUzOTQzdFotczBlT2VSOE0wNVV4OWd1eE9QSEpweUtQbmRCNTRrZUVBaGhSQlZIWUt5Tl9od2xOZ285UDNjVG40X0l1WVHSAa8BQVVfeXFMUExlTGhTU2xrVjVTbmhNUTFWWFVpeXV6dnp6XzhScVFMWWpYc1NNV19lZldFTG52VFJwZ0ZUMG5DV1drbVZBaWMzam5XZ0E5RHEybXpWdU10dG12b3FvemZQeVdBNWx5bHFpMTF5d3NxbkdXZTYtb2FzS2l0dF9waEVEazFmTmFmWEliV3FyTWI2d2doNDZJUVM5c0J4YTZqNFY2Njk3MENqdmRMc0VEOA?oc=5",
+      "date": "2026-09-07",
+      "timestamp": "2026-09-07T07:00:00+00:00",
+      "summary": "NALCO signs EGA technology pact for 0.5-MTPA Angul smelter expansion&nbsp;&nbsp;PSU Watch"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Posts Record FY26 Performance - Machine Maker",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wWXNtYkFqbXkyQWJJNG5FWHFBSXhPbG5nVUFCWFN2TDRlcmxuYUxtZHdZRWQ0dktlc1NpUjRXaHVlVXMwOE1ESkxrS1F3QjBnNGhWZ1I0MXpjR1dVRGd3TTU4dk9QaUljNkw5OXpZNnJDV09ROC1hUw?oc=5",
+      "date": "2026-09-06",
+      "timestamp": "2026-09-06T02:59:48+00:00",
+      "summary": "NALCO Posts Record FY26 Performance&nbsp;&nbsp;Machine Maker"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco faces ₹28.6 lakh fine from NSE, BSE over Sebi non-compliance - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQkg0NGQ2NUdnYnF2OS0zVmc3TDItXy1BZlRiNlNndFppUkZ5WTR4dXpFcGNkZmdkclBrd2hwell6dDBVRzQtbG1Nc3BDZnRnUGVMbERRb0VZQkw0UnpiM2JwdWtkc2U4WnBIR2J6NmFoYzN1WFBMSkhWd0g4VWhiSWdpSjM1QzRYTUtBVWhfbkhvZUhGSlFqbVY0eFVZN2d4Vm1vYUppTEFYV1Bza2g5emRwdnM0YTZBOGpZZkNrWjU1bE9kV0VjWVoxUEjSAdIBQVVfeXFMUDBUX3M2d0QyZXFrNVFfQ0FnUlVfV29mRWZlWXNLWktuRGowS2dleC1XbFRBZHlxeUZQRUNBWXY5S1REUXB6VnFSOVBwWjMwOVh5LVpZdzFZVXNwYVhhR0sydUNSZ05lei1Wc1ZZR2RyQUppbl9UNmw2Ulh1RnNGdU93Si0wZkQtdW44eVRBcUplYXY1WEhOVjhGNi1pMkkyS0JuNEU3ZWwybEZPTzlRTjdzZnFZM0RYWm9jZHlEM01ybkpndkd4TW9KT0Q3VlZNZzBn?oc=5",
+      "date": "2026-09-02",
+      "timestamp": "2026-09-02T07:00:00+00:00",
+      "summary": "Nalco faces ₹28.6 lakh fine from NSE, BSE over Sebi non-compliance&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO's record FY26 sets stage for major aluminium expansion push - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2NuQjdTT3FHNE80aEVfQ1ZrZTdpd0taSHRVaTZuY09uOWd1ejdoNGxoTGxqOHVmR1dsVmJxT3JxRC1oX1BvX2NmeGFjcDV2TkpBZ1dycVhpRFVHQ3hqTG81eTlUT2dpcGlqZHJZbm4wS3JTTG16T2hVWU03ektHWTVqdDNaNXduTjk5UHhvRzJHSkdXRDFOYzRoUjJHQnZGRE0wQw?oc=5",
+      "date": "2026-09-02",
+      "timestamp": "2026-09-02T07:00:00+00:00",
+      "summary": "NALCO's record FY26 sets stage for major aluminium expansion push&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco gears up for next growth phase, steps up ₹30,000 crore expansion - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1g1QXBlRmlhTUFuNXdaQUk4Z1RmS3N5Wm45UWFJX1VfcG5FcEZpMHJxVHNUc1hRc1ZYdzl2VkdNLVpMeVpQN1ZMTTZ3Q183aWpaWXJoX0htYXA5SXRWTjJ2VF9neGE1bVU1TVNqd3FjVnVrQ0JHUS1QbFl1Uks1czQ5RGY3SGt5X2swOE9BNTdUZl90Z3VGcl9nX2pGTkZwRW16SXprWXFDU0g0Z0NhVWk0RTF5QmhFcjU2SlB0Y0hqZGUxX01ZdC13V0xfUlZINWww0gHYAUFVX3lxTE9ObFRWb1B5RUp5WElENkVkekdGcnN2dnFhX2gtUUEwMU51al81ZEN2T3pJc1ExZ3lKNzloa3YwT0RlTHo5ejQ3YzgwUjNuOGhlNC1WS0VqdktFczFHVTFvZE9oQkpkekFSYUw1ZE5qc0Rub3dlczE0cF92eEtTbGV3S09DcWJvX1dIMF94SFpGR0V0YktlOUR5TXFabDNqOHZ4N25SV2xONmg1ZnRsX21ESXk2R004UjZlRi1FYmRMNkJELWFYOFg4ckNET0lIb19DTzMzNFpsZw?oc=5",
+      "date": "2026-09-01",
+      "timestamp": "2026-09-01T07:00:00+00:00",
+      "summary": "Nalco gears up for next growth phase, steps up ₹30,000 crore expansion&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO reports record financial, operational performance in FY 2025–26 - OdishaPlus",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb09PVHhpTC05VFRPMEZHdEw2UzBZYTRUODNPc2tONG0zYnJKNjNqNmZtaXVNWTJHcnZFaFRsdEcwcXNlSjNWc3hveE9HdVVOTGpILWRuSnpuTGxZM2huY01YWWY1V2ZZSVhoMmlXRFJsRnBaWWhiblkxQjg5TjlSOGU2SGFqZm1mVlR6YmQ3aw?oc=5",
+      "date": "2026-09-01",
+      "timestamp": "2026-09-01T07:00:00+00:00",
+      "summary": "NALCO reports record financial, operational performance in FY 2025–26&nbsp;&nbsp;OdishaPlus"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO shareholders approve FY26 results, ₹1.00 final dividend - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSGRiNGVKX3JxUzlRdFB6YVl3SmFBdDFJQ1lCVTRURTJzREhndXFSLWptNE1rQldQeVBKRjZpUWZXcW5hTzl4dkFnQnUwNmNlYURrNDZIcmRDb2NnT1RRQldsQ3cyanZkTzNxQVhNcERleDhDSlVmWXFaRFJGN3BVS2dSV0lDQVgyUzRjNFpPczZYblhveFZIMDlGZFVLRktkRW1LTW9SV0tHYm1uMzNVRDdOcHljUQ?oc=5",
+      "date": "2026-08-31",
+      "timestamp": "2026-08-31T07:00:00+00:00",
+      "summary": "NALCO shareholders approve FY26 results, ₹1.00 final dividend&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "National Aluminium Company Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaW9UYVJoUnhKWHZkUWdrWFM2ek04UXZ0M3ZFRy02ZXdKRERFb0JuWFhST0s5WU5hWk9pZXhkVTdSRjJ5NjF5bHBiOUE2OEFqZEQtWnA0c2VEY2ktelpwNXFsTlM5Z180Zmtic216Zk5zaTZCUkI3WnJjNUIwUmxBQkdn?oc=5",
+      "date": "2026-08-27",
+      "timestamp": "2026-08-27T19:09:49+00:00",
+      "summary": "National Aluminium Company Ltd Share Price Today NSE/BSE Charts&nbsp;&nbsp;Alice Blue"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco signs land lease for Pottangi bauxite mines project - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVRnNWpmckVLQ2s1alRSd192Z3lsdkF5OU1zUTBWdTZ3ZXdTVkVnd0R3VzNHNXFjZXkwdkdGTGt6bWd2N1JBb091VTZUZk52cnNialpBQWJLMzB3QkVOeVV1Ynl3eThhbk4yMDNGcFBweVFuc1c4all0akhfdkU0QnRqZUFKdU1lelZZVGVPczFlaGR5ZUJseXdCTDJuOXc0OTFSMktwT2xrSm9feG5jbXRVTVRCTGtWNjI1WFNKWlhGaXJRenBzWWZLMV8yZXZaT0HSAdcBQVVfeXFMTnJKQWE1QTlmUE5hMnNOSXNzR01EOW5weDBJc3ZRcFZJekhJbnZLX0lHVUc0aTNqbjEtdW1oVlFFemZRemVOWHN5SzNZdmRRYjlhN0xKSTlzYVZVaTN0VXktd1M5RHN5SFBoTU03S2t0NGxFUTRWeDBvbm9NdjM5MmdfQ3Z2ajROaGpLYW1tSV9QUG51bE1CRFNVSU1nNUdVbWdMOURaMGQwaXJLOFEtaEJLMVpVUVM2eGNxa2NoR3JSVjBHRUdBTm94bkVXTms2VnJoMTRiRVU?oc=5",
+      "date": "2026-08-25",
+      "timestamp": "2026-08-25T07:00:00+00:00",
+      "summary": "Nalco signs land lease for Pottangi bauxite mines project&nbsp;&nbsp;The Times of India"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Collaborates with Research Institutes to Advance Industrial Residue Valorisation and Critical Mineral Recovery - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kaUVhWFVYTDdpUjNYdXJDSXdUaGxhVnh6QkxhUXk5cE83RHFNRjYxeF9vV1lBUWlway1TdHdsM1NfT2JFMFZ4dVd5R3VlM0d5eEZsM191Qkx5ZzZtdnB1ZTNXaGgwZnFX?oc=5",
+      "date": "2026-08-18",
+      "timestamp": "2026-08-18T07:00:00+00:00",
+      "summary": "NALCO Collaborates with Research Institutes to Advance Industrial Residue Valorisation and Critical Mineral Recovery&nbsp;&nbsp;www.pib.gov.in"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco launches pilot plant to recover value-added products, rare earths - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONUwxV1FBejZ5VmZ6cFhpZ2RhRFFEdnZWS1VpUFRpTWFGZFZzQWd1ZVVvMC1OeVY1X19USE9kMzNOcGVhdmwtMHBvb2F5ckVySnVjc3ZEc3luRG9HbW5tMWZ1Tlg3V2dDYlV3b2w1SEs4M3Y5Y1pjUjF4dEZ2bFFCbnJ4ektpMGR4YUp1VTM0NzJXemhlSmVLYU04cnYzTk5DbGhWdF9NSHFQRmoyUEFWQW9MZW5HX3ljM0tlOUN1VGZYeFl0NEluWU9tRnEtX0NFWXE4LdIB2gFBVV95cUxOZ09RQ2tuUkJ2MlM2Q2NyQXBQV3g1dXpXdmMxbmtvY1JFU0pxd3NQUU1RSWZ4M1VKRmFvbVFpOGcyTlg1VXUzSnRzRzh6d3hxT2V3TVZUYXB3MDhxSEgzcEFFYUx4bmVkdE9kX2w5UkZ2MVFlMXVaM1FyVEs5YzdrOWNZNWlOTUFCTDdib3c2ZXlXT1NUM0VmS2tFaDdUMmw3TVlrVFpyNVd0Q0thbGFmbzU5UEgzWUZtaGVNUVlRVTVmaGhqUTNWVG9tWHNPYk1YZlFKemthRXVnQQ?oc=5",
+      "date": "2026-08-18",
+      "timestamp": "2026-08-18T07:00:00+00:00",
+      "summary": "Nalco launches pilot plant to recover value-added products, rare earths&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO expects aluminium prices to cool to $3,100-3,200 a tonne - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlJiMGhrbGZndkc2eWdHLTFvTmZqNEpMSU1xc1RWV2J0d1lzY3pJVEpfQThJNWZxS0dEQVBnT2Vad0hiM24wNGoyWGw3UGl4YzN2SXlkaWI1UnNEZlNFZ0F6VEpfWDlaNlk5d0NraFlOb0RweVJ3QUpTVTJhUVV3OV9TUU1SWjFpWTdGbTFvT3J5eFp1MHBtXzROaGZHRGRkYzNYZVlR0gGrAUFVX3lxTE1kUkliTDZzUElSN3lWVkUzR0lsdmRHclF6UDdSUFQ0azRCUVF1b0MtakREZWtaQUpXa1d6bV9uY3RXaVh6OGdzNkhaR3gxXzkyb0htZHFxVm9TQlJDRlFpNlk3UnpJYlprRFhST0NxcV9rVTF0bTJUMEJuOFI5ZklZZTJfaTN4NVJ3X21TR2ttX3IzNHp2RnRTdEI3eXVQYTdDbnpQVDBYNVhaNA?oc=5",
+      "date": "2026-08-17",
+      "timestamp": "2026-08-17T07:00:00+00:00",
+      "summary": "NALCO expects aluminium prices to cool to $3,100-3,200 a tonne&nbsp;&nbsp;CNBC TV18"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco shares fall 5% as world's largest alumina refinery outside China ramps up production - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEtvMEt3aVdhMGhVWHZ5LUZuUEw5Tmo2X05NSE1hRTBkMEpxWnlVdXdFSjRVQlZubjlRYkQ3WEIybWJHOFYtY2lOdUhaVE5GY0JaZkFxYTBORFhrWUViSTRUZlRlNTdFYk1kU2NUTlhNV0tUVFc0ak5vWThGR2FscVBXdFVEV2ZUM01HZUQ1cmg3UVRzZFp0MHZiNUFReDJwRDF2WW9Oci1Vd2JBdjZpLUFXdXM4VjBXb01NcTlJLWpneHpxdkRpSkxIcm5mZkFpZkZrWEhKTUNFaEVRaU4tZWtBY3NDYl9QSXfSAe8BQVVfeXFMUEVOeEUzUlFTLUMtM0taVGtlank1V3B2YlBvRWt6Sm5UeExQWmhuOHBhSEhuYzlsME9mMTc5MVdxQ0JvLWc5d0ZmR2V5dFlVUzhVem1XSF9BS05aZXhMbHhtWXBmSEppN2Fid2w0WGMzWXdGYkdpQzQzd1dnZFZUS2NzZzRVTEpGaTFrdGxxSHRaRTNvcmJaTWpwb19VZUtkR01QR09IOEJFSFJQb05MMkZodEpiWFhna3NwbUczRThnb3YyY0VYQVBOWHRmNWNXV1hnRExHbHdHN3l5bkVrTWtsV0p1R1VEOEQ4ckNaWlU?oc=5",
+      "date": "2026-08-14",
+      "timestamp": "2026-08-14T07:00:00+00:00",
+      "summary": "Nalco shares fall 5% as world's largest alumina refinery outside China ramps up production&nbsp;&nbsp;Moneycontrol.com"
+    },
+    {
+      "source": "Google News",
+      "title": "Hindalco stock jumps 3.5% as top Nifty gainer, NALCO up 8% after Brazil production cut lifts aluminium... - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcG1SaFQ4WmpwalBoTXRuQW5xd0d0WF9hcnVSdTc2aWwyOTZQZ05kdTBIdDloWkFnaDA3UWhvWXBKNGVnU21hX1QzT250bDlWRnBXZlM0SnpMdXNaMFVheThUXzBTWnc0R0JXWUlreGNnY0F2Y1BDZ0ZUd3VMV1E4QXFWVElCLV9EVGlnOEZFUm5HbXMtS2stSnFXUXNzSXd5ZTNXajB6RkRDLUx6dWRlbWFTZ2Z0QXVzWjlsU0NaSDh3UzBBeEJ2QjF6eERDUjVxS1Y0blZmQUV3RHpLOHRyT05FZ1VhbDlZX191TDVWZEZqTjJJbFVpRHBtSm9zaVRr0gGGAkFVX3lxTE5pSE5yMXVBMXBiOU5Pa29Kc1czZF9KR0J0bXhibDBqMnpnVXNsb2M1R1hjamlpeWJBOWR4d09Namg3Ml9TZGJZZ09XQ3VGMWpmVWx4MHBZLVVtc1Fka1ZCdzJYRU1JUUhDSWk5d1l5cmhnWVM3VVphaERSNTd0TjkweUp6NmdXbkdsZ0RkWXJYeGZqYU1ZT1VlZ0RMM3FGYVc3aFc2ZlpWSjRxcmR0MDNKT01MY1dia3BaWmh5LXNieUxCQ191SnBLRTJIRHZmbEw3eFRxbjhNcld6a0dqYXd3bmFNdC1WLU5FYXhuQ1ZPQXlwQ056OEZ4ci1oX1ExZ2k0bjh6SWc?oc=5",
+      "date": "2026-08-12",
+      "timestamp": "2026-08-12T07:00:00+00:00",
+      "summary": "Hindalco stock jumps 3.5% as top Nifty gainer, NALCO up 8% after Brazil production cut lifts aluminium...&nbsp;&nbsp;Moneycontrol.com"
+    },
+    {
+      "source": "Google News",
+      "title": "Explained - Why shares of NALCO, Hindalco, Vedanta Aluminium surged up to 8% today - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEw2ci1FMGtxNjh3QmVBZkF2eTJCanlVX0xDN29FcDhSamx0ZXIzMGMyQk1aRkI3Rlc3cTRFdVJSQThnQnNWOXFQWkMzcjk0OEdkT0E4Uy14WjBCTTU2eldhLTFYZGZGOVZqTFNNa2hVMlpObVlYTWZaZVFGeXozYlQ3MFhvUHl6aDV5bWR0YU0xYjdqZzFDX012VUVhaGM2WFhNZ1I0X3BYX1ZRak1SVTdtXzlZZXRBREpmbmtMQ0pEMUl6OHRQcVNXZW1Fd9IB0wFBVV95cUxNOXVCZlJNSkgybnRkQTJobkZnT0JqeDQ3bVcwR1g2VU1VeENLbjQ4TGJwR2xCSVB1Vk03THlEUElBMk9pSHo3VDJ0eldKd2llWGI0b0xyRkNzWUZLbkR0LU5ZVk81bF94YjBKdW5GT21pZE5ud0h3TlNnYjFRY3BEWXNLVzI0ekl1Nnp2UC1FZ3RTd09BakR1TXZ6QnIxeVE1LXZiUWI0ZV9ISE13b3A3bFVWa0xKQTBOTnVwTFBwVHRzZTN3NTF2NlFOTkZFQlZmUzhV?oc=5",
+      "date": "2026-08-12",
+      "timestamp": "2026-08-12T07:00:00+00:00",
+      "summary": "Explained - Why shares of NALCO, Hindalco, Vedanta Aluminium surged up to 8% today&nbsp;&nbsp;CNBC TV18"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO submits FY2025-26 sustainability report covering mines, refinery and smelter - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc1NUZ05aT0xQS1lEQ0p1Z0czdThkV1V4bTZLLTFRaXpxZDdJV0NTLTFuWWt6RzAwQi11dmZDMzg2cHhzRGoyRmREczVaMzRZc0RuRmdKR2VBYzY2ZzF3VEJBdkp6ZzFxM0VXVUNsTW8wU0pnNHdHWXFoTllOM3FmYUZHSkhCUHVrT1BWLXpsN2drakdRcWdtWF93RnZWZUoycDdjNUFZMUR3cHpNTzB1WEtPX2xxZDY1cGc?oc=5",
+      "date": "2026-08-11",
+      "timestamp": "2026-08-11T07:00:00+00:00",
+      "summary": "NALCO submits FY2025-26 sustainability report covering mines, refinery and smelter&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO shares zoom 9%, Hindalco 3.7% after Alunorte disruption lifts aluminium prices: Impact explained - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWmxyb0N6b0lwZWlKYVMzb2xQRUpydDZLS3lWdzdjazQzZHRCYUhnTzQyQ0pteDVVMDBlSVpvNHVqWWpqREV1aThGNDB1X2QtdFBMbXNuVWR2VHR6UU9VMHJlOHBKUW5uWDZ0dktjSENDQ19zUlNDeFpsdXNpVm9fWk5MWi1WTDZPY3RKdFgxNjV0SG1WRU5rQmF0SGdrekQ1dXFJMXJXQ0hrd2tKSEd4QTVRRTl5Um1IUGw1eFBZOXBFTDlQSXk0amxnS2xVMWk1ZkszRGgtbU05aEZHQ3M0QlJwb284V3dzb1dKSEZ5Y3VYa2k1TXF3bUhoWWk?oc=5",
+      "date": "2026-08-11",
+      "timestamp": "2026-08-11T07:00:00+00:00",
+      "summary": "NALCO shares zoom 9%, Hindalco 3.7% after Alunorte disruption lifts aluminium prices: Impact explained&nbsp;&nbsp;Upstox"
+    },
+    {
+      "source": "Google News",
+      "title": "News by CNBC TV18 on TradingView, 2026-08-12 — cnbctv:81cb7d882094b:0 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qNXVWbEY1bXdLdGt1YzVZVDNGVXZwc0dmbkg5a054Rzc2dDU3cGZqWm1zS2ZqeF8tMk5kQlN5QzZkZmFpVlZiaFNsczk5S2dxZzhPamNmX1hDbVBrM1U1bm9mcmZFN1U?oc=5",
+      "date": "2026-08-11",
+      "timestamp": "2026-08-11T07:00:00+00:00",
+      "summary": "News by CNBC TV18 on TradingView, 2026-08-12 — cnbctv:81cb7d882094b:0&nbsp;&nbsp;TradingView"
+    },
+    {
+      "source": "Google News",
+      "title": "National Aluminium Company Limited Submits Business Responsibility and Sustainability Report for FY 2025-26 - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQ3YwcWFWdkhJeEEzOXJyZy1XY2RGNElUaWlXZzE3WHRHWFcxVURYMUNFWmpIbVVKRkl6NUFGSDFxSHlyVmROM2RuWmFIR2M1ZzV0MW9PeGdwTjgydTY3SjRXVDVMYWNXQ0d2LWdyZW1GQW1WLWl0eEpqUWxqbVJmZldid05mT19lbzBHTmJfa2pDN292UTBac3N2TGM3VFgwNzVSc2p2enRSa2VvNkgzbnNJVmVYeS1sNmxPa0ZwUng3SEM5NjNvRlkwbUF6cGZOTXlGNk12OHNlb1VDV3V3NUJ2YTM4bEN4Q0l3ZkZzVmw5MDVhVi1N?oc=5",
+      "date": "2026-08-07",
+      "timestamp": "2026-08-07T07:00:00+00:00",
+      "summary": "National Aluminium Company Limited Submits Business Responsibility and Sustainability Report for FY 2025-26&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Q1 revenue climbs 39% as higher aluminium prices lift PAT to ₹20.02b - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSTBYcFFFLXQzM3lPcllxR1VZMnJIY1VlRzk5cDJTYU8td0lDUkZBRXJNejRSR2VGaTF2MGd6TkVMd0tOUzlsTUpsbVpDT0FNNTJzbF9MZzJSX3NhNXB3SzNHSGpvMXJoVlFic2NsYXp1RUtlaGR4WVJhQzR0bjV4VmJfbnRicm5UQVc4d0pBWERkd3FoSHlpZVgxOU9GWHRVaFBzRWJaa0liZUp4RGZvbkZGME5ZMzQ?oc=5",
+      "date": "2026-08-03",
+      "timestamp": "2026-08-03T07:00:00+00:00",
+      "summary": "NALCO Q1 revenue climbs 39% as higher aluminium prices lift PAT to ₹20.02b&nbsp;&nbsp;AL Circle"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco fined by BSE, NSE over shortfall in independent directors on Board - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQVVrUnY4UGgzaVBWcC1uNGNpQVE5MmhyY292N0NIaHRidGVPYlZrUmtVQnJHbDZMQ3h3ODBGYk5XMlp3eW5lR28zUkRtSE9NZ2dQcGVwLXg5dlZDMzJjWGJ3YnNkaE94a0ItUXNIM0hEWW5PNUNiYlU1VTg3YUVEUlJiMkRraWx6VjZiNHc0OWg0VFNFTUk2UHZ4cExZQ2ZtakxwMzlXaG5aOVhvZVhGX0hobk9uRHNSeFMyRTdPbzB1RzZJZkxxYUR0QWZLYnA1Sld0UXR2SdIB3AFBVV95cUxQZHRlQzdKWHdiM08zTlBpMnk3NUlkQzNEcmk2SG94ODFEVG9iUExLMnZ5MDN4QnpVWS01dndKa1NEbXdWWVV5QktOSWpwdmlENWJPbndyd1dRNmQ4czRLQk9XNUtGel8zZ2sxX2pmeTFrWHVVaklVRUl4WFI3Umx5V2hKQVFlSGpKNWdYTEswZzBQZm9UdlV2NkNNMHJjMWRiSkQyMC12Z0tUbm9EczVGUWZxWmdwS25RcXI3dTAyVHd2bDlNLXdyUjFEMGE4U0VCR045Q1NQOTNhcnZV?oc=5",
+      "date": "2026-08-03",
+      "timestamp": "2026-08-03T07:00:00+00:00",
+      "summary": "Nalco fined by BSE, NSE over shortfall in independent directors on Board&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO revenue surges 39% to ₹5,400 crore in Q1FY27; outlines expansion roadmap - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMk5aeU5NMGZZcl9BckJJOXBGRjVwSUw3czk4ZWtVQmFjSFdGUU5sdlhKMEl3dXFWVVh6aUJqaVFhM2VUYk5Sa2d2ZGhQUGFYbS02SUFGaE9Ia0M5YUZwMlBNVjFNRVA2bU45NmZ4RWdsN1RJZE1tN1BHcDl5czQ0S2RTS1ZZWTN4SU0yZ2xtQ3diV28yZzZ2cmszbm9kNEpXQlNUNGx4N2k2WGhXNWlnRUV0eUo4aUJn?oc=5",
+      "date": "2026-08-03",
+      "timestamp": "2026-08-03T07:00:00+00:00",
+      "summary": "NALCO revenue surges 39% to ₹5,400 crore in Q1FY27; outlines expansion roadmap&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco Q1 profit jumps 88% on higher aluminium prices, record output - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHBwUUY4RmdVeEs5a01na0xublZ0YTktdm1mV25xSVY4SnBwWjE1Z1ZPS2dSZzFwekhyR25TenB3WVhLYVp3Tl9GSnlwYjhuNmsxZHhYaFhwdmNoMy0xdkFPaHZCS3JBN1lJeDhpZ3QxdFRmLUJoR0wxYVVuUnJrcko0ajFyV1JycVhhSTJfb0poUW5qN0ZCdkN4d0l1UDlpYlFYVVVsWUxiVzcxT0hoN3h6cnNKQzJheUxpUUw4eVFDZzhDbDdaWUo2dlJ2SzBGLWhEX0FIa0VRSVdsd2Exb9IB5gFBVV95cUxQZWxSU18tcEZCRUhGZlFhQ3JlRDREWHo3YktoanZsUGNNY3FvQnFrQ0VsLU81eElTY2hXN2xPVVhTVnNreTU5bHJTeG5SaFRYaENiai1xbG1qOUZnOGRkd2dVUnIwOEs4VXVMZmN6dGJZOHd1cHJEbHU3SExwejBjT0JqYWtYR2tMYU10NGdBczhrSXpvdEI4ZnRJX3NfajlhdVFpd1hINVA2aFlMaDZhdDZuazNZTnVtVnFvOWgydlJNMy12ZGtQUm1EX2hXa2QyX2hwSzhJYmVOSUlnUWpPV09oSEZTQQ?oc=5",
+      "date": "2026-08-01",
+      "timestamp": "2026-08-01T07:00:00+00:00",
+      "summary": "Nalco Q1 profit jumps 88% on higher aluminium prices, record output&nbsp;&nbsp;Business Standard"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Q1 net profit nearly doubles on higher aluminium prices, production and sales - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGJMc1ZBRTlhcld5dUlLNVpPQjd2dW9BeXpZajFnRXdVZE93ZmVmQ0t2VURtdHpob0RqZEpfTDdUSk14R2R6WV9uMzE5djVVcEJ6MGZWMmdOdVZ0ZG1pakJtQnZMY1FVbV9RelZLNExocTNTRktyTzhuVkNiRjdyWGd5dWc0SWladHdxRjRXS1pqOVllVGpCXzNFSDhVMmZfekRNakhpMEZUUGFmQnhOZVpTd3dFeENabHhMSF80TEd6M1p1RUd6RURjTi1ydkxKdzFpenlLUFAwRGdMRVdZ0gHkAUFVX3lxTFBHcEhMbzZHV1BtUVBLdk5KcWFVZnlGS0EyWWRnTlpQbEFlWko1SVFMWmdLV3RNNW1iNVVsLU5OcndPcm9MbC1pTWFfWUphM2pscDk3b2FRNVN1aU5LNTFYVEtlY1d4NktXR3BQOXBoM21SeWZIZnlfdTE5OXhoRm14TkZ2M242MEd5cmREZmN6Y29kLWxpRFc3QXVCbU9EemlBd1hXWEdwaDlsdEF6TjhHZW9EU3V2LWR4WUl2bUNqV0tiOHl4b3I4TXE2dE1ZWS1NSElobEI4ZVF5YU9xNGdnb1J2cA?oc=5",
+      "date": "2026-07-31",
+      "timestamp": "2026-07-31T07:00:00+00:00",
+      "summary": "NALCO Q1 net profit nearly doubles on higher aluminium prices, production and sales&nbsp;&nbsp;CNBC TV18"
+    },
+    {
+      "source": "Google News",
+      "title": "Nalco Q1 Profit Jumps 90.8% to Rs 2,003 Cr - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMUhxVWl1U2ZnSmVHd05JaWd5MGFZOVNHeWdBMkJ2UDNxMXRzQXJpOTV3bUYxTXNSVVgxTHJXZC1FakpseFlKTFQwdG9wYTRrRklPdHZNYlF0VGxINktrODRFd29rb0lMdU8ybThQQWdUUW5uYjJKY083YUZwcFI2MWFkNWgxMnRNOTlMRlQ3WjRNQW0xQUI5QdIBngFBVV95cUxPVjZEYi0yeVpsazJYLVFYT0hNblV4S3ROenNwUDMwdE5sZ1FER1BmNFhLSDhxazVNakRhMEhfN0RMY2lkSGNvaFV5SzY0cWd1TmVGLTM0NmFoWGJaQmlqb0VtakppQlU4aUNkSHoxQkJCNjlYX052SXpqYUptTWN0WkFOWDF0QktOMUVFV1dQWGJ6dDBzNmdtbVR1cmh0QQ?oc=5",
+      "date": "2026-07-31",
+      "timestamp": "2026-07-31T07:00:00+00:00",
+      "summary": "Nalco Q1 Profit Jumps 90.8% to Rs 2,003 Cr&nbsp;&nbsp;Rediff MoneyWiz"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Q1 FY27 Results July 31, Call at 10:30 AM Aug 3: Revenue, Profit Seen Rising - NiftyTrader",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oSlRVb2xpX0NYMml2VDk1eS1CWm1HbG9felgxa1QwREZiMFdSc1I3ZmRxODFianNaZ2Y2VW9hWmU5UGZobmhTakZ5bGYxYTFldmVNSjM0eGNtMW5NWjZEVWhkRl9rSkcxWUJiUy1ibjQ5TTA?oc=5",
+      "date": "2026-07-30",
+      "timestamp": "2026-07-30T07:00:00+00:00",
+      "summary": "NALCO Q1 FY27 Results July 31, Call at 10:30 AM Aug 3: Revenue, Profit Seen Rising&nbsp;&nbsp;NiftyTrader"
+    },
+    {
+      "source": "Google News",
+      "title": "National Aluminium Company Ltd Requests Waiver of Rs 5,31,000 Fine for Non-Compliance with SEBI Board Composition Norms - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPaFdRcndDSVRBS0EyQTBhVGdua0s0T2NyMFNEY1B6U0pXRWVSM1NuUjRXRmU3ejRwemc2Zzd5YmVmck5ndEhGU3g3dDU0UVMyQTd3ckFTREdpOG1nSXpVTURiOERsRlczZkFKaHdXMGhvMmhWc051Sm1PMFJicnVnMlNXMlRXOTkxdFpOZl9fVmVnZ2I3cm5HdnBvaGFMVVNxOGw1Q050V3A0TTdxWkI0SUd5c0NVNjZNUFpybk5KUVZjc3lzM3FtN1kwM0RnN0hUdzBXN0dfRzNuLTZEdy0xUlNEUzYtWloySERtZjhVaTM2Q0ZlZlNTYWZrbXpLLXBBQ0tIMUJaOA?oc=5",
+      "date": "2026-07-29",
+      "timestamp": "2026-07-29T07:00:00+00:00",
+      "summary": "National Aluminium Company Ltd Requests Waiver of Rs 5,31,000 Fine for Non-Compliance with SEBI Board Composition Norms&nbsp;&nbsp;scanx.trade"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Non-Executive admit card 2026 released at nalcoindia.com; hall tickets available for CBT on July 27 - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNFhFTzY3YnJWd1RfOWVtNTJRQ213WEFJcGpZZWw4ZzRaaDVnbExlSzZDYVh2RnFNWmNmR1RYc0I4UGh4enh0QkRnQVRUOXNHSnBOMzRRYjdkVWxMZWNuNmNIUF9NRUJDSFh3VDF3dnVBQ0RGbkt4NDVSS19CRXNrd0tMdGZYeFR5aF9NTHY0TWtNbzNhelBIX3JvTDJDeFdhNV8wcWs1Z0lyb3VyelZvajc1bGNQZlh0NmNaRlJwRTFWTEhkTDQ0WU9QcVoxbEgwQm1jZG9BOXpmb2dRSFZibTF1Mm9KQjVqTG1hYmdkbWhUTTBGRkloUFkwOFAtT2ZQcnltakduTExRN1RwLVHSAZMCQVVfeXFMTm9sOVJ3NDlrc0l0M09HeGZCVGUzODFFMzJhTC1vMjRIY3NBLUhKSlFVUlBGRlFNYW80aHlFY3JKWTdxT3gwYXRDbFE3d0oyc0FvSngzMnVUdVl6TmVXbkI3RF8yNHpja0xUYXBTMDlZR0g5ZkFWdWZXQWExbjVwQ2dtSmoyZm1XYlpoOTAxNzRoN01iNFRDSzg4ZEsySWlOQXF0RWNzZjRhU0hYNzQ1R1BaSlF3WTNrWnVMOFA4bEFJOHBqY3JUQ0ZtNGVqTHNHYkVfbUs3QXNPV1ZHRDRZTzVOMUV5V2MzOVFDOFF6SFFMVEU1SzU3Y1NoY1EyYzFRbmVOMm5QMlUyUjkyN21CWTVZWUE?oc=5",
+      "date": "2026-07-16",
+      "timestamp": "2026-07-16T07:00:00+00:00",
+      "summary": "NALCO Non-Executive admit card 2026 released at nalcoindia.com; hall tickets available for CBT on July 27&nbsp;&nbsp;The Times of India"
+    },
+    {
+      "source": "Google News",
+      "title": "NALCO Unveils Rs. 30,000 Crore Expansion to Boost India's Aluminium Capacity - ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEJ5eXN6LU5OazJEaFdDUVg2UTk0Q1k0YXFFZ3lKbTF2QjRxdnc1c2NOZmlmNDNmbVA0VHVHSFE3ZWhjSm5uYk13d2hfS2RHLXhNV2oza25fTmtRU2ROUHFhQmY2NGkyMDY0R3J1VzhVbzJHMGFjcUEtbzc2YUxrTDNZQVl6MGlFcHczUHA0WWd5SG9LSHRfM2hEdS1RbXhhdFM3M3dFV0E0WFVaX1VrQzExYw?oc=5",
+      "date": "2026-06-30",
+      "timestamp": "2026-06-30T07:00:00+00:00",
+      "summary": "NALCO Unveils Rs. 30,000 Crore Expansion to Boost India's Aluminium Capacity&nbsp;&nbsp;ChemAnalyst"
+    }
+  ]
 }
