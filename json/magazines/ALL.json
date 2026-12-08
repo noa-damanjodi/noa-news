@@ -2,6 +2,110 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Government of Canada announces investment with PACCAR",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-08T14:57:13+00:00",
+      "url": "https://www.automationmag.com/government-of-canada-announces-investment-with-paccar/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "AMD acquires Robotec.ai to expand robotics simulation",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T13:22:33+00:00",
+      "url": "https://www.engineering.com/amd-acquires-robotec-ai-to-expand-robotics-simulation/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Subaru adopts Siemens digital product passport for EU vehicles",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T12:26:48+00:00",
+      "url": "https://www.engineering.com/subaru-adopts-siemens-digital-product-passport-for-eu-vehicles/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "BHP awards engineering contract to Worley for Australian assets",
+      "category": "INDUSTRY",
+      "date": "2026-12-08T12:20:05+00:00",
+      "url": "https://www.mining-technology.com/news/bhp-engineering-contract-worley-australian-assets/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Albemarle abandons Kemerton restart amid weak lithium prices",
+      "category": "INDUSTRY",
+      "date": "2026-12-08T12:18:52+00:00",
+      "url": "https://www.mining-technology.com/news/albemarle-abandons-kemerton-restart-lithium-prices/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser and Amphenol explore AI infrastructure technologies",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T10:25:52+00:00",
+      "url": "https://www.engineering.com/mouser-and-amphenol-explore-ai-infrastructure-technologies/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "GE Vernova to supply three turbines for Newfoundland plant",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T10:18:26+00:00",
+      "url": "https://www.engineering.com/ge-vernova-to-supply-three-turbines-for-newfoundland-plant/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Phoenix Metals agrees to acquire Grizzly Discoveries land claims in BC",
+      "category": "INDUSTRY",
+      "date": "2026-12-08T09:51:29+00:00",
+      "url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Rochester secures NXP MC68332 microcontroller supply",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T09:13:23+00:00",
+      "url": "https://www.engineering.com/rochester-secures-nxp-mc68332-microcontroller-supply/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "DigiKey launches 18th annual DigiWish holiday giveaway",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T09:07:56+00:00",
+      "url": "https://www.engineering.com/digikey-launches-18th-annual-digiwish-holiday-giveaway/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Hades, SkhidGZK sign MoU for uranium project development in Ukraine",
+      "category": "INDUSTRY",
+      "date": "2026-12-08T08:36:05+00:00",
+      "url": "https://www.mining-technology.com/news/hades-skhidgzk-mou-uranium-development-ukraine/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Eldorado Gold begins shipments of Skouries concentrate to Bulgaria",
+      "category": "INDUSTRY",
+      "date": "2026-12-08T08:34:00+00:00",
+      "url": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Can better fatigue management help mining workers get home safely?",
+      "category": "INDUSTRY",
+      "date": "2026-12-08T07:00:00+00:00",
+      "url": "https://www.mining-technology.com/analysis/can-better-fatigue-management-help-mining-workers-get-home-safely/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Lawsuit challenges new Colorado River rules over dangers to threatened Grand Canyon fish",
       "category": "RENEWABLE",
       "date": "2026-12-07T21:24:37+00:00",
@@ -59346,5 +59450,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-08T01:28:15.117600+00:00"
+  "last_updated_utc": "2026-12-08T17:47:58.753063+00:00"
 }

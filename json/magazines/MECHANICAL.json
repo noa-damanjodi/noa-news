@@ -2,6 +2,54 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "AMD acquires Robotec.ai to expand robotics simulation",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T13:22:33+00:00",
+      "url": "https://www.engineering.com/amd-acquires-robotec-ai-to-expand-robotics-simulation/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Subaru adopts Siemens digital product passport for EU vehicles",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T12:26:48+00:00",
+      "url": "https://www.engineering.com/subaru-adopts-siemens-digital-product-passport-for-eu-vehicles/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser and Amphenol explore AI infrastructure technologies",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T10:25:52+00:00",
+      "url": "https://www.engineering.com/mouser-and-amphenol-explore-ai-infrastructure-technologies/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "GE Vernova to supply three turbines for Newfoundland plant",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T10:18:26+00:00",
+      "url": "https://www.engineering.com/ge-vernova-to-supply-three-turbines-for-newfoundland-plant/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Rochester secures NXP MC68332 microcontroller supply",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T09:13:23+00:00",
+      "url": "https://www.engineering.com/rochester-secures-nxp-mc68332-microcontroller-supply/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "DigiKey launches 18th annual DigiWish holiday giveaway",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T09:07:56+00:00",
+      "url": "https://www.engineering.com/digikey-launches-18th-annual-digiwish-holiday-giveaway/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Physical AI could change how manufacturers understand their machines",
       "category": "MECHANICAL",
       "date": "2026-12-07T19:57:54+00:00",
@@ -16946,5 +16994,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-08T01:28:15.117600+00:00"
+  "last_updated_utc": "2026-12-08T17:47:58.753063+00:00"
 }
