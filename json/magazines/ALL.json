@@ -2,6 +2,126 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Lawsuit challenges new Colorado River rules over dangers to threatened Grand Canyon fish",
+      "category": "RENEWABLE",
+      "date": "2026-12-07T21:24:37+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/lawsuit-challenges-new-colorado-river-rules-over-dangers-to-threatened-grand-canyon-fish/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Fate of landmark hydropower project, beset by years of delay, lands in federal court",
+      "category": "RENEWABLE",
+      "date": "2026-12-07T20:07:00+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/fate-of-landmark-hydropower-project-beset-by-years-of-delay-lands-in-federal-court/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Physical AI could change how manufacturers understand their machines",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T19:57:54+00:00",
+      "url": "https://www.engineering.com/physical-ai-could-change-how-manufacturers-understand-their-machines/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "‘Lack of available inspectors’ among OSHA’s challenges: DOL OIG report",
+      "category": "SAFETY",
+      "date": "2026-12-07T19:44:26+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/lack-of-available-inspectors-among-oshas-challenges-dol-oig-report/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Health care worker data shows increase in needlestick injuries",
+      "category": "SAFETY",
+      "date": "2026-12-07T19:01:19+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/health-care-worker-data-shows-increase-in-needlestick-injuries/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Massachusetts amends its ‘Move Over’ law to include utility work vehicles",
+      "category": "SAFETY",
+      "date": "2026-12-07T16:22:00+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/massachusetts-amends-its-move-over-law-to-cover-utility-vehicles/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "NVIDIA expands infrastructure and security for AI agents",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T13:08:31+00:00",
+      "url": "https://www.engineering.com/nvidia-expands-infrastructure-and-security-for-ai-agents/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "New Murchison Gold agrees to acquire Odyssey’s Tuckanarra stake",
+      "category": "INDUSTRY",
+      "date": "2026-12-07T12:44:53+00:00",
+      "url": "https://www.mining-technology.com/news/new-murchison-to-acquire-odysseys-tuckanarra-stake/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Fulcrum agrees to acquire additional Teck-Hughes surface rights",
+      "category": "INDUSTRY",
+      "date": "2026-12-07T12:44:46+00:00",
+      "url": "https://www.mining-technology.com/news/fulcrum-acquire-additional-teck-hughes-surface-rights/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Cerebras and NVIDIA partner to accelerate AI inference",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T11:38:39+00:00",
+      "url": "https://www.engineering.com/cerebras-and-nvidia-partner-to-accelerate-ai-inference/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Accenture Federal partners with Reflection on secure AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T11:33:00+00:00",
+      "url": "https://www.engineering.com/accenture-federal-partners-with-reflection-on-secure-ai/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser offers Infineon PSOC Control C1 microcontrollers",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T11:27:44+00:00",
+      "url": "https://www.engineering.com/mouser-offers-infineon-psoc-control-c1-microcontrollers/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Spartan Metals wraps 2026 core drilling at Eagle Project, Nevada",
+      "category": "INDUSTRY",
+      "date": "2026-12-07T10:43:06+00:00",
+      "url": "https://www.mining-technology.com/news/spartan-metals-wraps-2026-drilling-eagle-project/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Eight killed in attack at Barrick’s Reko Diq site in Pakistan",
+      "category": "INDUSTRY",
+      "date": "2026-12-07T08:12:39+00:00",
+      "url": "https://www.mining-technology.com/news/eight-killed-barricks-reko-diq-pakistan/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Critical Metals completes Tanbreez pilot plant installation",
+      "category": "INDUSTRY",
+      "date": "2026-12-07T08:12:30+00:00",
+      "url": "https://www.mining-technology.com/news/critical-metals-tanbreez-pilot-plant-installation/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Appeals court ruling halts Pregnant Workers Fairness Act enforcement in Texas",
       "category": "SAFETY",
       "date": "2026-12-04T18:33:26+00:00",
@@ -59226,5 +59346,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-07T06:46:20.393272+00:00"
+  "last_updated_utc": "2026-12-08T01:28:15.117600+00:00"
 }

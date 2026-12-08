@@ -2,6 +2,46 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Physical AI could change how manufacturers understand their machines",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T19:57:54+00:00",
+      "url": "https://www.engineering.com/physical-ai-could-change-how-manufacturers-understand-their-machines/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "NVIDIA expands infrastructure and security for AI agents",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T13:08:31+00:00",
+      "url": "https://www.engineering.com/nvidia-expands-infrastructure-and-security-for-ai-agents/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Cerebras and NVIDIA partner to accelerate AI inference",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T11:38:39+00:00",
+      "url": "https://www.engineering.com/cerebras-and-nvidia-partner-to-accelerate-ai-inference/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Accenture Federal partners with Reflection on secure AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T11:33:00+00:00",
+      "url": "https://www.engineering.com/accenture-federal-partners-with-reflection-on-secure-ai/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser offers Infineon PSOC Control C1 microcontrollers",
+      "category": "MECHANICAL",
+      "date": "2026-12-07T11:27:44+00:00",
+      "url": "https://www.engineering.com/mouser-offers-infineon-psoc-control-c1-microcontrollers/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Trimble expands Earthworks autos on Liebherr excavators",
       "category": "MECHANICAL",
       "date": "2026-12-04T14:27:44+00:00",
@@ -16906,5 +16946,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-07T06:46:20.393272+00:00"
+  "last_updated_utc": "2026-12-08T01:28:15.117600+00:00"
 }
