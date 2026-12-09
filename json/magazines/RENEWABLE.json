@@ -2,6 +2,14 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Accelerating the deployment of utility-scale solar with AI-powered construction robots",
+      "category": "RENEWABLE",
+      "date": "2026-12-08T17:29:19+00:00",
+      "url": "https://www.renewableenergyworld.com/solar/utility-scale/accelerating-the-deployment-of-utility-scale-solar-with-ai-powered-construction-robots/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Lawsuit challenges new Colorado River rules over dangers to threatened Grand Canyon fish",
       "category": "RENEWABLE",
       "date": "2026-12-07T21:24:37+00:00",
@@ -4682,5 +4690,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-08T17:47:58.753063+00:00"
+  "last_updated_utc": "2026-12-09T03:21:49.370734+00:00"
 }

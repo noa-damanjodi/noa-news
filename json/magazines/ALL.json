@@ -2,6 +2,86 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Festo releases HPSZX family of end-of-arm tooling",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-08T21:02:14+00:00",
+      "url": "https://www.automationmag.com/festo-releases-hpszx-family-of-end-of-arm-tooling/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Armo Tool: Delivering the dough",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-08T19:38:50+00:00",
+      "url": "https://www.automationmag.com/armo-tool-delivering-the-dough/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Editor’s Note: Another year wiser",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-08T19:27:35+00:00",
+      "url": "https://www.automationmag.com/editors-note-another-year-wiser/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Province launches Ontario Defence Industrial Strategy",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-08T19:16:19+00:00",
+      "url": "https://www.automationmag.com/province-launches-ontario-defence-industrial-strategy/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Diving deep on defence in Vaughan",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-08T18:46:05+00:00",
+      "url": "https://www.automationmag.com/diving-deep-on-defence-in-vaughan/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "CPWR report highlights caught-in/between injury trends in construction",
+      "category": "SAFETY",
+      "date": "2026-12-08T18:40:53+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/cpwr-report-highlights-caught-in-between-injury-trends-in-construction/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Speeding the most cited violation during Operation Safe Driver Week",
+      "category": "SAFETY",
+      "date": "2026-12-08T18:35:15+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/speeding-the-most-cited-violation-during-operation-safe-driver-week/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "North Dakota has a new workplace injury and incident reporting process",
+      "category": "SAFETY",
+      "date": "2026-12-08T18:30:25+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/north-dakota-has-a-new-workplace-injury-and-incident-reporting-process/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Industrial AI Agent Moves into Chemicals and Pharma",
+      "category": "MECHANICAL",
+      "date": "2026-12-08T18:21:49+00:00",
+      "url": "https://www.engineering.com/industrial-ai-agent-moves-into-chemicals-and-pharma/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Accelerating the deployment of utility-scale solar with AI-powered construction robots",
+      "category": "RENEWABLE",
+      "date": "2026-12-08T17:29:19+00:00",
+      "url": "https://www.renewableenergyworld.com/solar/utility-scale/accelerating-the-deployment-of-utility-scale-solar-with-ai-powered-construction-robots/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Government of Canada announces investment with PACCAR",
       "category": "INSTRUMENTATION",
       "date": "2026-12-08T14:57:13+00:00",
@@ -59450,5 +59530,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-08T17:47:58.753063+00:00"
+  "last_updated_utc": "2026-12-09T03:21:49.370734+00:00"
 }
