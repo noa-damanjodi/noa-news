@@ -2,6 +2,54 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "How Model Context Protocol helps AI move design forward",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T14:17:34+00:00",
+      "url": "https://www.engineering.com/how-model-context-protocol-helps-ai-move-design-forward/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "NVIDIA advances U.S. innovation across AI and computing",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T11:46:04+00:00",
+      "url": "https://www.engineering.com/nvidia-advances-u-s-innovation-across-ai-and-computing/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Octave to develop AI tools for Germany’s national digital twin",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T09:24:04+00:00",
+      "url": "https://www.engineering.com/octave-to-develop-ai-tools-for-germanys-national-digital-twin/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "GE Vernova sets world record for longest toy circuit",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T09:15:52+00:00",
+      "url": "https://www.engineering.com/ge-vernova-sets-world-record-for-longest-toy-circuit/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "AMD announces executive promotions and organizational changes",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T08:59:10+00:00",
+      "url": "https://www.engineering.com/amd-announces-executive-promotions-and-organizational-changes/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Autodesk Fusion AutoConstrain wins Inc. Best AI Implementation award",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T07:58:09+00:00",
+      "url": "https://www.engineering.com/autodesk-fusion-autoconstrain-wins-inc-best-ai-implementation-award/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Industrial AI Agent Moves into Chemicals and Pharma",
       "category": "MECHANICAL",
       "date": "2026-12-08T18:21:49+00:00",
@@ -17002,5 +17050,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-09T03:21:49.370734+00:00"
+  "last_updated_utc": "2026-12-09T20:07:31.585759+00:00"
 }

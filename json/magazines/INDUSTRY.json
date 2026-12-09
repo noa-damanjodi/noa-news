@@ -2,6 +2,46 @@
   "category": "INDUSTRY",
   "items": [
     {
+      "title": "Sibanye-Stillwater to divest Century tenements to North West Phosphate",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T13:05:00+00:00",
+      "url": "https://www.mining-technology.com/news/sibanye-stillwater-divest-century-north-west-phosphate/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Sandvik wins order for 38-unit fleet for Jerritt Canyon mine restart",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T13:04:54+00:00",
+      "url": "https://www.mining-technology.com/news/sandvik-order-38-fleet-jerritt-canyon-restart/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Lundin Gold approves $300m Fruta del Norte expansion in Ecuador",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T09:29:56+00:00",
+      "url": "https://www.mining-technology.com/news/lundin-gold-300m-fruta-del-norte-expansion/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Hudbay begins construction of Copper World project in Arizona",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T07:34:02+00:00",
+      "url": "https://www.mining-technology.com/news/hudbay-construction-copper-world-project-arizona/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Rio Tinto plans $2.9bn investment to extend Kennecott to 2041",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T07:33:16+00:00",
+      "url": "https://www.mining-technology.com/news/rio-tinto-2-9bn-investment-extend-kennecott-2041/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "BHP awards engineering contract to Worley for Australian assets",
       "category": "INDUSTRY",
       "date": "2026-12-08T12:20:05+00:00",
@@ -11226,5 +11266,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-09T03:21:49.370734+00:00"
+  "last_updated_utc": "2026-12-09T20:07:31.585759+00:00"
 }

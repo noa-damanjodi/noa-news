@@ -2,6 +2,126 @@
   "category": "ALL",
   "items": [
     {
+      "title": "DOL renews charter for OSHA’s construction advisory committee",
+      "category": "SAFETY",
+      "date": "2026-12-09T19:36:14+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/dol-renews-charter-for-oshas-construction-advisory-committee/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "NHTSA moves to postpone automatic emergency braking mandate for new light vehicles",
+      "category": "SAFETY",
+      "date": "2026-12-09T19:30:04+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/nhtsa-moves-to-postpone-automatic-emergency-braking-mandate-for-new-light-vehicles/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "RoboDK releases robotic 3D printing and cladding features for additive manufacturing applications",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-09T14:53:03+00:00",
+      "url": "https://www.automationmag.com/robodk-releases-robotic-3d-printing-and-cladding-features-for-additive-manufacturing-applications/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "How Model Context Protocol helps AI move design forward",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T14:17:34+00:00",
+      "url": "https://www.engineering.com/how-model-context-protocol-helps-ai-move-design-forward/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Sibanye-Stillwater to divest Century tenements to North West Phosphate",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T13:05:00+00:00",
+      "url": "https://www.mining-technology.com/news/sibanye-stillwater-divest-century-north-west-phosphate/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Sandvik wins order for 38-unit fleet for Jerritt Canyon mine restart",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T13:04:54+00:00",
+      "url": "https://www.mining-technology.com/news/sandvik-order-38-fleet-jerritt-canyon-restart/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "How AI turns utility fiber cables into an early warning system",
+      "category": "RENEWABLE",
+      "date": "2026-12-09T13:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/how-ai-turns-utility-fiber-cables-into-an-early-warning-system/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "NVIDIA advances U.S. innovation across AI and computing",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T11:46:04+00:00",
+      "url": "https://www.engineering.com/nvidia-advances-u-s-innovation-across-ai-and-computing/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Lundin Gold approves $300m Fruta del Norte expansion in Ecuador",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T09:29:56+00:00",
+      "url": "https://www.mining-technology.com/news/lundin-gold-300m-fruta-del-norte-expansion/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Octave to develop AI tools for Germany’s national digital twin",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T09:24:04+00:00",
+      "url": "https://www.engineering.com/octave-to-develop-ai-tools-for-germanys-national-digital-twin/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "GE Vernova sets world record for longest toy circuit",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T09:15:52+00:00",
+      "url": "https://www.engineering.com/ge-vernova-sets-world-record-for-longest-toy-circuit/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "AMD announces executive promotions and organizational changes",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T08:59:10+00:00",
+      "url": "https://www.engineering.com/amd-announces-executive-promotions-and-organizational-changes/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Autodesk Fusion AutoConstrain wins Inc. Best AI Implementation award",
+      "category": "MECHANICAL",
+      "date": "2026-12-09T07:58:09+00:00",
+      "url": "https://www.engineering.com/autodesk-fusion-autoconstrain-wins-inc-best-ai-implementation-award/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Hudbay begins construction of Copper World project in Arizona",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T07:34:02+00:00",
+      "url": "https://www.mining-technology.com/news/hudbay-construction-copper-world-project-arizona/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Rio Tinto plans $2.9bn investment to extend Kennecott to 2041",
+      "category": "INDUSTRY",
+      "date": "2026-12-09T07:33:16+00:00",
+      "url": "https://www.mining-technology.com/news/rio-tinto-2-9bn-investment-extend-kennecott-2041/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Festo releases HPSZX family of end-of-arm tooling",
       "category": "INSTRUMENTATION",
       "date": "2026-12-08T21:02:14+00:00",
@@ -59530,5 +59650,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-09T03:21:49.370734+00:00"
+  "last_updated_utc": "2026-12-09T20:07:31.585759+00:00"
 }

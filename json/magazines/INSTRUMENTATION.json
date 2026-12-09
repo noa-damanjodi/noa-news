@@ -2,6 +2,14 @@
   "category": "INSTRUMENTATION",
   "items": [
     {
+      "title": "RoboDK releases robotic 3D printing and cladding features for additive manufacturing applications",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-09T14:53:03+00:00",
+      "url": "https://www.automationmag.com/robodk-releases-robotic-3d-printing-and-cladding-features-for-additive-manufacturing-applications/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
       "title": "Festo releases HPSZX family of end-of-arm tooling",
       "category": "INSTRUMENTATION",
       "date": "2026-12-08T21:02:14+00:00",
@@ -3650,5 +3658,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-09T03:21:49.370734+00:00"
+  "last_updated_utc": "2026-12-09T20:07:31.585759+00:00"
 }
