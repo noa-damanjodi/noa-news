@@ -2,6 +2,30 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Canada is getting its first multi-utility flexibility market",
+      "category": "RENEWABLE",
+      "date": "2026-12-09T21:30:58+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/canada-is-getting-its-first-multi-utility-flexibility-market/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects",
+      "category": "RENEWABLE",
+      "date": "2026-12-09T20:14:32+00:00",
+      "url": "https://www.renewableenergyworld.com/solar/community-solar/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "From incentives to intelligence: Strategic lessons from Australia’s DERMS experience",
+      "category": "RENEWABLE",
+      "date": "2026-12-09T19:08:39+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/distribution/from-incentives-to-intelligence-strategic-lessons-from-australias-derms-experience/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "How AI turns utility fiber cables into an early warning system",
       "category": "RENEWABLE",
       "date": "2026-12-09T13:00:00+00:00",
@@ -4698,5 +4722,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-09T20:07:31.585759+00:00"
+  "last_updated_utc": "2026-12-10T13:28:23.801545+00:00"
 }

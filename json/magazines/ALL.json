@@ -2,6 +2,110 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Siemens updates Designcenter with industrial AI tools",
+      "category": "MECHANICAL",
+      "date": "2026-12-10T12:15:43+00:00",
+      "url": "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "ExOne acquires CASTFAST to expand casting services",
+      "category": "MECHANICAL",
+      "date": "2026-12-10T12:03:29+00:00",
+      "url": "https://www.engineering.com/exone-acquires-castfast-to-expand-casting-services/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser offers Toshiba S300 AI surveillance hard drives",
+      "category": "MECHANICAL",
+      "date": "2026-12-10T11:43:53+00:00",
+      "url": "https://www.engineering.com/mouser-offers-toshiba-s300-ai-surveillance-hard-drives/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "HP advances local AI with IQ and Project Clarity",
+      "category": "MECHANICAL",
+      "date": "2026-12-10T10:50:52+00:00",
+      "url": "https://www.engineering.com/hp-advances-local-ai-with-iq-and-project-clarity/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "HP expands Wolf Security to protect AI agents and printers",
+      "category": "MECHANICAL",
+      "date": "2026-12-10T10:32:24+00:00",
+      "url": "https://www.engineering.com/hp-expands-wolf-security-to-protect-ai-agents-and-printers/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Rio Tinto agrees $2.75bn silver streaming deal with Franco-Nevada",
+      "category": "INDUSTRY",
+      "date": "2026-12-10T10:15:28+00:00",
+      "url": "https://www.mining-technology.com/news/rio-tinto-2-75bn-silver-streaming-deal-franco-nevada/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Innovation that works on site: Why adoption matters as much as invention in mining",
+      "category": "INDUSTRY",
+      "date": "2026-12-10T10:11:01+00:00",
+      "url": "https://www.mining-technology.com/sponsored/innovation-that-works-on-site-why-adoption-matters-as-much-as-invention-in-mining/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Peru approves Carlton Precious’s DIA for Esquilache project",
+      "category": "INDUSTRY",
+      "date": "2026-12-10T08:07:44+00:00",
+      "url": "https://www.mining-technology.com/news/peru-approves-carlton-dia-esquilache-project/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Aterian secures Botswana environmental approval for copper exploration",
+      "category": "INDUSTRY",
+      "date": "2026-12-10T08:07:31+00:00",
+      "url": "https://www.mining-technology.com/news/aterian-botswana-approval-copper-exploration/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Brazil’s critical minerals hang in the balance after Lula’s election victory",
+      "category": "INDUSTRY",
+      "date": "2026-12-10T07:00:00+00:00",
+      "url": "https://www.mining-technology.com/analysis/brazils-critical-minerals-hang-in-the-balance-after-lulas-election-victory/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Canada is getting its first multi-utility flexibility market",
+      "category": "RENEWABLE",
+      "date": "2026-12-09T21:30:58+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/canada-is-getting-its-first-multi-utility-flexibility-market/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Oregon OSHA to employers: Those texts aren’t from us",
+      "category": "SAFETY",
+      "date": "2026-12-09T20:47:52+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/oregon-osha-to-employers-those-texts-arent-from-us/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects",
+      "category": "RENEWABLE",
+      "date": "2026-12-09T20:14:32+00:00",
+      "url": "https://www.renewableenergyworld.com/solar/community-solar/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "DOL renews charter for OSHA’s construction advisory committee",
       "category": "SAFETY",
       "date": "2026-12-09T19:36:14+00:00",
@@ -15,6 +119,14 @@
       "date": "2026-12-09T19:30:04+00:00",
       "url": "https://www.safetyandhealthmagazine.com/nhtsa-moves-to-postpone-automatic-emergency-braking-mandate-for-new-light-vehicles/",
       "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "From incentives to intelligence: Strategic lessons from Australia’s DERMS experience",
+      "category": "RENEWABLE",
+      "date": "2026-12-09T19:08:39+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/distribution/from-incentives-to-intelligence-strategic-lessons-from-australias-derms-experience/",
+      "source": "Factor This™",
       "type": "magazine"
     },
     {
@@ -59650,5 +59762,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-09T20:07:31.585759+00:00"
+  "last_updated_utc": "2026-12-10T13:28:23.801545+00:00"
 }
