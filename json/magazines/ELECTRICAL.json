@@ -2,6 +2,22 @@
   "category": "ELECTRICAL",
   "items": [
     {
+      "title": "Making India’s Energy Transition a Manufacturing Opportunity",
+      "category": "ELECTRICAL",
+      "date": "2026-12-11T07:37:00+00:00",
+      "url": "https://www.electricalindia.in/making-indias-energy-transition-a-manufacturing-opportunity/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "In Memoriam: Penathur Kuppuswamy Krishnamurthi (1938–2026)",
+      "category": "ELECTRICAL",
+      "date": "2026-12-11T04:58:34+00:00",
+      "url": "https://www.electricalindia.in/in-memoriam-penathur-kuppuswamy-krishnamurthi-1938-2026/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "LogiMAT 2026: igus Presents New Energy Supply for Vertical Material Handling",
       "category": "ELECTRICAL",
       "date": "2026-11-05T09:35:49+00:00",
@@ -3066,5 +3082,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-10T13:28:23.801545+00:00"
+  "last_updated_utc": "2026-12-11T08:57:33.899941+00:00"
 }
