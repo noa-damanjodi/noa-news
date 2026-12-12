@@ -2,6 +2,62 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "The hard part of CAD translation starts after the file opens",
+      "category": "MECHANICAL",
+      "date": "2026-12-11T19:28:11+00:00",
+      "url": "https://www.engineering.com/the-hard-part-of-cad-translation-starts-after-the-file-opens/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Emerson expands Aspen Unified with automation and AI tools",
+      "category": "MECHANICAL",
+      "date": "2026-12-11T14:44:00+00:00",
+      "url": "https://www.engineering.com/emerson-expands-aspen-unified-with-automation-and-ai-tools/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Ency 3.4 adds mirrored machining, DXF analysis and inch support",
+      "category": "MECHANICAL",
+      "date": "2026-12-11T14:19:57+00:00",
+      "url": "https://www.engineering.com/ency-3-4-adds-mirrored-machining-dxf-analysis-and-inch-support/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "HP introduces agentic AI platform for channel partners",
+      "category": "MECHANICAL",
+      "date": "2026-12-11T11:03:36+00:00",
+      "url": "https://www.engineering.com/hp-introduces-agentic-ai-platform-for-channel-partners/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens expands Oradea plant to boost drive production",
+      "category": "MECHANICAL",
+      "date": "2026-12-11T10:41:59+00:00",
+      "url": "https://www.engineering.com/siemens-expands-oradea-plant-to-boost-drive-production/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "HP expands workforce platform with AI governance tools",
+      "category": "MECHANICAL",
+      "date": "2026-12-11T10:22:32+00:00",
+      "url": "https://www.engineering.com/hp-expands-workforce-platform-with-ai-governance-tools/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Fischer Sports streamlines ski development with 3D modeling",
+      "category": "MECHANICAL",
+      "date": "2026-12-11T09:59:27+00:00",
+      "url": "https://www.engineering.com/fischer-sports-streamlines-ski-development-with-3d-modeling/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Leo AI launches simulation and drawing agents",
       "category": "MECHANICAL",
       "date": "2026-12-10T20:17:56+00:00",
@@ -17106,5 +17162,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-11T08:57:33.899941+00:00"
+  "last_updated_utc": "2026-12-12T05:20:18.508409+00:00"
 }

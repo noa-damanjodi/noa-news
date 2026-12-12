@@ -2,6 +2,38 @@
   "category": "INDUSTRY",
   "items": [
     {
+      "title": "Solara agrees acquisition of Moonlit Resources",
+      "category": "INDUSTRY",
+      "date": "2026-12-11T10:13:25+00:00",
+      "url": "https://www.mining-technology.com/news/solara-agrees-acquisition-moonlit-resources/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Copper mining conveyors: 3 essentials steps to cutting downtime",
+      "category": "INDUSTRY",
+      "date": "2026-12-11T09:21:15+00:00",
+      "url": "https://www.mining-technology.com/sponsored/copper-mining-conveyors-3-essentials-steps-to-cutting-downtime/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Zacatecas Silver secures Cumaro drill permit in Mexico",
+      "category": "INDUSTRY",
+      "date": "2026-12-11T08:14:37+00:00",
+      "url": "https://www.mining-technology.com/news/zacatecas-silver-cumaro-drill-permit-mexico/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "BHP selects Jacobs for Minerals Australia engineering work",
+      "category": "INDUSTRY",
+      "date": "2026-12-11T08:07:31+00:00",
+      "url": "https://www.mining-technology.com/news/bhp-jacobs-minerals-australia-engineering-work/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Australia grants Larvotto’s Hillgrove mine major project status",
       "category": "INDUSTRY",
       "date": "2026-12-10T12:42:24+00:00",
@@ -11322,5 +11354,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-11T08:57:33.899941+00:00"
+  "last_updated_utc": "2026-12-12T05:20:18.508409+00:00"
 }
