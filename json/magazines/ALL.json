@@ -2,6 +2,182 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Keysight supports accredited NG-eCall testing lab in Korea",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T09:16:45+00:00",
+      "url": "https://www.engineering.com/keysight-supports-accredited-ng-ecall-testing-lab-in-korea/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Lindian opens Kangankunde rare earths mine in Malawi",
+      "category": "INDUSTRY",
+      "date": "2026-12-15T08:17:34+00:00",
+      "url": "https://www.mining-technology.com/news/lindian-opens-kangankunde-mine-malawi/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Rio Tinto earmarks $4bn for copper growth from capital releases",
+      "category": "INDUSTRY",
+      "date": "2026-12-15T08:17:21+00:00",
+      "url": "https://www.mining-technology.com/news/rio-tinto-earmarks-4bn-for-copper-growth/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "No settlement reached as regulators prepare to decide fate of Consumers Energy dam sale",
+      "category": "RENEWABLE",
+      "date": "2026-12-14T21:53:36+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/dams-civil-structures/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "NSF invests over $31 million in six energy-water security consortia",
+      "category": "RENEWABLE",
+      "date": "2026-12-14T20:29:00+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/nsf-invests-over-31-million-in-six-energy-water-security-consortia/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Stellantis cancels Brampton plant sale in exchange for up to $477M in government aid",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-14T17:40:29+00:00",
+      "url": "https://www.automationmag.com/stellantis-cancels-brampton-plant-sale-in-exchange-for-up-to-477m-in-government-aid/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Statistics Canada says manufacturing sales hit record high in October",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-14T17:30:01+00:00",
+      "url": "https://www.automationmag.com/statistics-canada-says-manufacturing-sales-hit-record-high-in-october/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Arizona to begin work on heat standard after commission’s unanimous approval",
+      "category": "SAFETY",
+      "date": "2026-12-14T16:48:16+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/arizona-to-begin-work-on-heat-standard-after-commissions-unanimous-approval/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "New video part of OSHA’s winter weather safety resources",
+      "category": "SAFETY",
+      "date": "2026-12-14T16:39:58+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/winter-weather-safety-and-cold-stress-prevention-osha-resources-include-new-video/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Workplace violence and harassment prevention: new EU-OSHA guide for small employers",
+      "category": "SAFETY",
+      "date": "2026-12-14T16:30:43+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/workplace-violence-and-harassment-prevention-new-eu-osha-guide-for-small-employers/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Advanced separation methods target antimony and precious metals recovery",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T15:38:04+00:00",
+      "url": "https://www.mining-technology.com/comment/advanced-separation-methods-target-antimony-and-precious-metals-recovery/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "IonicRE Belfast plant gains EU Strategic Project designation",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T12:57:22+00:00",
+      "url": "https://www.mining-technology.com/news/ionicre-belfast-plant-eu-strategic-project/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Eastern Coalfields reports blast at Asansol mine, 50 feared trapped",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T12:57:14+00:00",
+      "url": "https://www.mining-technology.com/news/eastern-coalfields-reports-blast-at-asansol-mine/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Colorado School of Mines signs five-year drilling simulation deal with 3t",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T12:45:26+00:00",
+      "url": "https://www.mining-technology.com/news/colorado-school-of-mines-signs-five-year-drilling-simulation-deal-with-3t/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Advantech launches UNO-137 V3 automation controller",
+      "category": "MECHANICAL",
+      "date": "2026-12-14T12:40:50+00:00",
+      "url": "https://www.engineering.com/advantech-launches-uno-137-v3-automation-controller/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Nemetschek opens first Authorized Training Center in Indonesia",
+      "category": "MECHANICAL",
+      "date": "2026-12-14T12:13:09+00:00",
+      "url": "https://www.engineering.com/nemetschek-opens-first-authorized-training-center-in-indonesia/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "How will utility affordability evolve under BAAJA and the evolution of public trust?",
+      "category": "RENEWABLE",
+      "date": "2026-12-14T12:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/how-will-utility-affordability-evolve-under-baaja-and-the-evolution-of-public-trust/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Thistle gains TSXV approval for Little River gold option agreement",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T10:20:38+00:00",
+      "url": "https://www.mining-technology.com/news/thistle-tsxv-approval-little-river-gold-option-agreement/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "BHP and Banjima sign MoU to assess clean energy projects in Pilbara",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T10:20:29+00:00",
+      "url": "https://www.mining-technology.com/news/bhp-banjima-mou-clean-energy/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser stocks TE Connectivity high-precision GNSS antennas",
+      "category": "MECHANICAL",
+      "date": "2026-12-14T10:13:29+00:00",
+      "url": "https://www.engineering.com/mouser-stocks-te-connectivity-high-precision-gnss-antennas/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Sky Gold buys Switchback silver-copper property",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T08:13:07+00:00",
+      "url": "https://www.mining-technology.com/news/sky-gold-buys-switchback-property/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Almonty starts Phase II infrastructure works at Sangdong mine",
+      "category": "INDUSTRY",
+      "date": "2026-12-14T08:12:59+00:00",
+      "url": "https://www.mining-technology.com/news/almonty-phase-ii-infrastructure-works-sangdong/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "The hard part of CAD translation starts after the file opens",
       "category": "MECHANICAL",
       "date": "2026-12-11T19:28:11+00:00",
@@ -59970,5 +60146,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-14T07:25:16.659893+00:00"
+  "last_updated_utc": "2026-12-15T09:38:36.508609+00:00"
 }

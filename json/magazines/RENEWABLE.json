@@ -2,6 +2,30 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "No settlement reached as regulators prepare to decide fate of Consumers Energy dam sale",
+      "category": "RENEWABLE",
+      "date": "2026-12-14T21:53:36+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/dams-civil-structures/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "NSF invests over $31 million in six energy-water security consortia",
+      "category": "RENEWABLE",
+      "date": "2026-12-14T20:29:00+00:00",
+      "url": "https://www.renewableenergyworld.com/hydro-power/nsf-invests-over-31-million-in-six-energy-water-security-consortia/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "How will utility affordability evolve under BAAJA and the evolution of public trust?",
+      "category": "RENEWABLE",
+      "date": "2026-12-14T12:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/how-will-utility-affordability-evolve-under-baaja-and-the-evolution-of-public-trust/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Can this battery tech compete with gas for data center power? — This Week in Cleantech",
       "category": "RENEWABLE",
       "date": "2026-12-11T16:42:04+00:00",
@@ -4738,5 +4762,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-14T07:25:16.659893+00:00"
+  "last_updated_utc": "2026-12-15T09:38:36.508609+00:00"
 }

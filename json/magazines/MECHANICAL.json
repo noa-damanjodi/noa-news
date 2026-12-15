@@ -2,6 +2,38 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Keysight supports accredited NG-eCall testing lab in Korea",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T09:16:45+00:00",
+      "url": "https://www.engineering.com/keysight-supports-accredited-ng-ecall-testing-lab-in-korea/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Advantech launches UNO-137 V3 automation controller",
+      "category": "MECHANICAL",
+      "date": "2026-12-14T12:40:50+00:00",
+      "url": "https://www.engineering.com/advantech-launches-uno-137-v3-automation-controller/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Nemetschek opens first Authorized Training Center in Indonesia",
+      "category": "MECHANICAL",
+      "date": "2026-12-14T12:13:09+00:00",
+      "url": "https://www.engineering.com/nemetschek-opens-first-authorized-training-center-in-indonesia/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser stocks TE Connectivity high-precision GNSS antennas",
+      "category": "MECHANICAL",
+      "date": "2026-12-14T10:13:29+00:00",
+      "url": "https://www.engineering.com/mouser-stocks-te-connectivity-high-precision-gnss-antennas/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "The hard part of CAD translation starts after the file opens",
       "category": "MECHANICAL",
       "date": "2026-12-11T19:28:11+00:00",
@@ -17162,5 +17194,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-14T07:25:16.659893+00:00"
+  "last_updated_utc": "2026-12-15T09:38:36.508609+00:00"
 }
