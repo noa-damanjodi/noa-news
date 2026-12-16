@@ -2,6 +2,22 @@
   "category": "SAFETY",
   "items": [
     {
+      "title": "Safe driving keeps the holidays happy, NSC says",
+      "category": "SAFETY",
+      "date": "2026-12-16T22:00:27+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/safe-driving-keeps-the-holidays-happy-nsc-says/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Unions press MSHA to hold in-person hearings on proposed updates to silica rule",
+      "category": "SAFETY",
+      "date": "2026-12-16T18:29:27+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/unions-call-on-msha-to-hold-in-person-hearings-on-updated-proposed-silica-rule/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "CVSA study ties ELD tampering to higher crash and out-of-service rates",
       "category": "SAFETY",
       "date": "2026-12-16T15:26:08+00:00",
@@ -6562,5 +6578,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-16T16:48:05.401752+00:00"
+  "last_updated_utc": "2026-12-16T23:49:33.875911+00:00"
 }

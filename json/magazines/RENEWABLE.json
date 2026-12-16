@@ -2,6 +2,22 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Oh my, AMI: Rhode Island Energy completes three-year smart meter installation project",
+      "category": "RENEWABLE",
+      "date": "2026-12-16T20:08:20+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/oh-my-ami-rhode-island-energy-completes-three-year-smart-meter-installation-project/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Enverus acquires power sector consulting firm Grid Strategies",
+      "category": "RENEWABLE",
+      "date": "2026-12-16T16:43:35+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/enverus-acquires-power-sector-consulting-firm-grid-strategies/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "BAAJA meets AI demand without breaking the grid — now let’s make it create affordability",
       "category": "RENEWABLE",
       "date": "2026-12-16T14:56:44+00:00",
@@ -4802,5 +4818,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-16T16:48:05.401752+00:00"
+  "last_updated_utc": "2026-12-16T23:49:33.875911+00:00"
 }

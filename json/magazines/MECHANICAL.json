@@ -2,6 +2,14 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "A smorgasbord of text-to-CAD, agents, and more AI for engineers",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T20:45:47+00:00",
+      "url": "https://www.engineering.com/a-smorgasbord-of-text-to-cad-agents-and-more-ai-for-engineers/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "China Dominates Global Humanoid Robot Production",
       "category": "MECHANICAL",
       "date": "2026-12-16T14:50:00+00:00",
@@ -17306,5 +17314,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-16T16:48:05.401752+00:00"
+  "last_updated_utc": "2026-12-16T23:49:33.875911+00:00"
 }
