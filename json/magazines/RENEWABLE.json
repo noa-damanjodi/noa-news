@@ -2,6 +2,30 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
+      "category": "RENEWABLE",
+      "date": "2026-12-15T21:17:14+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "National Grid is seeking non-wires alternative solutions to relieve local distribution constraints",
+      "category": "RENEWABLE",
+      "date": "2026-12-15T20:17:05+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/distribution/national-grid-is-seeking-non-wires-alternative-solutions-to-relieve-local-distribution-constraints/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "What’s keeping Northeast utility executives up at night?",
+      "category": "RENEWABLE",
+      "date": "2026-12-15T15:02:00+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/whats-keeping-northeast-utility-executives-up-at-night/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "No settlement reached as regulators prepare to decide fate of Consumers Energy dam sale",
       "category": "RENEWABLE",
       "date": "2026-12-14T21:53:36+00:00",
@@ -4762,5 +4786,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-15T09:38:36.508609+00:00"
+  "last_updated_utc": "2026-12-16T05:39:15.286606+00:00"
 }

@@ -2,6 +2,22 @@
   "category": "INSTRUMENTATION",
   "items": [
     {
+      "title": "The age of resilience",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-15T19:29:45+00:00",
+      "url": "https://www.automationmag.com/the-age-of-resilience/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "CoLab’s AI-powered product development platform selected by CAE to advance hardware engineering",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-15T16:20:41+00:00",
+      "url": "https://www.automationmag.com/colabs-ai-powered-product-development-platform-selected-by-cae-to-advance-hardware-engineering/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
       "title": "Stellantis cancels Brampton plant sale in exchange for up to $477M in government aid",
       "category": "INSTRUMENTATION",
       "date": "2026-12-14T17:40:29+00:00",
@@ -3674,5 +3690,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-15T09:38:36.508609+00:00"
+  "last_updated_utc": "2026-12-16T05:39:15.286606+00:00"
 }

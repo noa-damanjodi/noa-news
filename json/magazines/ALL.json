@@ -2,6 +2,158 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
+      "category": "RENEWABLE",
+      "date": "2026-12-15T21:17:14+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-storage/battery/mele-kalikimaka-hawaii-grid-secures-3b-loan-commitment-from-doe-just-in-time-for-christmas/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "National Grid is seeking non-wires alternative solutions to relieve local distribution constraints",
+      "category": "RENEWABLE",
+      "date": "2026-12-15T20:17:05+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/distribution/national-grid-is-seeking-non-wires-alternative-solutions-to-relieve-local-distribution-constraints/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "The age of resilience",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-15T19:29:45+00:00",
+      "url": "https://www.automationmag.com/the-age-of-resilience/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Construction workers face frequent exposure to contaminants, data shows",
+      "category": "SAFETY",
+      "date": "2026-12-15T16:29:44+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/construction-workers-face-frequent-exposure-to-contaminants-data-shows/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "CoLab’s AI-powered product development platform selected by CAE to advance hardware engineering",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-15T16:20:41+00:00",
+      "url": "https://www.automationmag.com/colabs-ai-powered-product-development-platform-selected-by-cae-to-advance-hardware-engineering/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
+      "title": "Dalaroo engages Altris for Blue Lagoon REE assessment",
+      "category": "INDUSTRY",
+      "date": "2026-12-15T15:37:32+00:00",
+      "url": "https://www.mining-technology.com/news/dalaroo-engages-altris-blue-lagoon-assessment/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Element 25 appoints Qetra for Butcherbird expansion works",
+      "category": "INDUSTRY",
+      "date": "2026-12-15T15:37:21+00:00",
+      "url": "https://www.mining-technology.com/news/element-25-appoints-qetra-butcherbird-expansion/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Rocks’n’Futures launches mining technology discovery platform",
+      "category": "INDUSTRY",
+      "date": "2026-12-15T15:20:45+00:00",
+      "url": "https://www.mining-technology.com/news/rocksnfutures-launches-mining-technology-discovery-platform/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "FMCSA leader touts efforts on English proficiency enforcement and vetting ‘sham’ training schools",
+      "category": "SAFETY",
+      "date": "2026-12-15T15:08:33+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/fmcsa-leader-touts-efforts-on-english-proficiency-enforcement-and-vetting-sham-training-schools/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "What’s keeping Northeast utility executives up at night?",
+      "category": "RENEWABLE",
+      "date": "2026-12-15T15:02:00+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/whats-keeping-northeast-utility-executives-up-at-night/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "AI in PLM: new dimensions in disruption",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T14:50:03+00:00",
+      "url": "https://www.engineering.com/ai-in-plm-new-dimensions-in-disruption/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Feeling threatened by AI may drive workplace misconduct: study",
+      "category": "SAFETY",
+      "date": "2026-12-15T14:06:45+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/ai-threat-may-drive-workplace-misconduct-study/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Rosemount 105D panels support industrial liquid analysis",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T13:43:17+00:00",
+      "url": "https://www.engineering.com/rosemount-105d-panels-support-industrial-liquid-analysis/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "ABB invests $200 million to expand European production",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T10:54:19+00:00",
+      "url": "https://www.engineering.com/abb-invests-200-million-to-expand-european-production/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Xometry reports strong manufacturing growth across Texas",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T10:40:09+00:00",
+      "url": "https://www.engineering.com/xometry-reports-strong-manufacturing-growth-across-texas/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Rochester extends availability of Infineon HOTLink devices",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T10:34:33+00:00",
+      "url": "https://www.engineering.com/rochester-extends-availability-of-infineon-hotlink-devices/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "HP appoints former Intel CFO George Davis to its board",
+      "category": "MECHANICAL",
+      "date": "2026-12-15T10:27:11+00:00",
+      "url": "https://www.engineering.com/hp-appoints-former-intel-cfo-george-davis-to-its-board/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Aureka dispatches first concentrate shipment from Fiddlers Creek mine",
+      "category": "INDUSTRY",
+      "date": "2026-12-15T10:15:00+00:00",
+      "url": "https://www.mining-technology.com/news/aureka-dispatches-first-concentrate-fiddlers-creek/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Global Air Cylinder Wheels takes subscription model into Australian mine trial",
+      "category": "INDUSTRY",
+      "date": "2026-12-15T10:10:44+00:00",
+      "url": "https://www.mining-technology.com/news/global-air-cylinder-wheels-takes-subscription-model-into-australian-mine-trial/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Keysight supports accredited NG-eCall testing lab in Korea",
       "category": "MECHANICAL",
       "date": "2026-12-15T09:16:45+00:00",
@@ -60146,5 +60298,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-15T09:38:36.508609+00:00"
+  "last_updated_utc": "2026-12-16T05:39:15.286606+00:00"
 }
