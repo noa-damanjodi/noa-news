@@ -2,6 +2,22 @@
   "category": "SAFETY",
   "items": [
     {
+      "title": "CVSA study ties ELD tampering to higher crash and out-of-service rates",
+      "category": "SAFETY",
+      "date": "2026-12-16T15:26:08+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/cvsa-study-ties-eld-tampering-to-higher-crash-and-out-of-service-rates/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Stressful commutes may be hard on the heart",
+      "category": "SAFETY",
+      "date": "2026-12-16T15:10:30+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/stressful-commutes-may-be-hard-on-the-heart/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Construction workers face frequent exposure to contaminants, data shows",
       "category": "SAFETY",
       "date": "2026-12-15T16:29:44+00:00",
@@ -6546,5 +6562,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-16T05:39:15.286606+00:00"
+  "last_updated_utc": "2026-12-16T16:48:05.401752+00:00"
 }

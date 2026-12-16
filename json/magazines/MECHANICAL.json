@@ -2,6 +2,70 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "China Dominates Global Humanoid Robot Production",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T14:50:00+00:00",
+      "url": "https://www.engineering.com/china-dominates-global-humanoid-robot-production/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "ENCY Hyper 3 adds AI-assisted robot programming",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T13:45:05+00:00",
+      "url": "https://www.engineering.com/ency-hyper-3-adds-ai-assisted-robot-programming/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens adds headless development to Mendix",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T13:32:02+00:00",
+      "url": "https://www.engineering.com/siemens-adds-headless-development-to-mendix/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "AMD expands Hyperloom support to Radeon GPUs and Ryzen AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T11:41:03+00:00",
+      "url": "https://www.engineering.com/amd-expands-hyperloom-support-to-radeon-gpus-and-ryzen-ai/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Keysight named a Leader in Gartner’s agentic QA report",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T11:33:49+00:00",
+      "url": "https://www.engineering.com/keysight-named-a-leader-in-gartners-agentic-qa-report/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Honeywell partners with Binghamton University on data centers",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T11:28:22+00:00",
+      "url": "https://www.engineering.com/honeywell-partners-with-binghamton-university-on-data-centers/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Accenture advances Japan cybersecurity expansion with GSX deal",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T11:24:39+00:00",
+      "url": "https://www.engineering.com/accenture-advances-japan-cybersecurity-expansion-with-gsx-deal/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Rochester extends availability of Neuron processors",
+      "category": "MECHANICAL",
+      "date": "2026-12-16T07:44:31+00:00",
+      "url": "https://www.engineering.com/rochester-extends-availability-of-neuron-processors/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "AI in PLM: new dimensions in disruption",
       "category": "MECHANICAL",
       "date": "2026-12-15T14:50:03+00:00",
@@ -17242,5 +17306,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-16T05:39:15.286606+00:00"
+  "last_updated_utc": "2026-12-16T16:48:05.401752+00:00"
 }

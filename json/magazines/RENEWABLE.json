@@ -2,6 +2,22 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "BAAJA meets AI demand without breaking the grid — now let’s make it create affordability",
+      "category": "RENEWABLE",
+      "date": "2026-12-16T14:56:44+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/baaja-meets-ai-demand-without-breaking-the-grid-now-lets-make-it-create-affordability/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Inside ComEd’s response to landmark climate projections",
+      "category": "RENEWABLE",
+      "date": "2026-12-16T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/inside-comeds-response-to-landmark-climate-projections/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Mele Kalikimaka! Hawaii grid secures $3B loan commitment from DOE just in time for the holidays",
       "category": "RENEWABLE",
       "date": "2026-12-15T21:17:14+00:00",
@@ -4786,5 +4802,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-16T05:39:15.286606+00:00"
+  "last_updated_utc": "2026-12-16T16:48:05.401752+00:00"
 }
