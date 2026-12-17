@@ -2,6 +2,102 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Q&A: Veolia on why water stress is becoming a bigger risk for mining",
+      "category": "INDUSTRY",
+      "date": "2026-12-17T11:52:42+00:00",
+      "url": "https://www.mining-technology.com/interview/qa-veolia-on-why-water-stress-is-becoming-a-bigger-risk-for-mining/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Hexagon updates QUINDOS with CAD revision workflow",
+      "category": "MECHANICAL",
+      "date": "2026-12-17T11:39:53+00:00",
+      "url": "https://www.engineering.com/hexagon-updates-quindos-with-cad-revision-workflow/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "AAMC opens first U.S. site for aviation additive manufacturing",
+      "category": "MECHANICAL",
+      "date": "2026-12-17T11:30:27+00:00",
+      "url": "https://www.engineering.com/aamc-opens-first-u-s-site-for-aviation-additive-manufacturing/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "What will BAAJA mean for the energy sector in 2027?",
+      "category": "RENEWABLE",
+      "date": "2026-12-17T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/what-will-baaja-mean-for-the-energy-sector-in-2027/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "District Metals concludes Phase I drilling at Sweden’s Viken property",
+      "category": "INDUSTRY",
+      "date": "2026-12-17T10:33:09+00:00",
+      "url": "https://www.mining-technology.com/news/district-concludes-phase-i-drilling-swedens-viken/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens and GlobalFoundries advance eMRAM production testing",
+      "category": "MECHANICAL",
+      "date": "2026-12-17T09:00:10+00:00",
+      "url": "https://www.engineering.com/siemens-and-globalfoundries-advance-emram-production-testing/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Deloitte and AMD partner to accelerate enterprise AI adoption",
+      "category": "MECHANICAL",
+      "date": "2026-12-17T08:41:30+00:00",
+      "url": "https://www.engineering.com/deloitte-and-amd-partner-to-accelerate-enterprise-ai-adoption/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Octave expands AI capabilities in Reliance NXG QMS",
+      "category": "MECHANICAL",
+      "date": "2026-12-17T08:38:16+00:00",
+      "url": "https://www.engineering.com/octave-expands-ai-capabilities-in-reliance-nxg-qms/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Hindalco, Rio Tinto explore Mahan smelting JV in India",
+      "category": "INDUSTRY",
+      "date": "2026-12-17T07:57:21+00:00",
+      "url": "https://www.mining-technology.com/news/hindalco-rio-tinto-mahan-smelting-jv-india/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "First Majestic to acquire Endeavour Silver in $2.6bn deal",
+      "category": "INDUSTRY",
+      "date": "2026-12-17T07:57:14+00:00",
+      "url": "https://www.mining-technology.com/news/first-majestic-to-acquire-endeavour-2-6bn-deal/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser and TI release AI data center eBook",
+      "category": "MECHANICAL",
+      "date": "2026-12-17T07:27:52+00:00",
+      "url": "https://www.engineering.com/mouser-and-ti-release-ai-data-center-ebook/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Honeywell and Borouge expand AI collaboration for global sites",
+      "category": "MECHANICAL",
+      "date": "2026-12-17T06:48:14+00:00",
+      "url": "https://www.engineering.com/honeywell-and-borouge-expand-ai-collaboration-for-global-sites/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
       "title": "Safe driving keeps the holidays happy, NSC says",
       "category": "SAFETY",
       "date": "2026-12-16T22:00:27+00:00",
@@ -60522,5 +60618,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-17T04:57:39.084485+00:00"
+  "last_updated_utc": "2026-12-17T12:32:59.803471+00:00"
 }
