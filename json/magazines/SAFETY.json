@@ -2,9 +2,33 @@
   "category": "SAFETY",
   "items": [
     {
+      "title": "Chemical Safety Board discusses recent actions, recommendations and reporting rule",
+      "category": "SAFETY",
+      "date": "2026-12-17T18:14:57+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/chemical-safety-board-discusses-recent-actions-recommendations-and-reporting-rule/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "New video for tower workers focuses on FMCSA basics",
+      "category": "SAFETY",
+      "date": "2026-12-17T15:21:58+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/fmcsa-basics-focus-of-new-tower-worker-video/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Arkansas researchers to study osteoarthritis, common in ‘physically demanding careers’",
+      "category": "SAFETY",
+      "date": "2026-12-17T15:20:49+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/arkansas-researchers-to-study-osteoarthritis-common-in-physically-demanding-careers/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Safe driving keeps the holidays happy, NSC says",
       "category": "SAFETY",
-      "date": "2026-12-16T22:00:27+00:00",
+      "date": "2026-12-17T15:05:27+00:00",
       "url": "https://www.safetyandhealthmagazine.com/safe-driving-keeps-the-holidays-happy-nsc-says/",
       "source": "Safety+Health Magazine",
       "type": "magazine"
@@ -6578,5 +6602,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-17T12:32:59.803471+00:00"
+  "last_updated_utc": "2026-12-17T21:51:35.355304+00:00"
 }

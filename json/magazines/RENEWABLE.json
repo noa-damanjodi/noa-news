@@ -2,6 +2,22 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Fervo gets a $4.3B DOE loan commitment for world’s largest enhanced geothermal project",
+      "category": "RENEWABLE",
+      "date": "2026-12-17T15:37:00+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/fervo-gets-a-4-3b-doe-loan-commitment-for-worlds-largest-enhanced-geothermal-project/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Another EPC shares details of its dalliance with AI-powered construction robots",
+      "category": "RENEWABLE",
+      "date": "2026-12-17T13:43:11+00:00",
+      "url": "https://www.renewableenergyworld.com/solar/utility-scale/another-epc-shares-details-of-its-dalliance-with-ai-powered-construction-robots/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "What will BAAJA mean for the energy sector in 2027?",
       "category": "RENEWABLE",
       "date": "2026-12-17T11:00:00+00:00",
@@ -4826,5 +4842,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-17T12:32:59.803471+00:00"
+  "last_updated_utc": "2026-12-17T21:51:35.355304+00:00"
 }

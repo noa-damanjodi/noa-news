@@ -2,6 +2,22 @@
   "category": "INDUSTRY",
   "items": [
     {
+      "title": "Metso agrees to acquire TOMRA Mining business",
+      "category": "INDUSTRY",
+      "date": "2026-12-17T12:52:21+00:00",
+      "url": "https://www.mining-technology.com/news/metso-to-acquire-tomra-mining-business/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Copper Quest expands Alpine Gold Project with mine acquisition",
+      "category": "INDUSTRY",
+      "date": "2026-12-17T12:51:47+00:00",
+      "url": "https://www.mining-technology.com/news/copper-quest-expands-alpine-gold-project/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Q&A: Veolia on why water stress is becoming a bigger risk for mining",
       "category": "INDUSTRY",
       "date": "2026-12-17T11:52:42+00:00",
@@ -11594,5 +11610,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-17T12:32:59.803471+00:00"
+  "last_updated_utc": "2026-12-17T21:51:35.355304+00:00"
 }
