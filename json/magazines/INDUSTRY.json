@@ -2,6 +2,30 @@
   "category": "INDUSTRY",
   "items": [
     {
+      "title": "i-80 Gold study outlines maiden reserves at Cove project in US",
+      "category": "INDUSTRY",
+      "date": "2026-12-18T09:41:48+00:00",
+      "url": "https://www.mining-technology.com/news/i-80-gold-maiden-reserves-cove-project-us/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "LibertyStream, Mercuria sign US lithium offtake agreement",
+      "category": "INDUSTRY",
+      "date": "2026-12-18T08:11:26+00:00",
+      "url": "https://www.mining-technology.com/news/libertystream-mercuria-sign-lithium-offtake-agreement/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Ankh finds five copper-gold targets at Wadi Dara project in Egypt",
+      "category": "INDUSTRY",
+      "date": "2026-12-18T08:10:43+00:00",
+      "url": "https://www.mining-technology.com/news/ankh-finds-five-copper-gold-targets-wadi-dara/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Metso agrees to acquire TOMRA Mining business",
       "category": "INDUSTRY",
       "date": "2026-12-17T12:52:21+00:00",
@@ -11610,5 +11634,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-18T04:21:07.373494+00:00"
+  "last_updated_utc": "2026-12-18T12:07:37.698841+00:00"
 }

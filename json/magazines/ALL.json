@@ -2,6 +2,118 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Strategic procurement for renewable energy: Four lessons on how supply chain strategy drives project economics",
+      "category": "RENEWABLE",
+      "date": "2026-12-18T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/new-project-development/strategic-procurement-for-renewable-energy-four-lessons-on-how-supply-chain-strategy-drives-project-economics/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Surya Roshni Cuts Annual Carbon Emissions by 6,500 Tonnes Through Clean Energy and Process Innovation on National Energy Conservation Day 2026",
+      "category": "ELECTRICAL",
+      "date": "2026-12-18T10:10:34+00:00",
+      "url": "https://www.electricalindia.in/surya-roshni-cuts-annual-carbon-emissions-by-6500-tonnes-through-clean-energy-and-process-innovation-on-national-energy-conservation-day-2026/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens brings Innexis ANA software to Google Cloud",
+      "category": "MECHANICAL",
+      "date": "2026-12-18T10:06:06+00:00",
+      "url": "https://www.engineering.com/siemens-brings-innexis-ana-software-to-google-cloud/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Deloitte acquires Thinktiv to expand private equity services",
+      "category": "MECHANICAL",
+      "date": "2026-12-18T09:50:56+00:00",
+      "url": "https://www.engineering.com/deloitte-acquires-thinktiv-to-expand-private-equity-services/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Emerson and SOCAR sign strategic cooperation agreement",
+      "category": "MECHANICAL",
+      "date": "2026-12-18T09:42:56+00:00",
+      "url": "https://www.engineering.com/emerson-and-socar-sign-strategic-cooperation-agreement/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "i-80 Gold study outlines maiden reserves at Cove project in US",
+      "category": "INDUSTRY",
+      "date": "2026-12-18T09:41:48+00:00",
+      "url": "https://www.mining-technology.com/news/i-80-gold-maiden-reserves-cove-project-us/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Keysight opens EU Cyber Resilience Act certification body",
+      "category": "MECHANICAL",
+      "date": "2026-12-18T09:34:16+00:00",
+      "url": "https://www.engineering.com/keysight-opens-eu-cyber-resilience-act-certification-body/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "Honeywell launches BIOSIV adsorbent for biogas upgrading",
+      "category": "MECHANICAL",
+      "date": "2026-12-18T09:25:36+00:00",
+      "url": "https://www.engineering.com/honeywell-launches-biosiv-adsorbent-for-biogas-upgrading/",
+      "source": "Engineering.com",
+      "type": "magazine"
+    },
+    {
+      "title": "LibertyStream, Mercuria sign US lithium offtake agreement",
+      "category": "INDUSTRY",
+      "date": "2026-12-18T08:11:26+00:00",
+      "url": "https://www.mining-technology.com/news/libertystream-mercuria-sign-lithium-offtake-agreement/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Ankh finds five copper-gold targets at Wadi Dara project in Egypt",
+      "category": "INDUSTRY",
+      "date": "2026-12-18T08:10:43+00:00",
+      "url": "https://www.mining-technology.com/news/ankh-finds-five-copper-gold-targets-wadi-dara/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "FACE Report: Paper mill operator crushed in packaging machine",
+      "category": "SAFETY",
+      "date": "2026-12-18T06:31:05+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/face-report-paper-mill-operator-crushed-in-packaging-machine/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Protect skin from contact dermatitis",
+      "category": "SAFETY",
+      "date": "2026-12-18T06:30:27+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/protect-skin-from-contact-dermatitis/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "How to handle freeze-thaw hazards on jobsites",
+      "category": "SAFETY",
+      "date": "2026-12-18T06:30:17+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/how-to-handle-freeze-thaw-hazards-on-jobsites/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Six steps to safety in the new year",
+      "category": "SAFETY",
+      "date": "2026-12-18T06:30:12+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/six-steps-to-safety-in-the-new-year/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "The future of additive manufacturing is footwear",
       "category": "MECHANICAL",
       "date": "2026-12-17T18:40:31+00:00",
@@ -60682,5 +60794,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-18T04:21:07.373494+00:00"
+  "last_updated_utc": "2026-12-18T12:07:37.698841+00:00"
 }
