@@ -2,6 +2,14 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "When one charging session costs $2,000: A field case study in EV charging demand charges",
+      "category": "RENEWABLE",
+      "date": "2026-12-21T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/electric-vehicle/ev-charging/when-one-charging-session-costs-2000-a-field-case-study-in-ev-charging-demand-charges/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Data centers, distributed energy, cyberattacks, and more: Here’s what the energy industry is expecting in 2027",
       "category": "RENEWABLE",
       "date": "2026-12-18T21:06:46+00:00",
@@ -4866,5 +4874,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-21T04:28:20.072983+00:00"
+  "last_updated_utc": "2026-12-21T14:29:31.870628+00:00"
 }
