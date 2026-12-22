@@ -2,6 +2,14 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "How are DERs, AI, and distribution planning evolving with the grid of today and shaping it for tomorrow?",
+      "category": "RENEWABLE",
+      "date": "2026-12-22T17:57:36+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/how-are-ders-ai-and-distribution-planning-evolving-with-the-grid-of-today-and-shaping-it-for-tomorrow/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?",
       "category": "RENEWABLE",
       "date": "2026-12-22T11:00:00+00:00",
@@ -4882,5 +4890,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-22T13:37:57.292833+00:00"
+  "last_updated_utc": "2026-12-22T22:48:45.416186+00:00"
 }
