@@ -2,6 +2,78 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Philippine mining projects linked to Reform UK donor face Indigenous rights allegations",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T18:44:03+00:00",
+      "url": "https://www.mining-technology.com/news/philippine-mining-projects-linked-to-reform-uk-donor-face-indigenous-rights-allegations/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Mining in 2026: the trends that shaped the sector",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T16:37:03+00:00",
+      "url": "https://www.mining-technology.com/features/mining-in-2026-the-trends-that-shaped-the-sector/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Fatal explosion prompts call for increased awareness on combustible dust",
+      "category": "SAFETY",
+      "date": "2026-12-23T15:54:27+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/fatal-explosion-prompts-call-for-increased-awareness-on-combustible-dust/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "A primer on additive manufacturing standards in aerospace",
+      "category": "MECHANICAL",
+      "date": "2026-12-23T15:00:00+00:00",
+      "url": "https://www.engineering.com/a-primer-on-additive-manufacturing-standards-in-aerospace/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Michigan emphasis program aimed at preventing contact-related deaths",
+      "category": "SAFETY",
+      "date": "2026-12-23T14:36:16+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/michigan-emphasis-program-aimed-at-preventing-contact-related-deaths/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Siemens, Georgia Tech launch digital engineering credential",
+      "category": "MECHANICAL",
+      "date": "2026-12-23T13:52:15+00:00",
+      "url": "https://www.engineering.com/siemens-georgia-tech-launch-digital-engineering-credential/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Honeywell to support UK biomass-to-renewable fuel project",
+      "category": "MECHANICAL",
+      "date": "2026-12-23T13:21:45+00:00",
+      "url": "https://www.engineering.com/honeywell-to-support-uk-biomass-to-renewable-fuel-project/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Dateline secures $250m financing commitment from Trafigura",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T12:22:29+00:00",
+      "url": "https://www.mining-technology.com/news/dateline-250m-financing-commitment-trafigura/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Clara completes 1,151m drilling programme at Harrington",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T12:22:15+00:00",
+      "url": "https://www.mining-technology.com/news/clara-completes-1151m-drilling-harrington/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "Keysight and NVIDIA demonstrate agentic AI for 6G research",
       "category": "MECHANICAL",
       "date": "2026-12-23T11:35:43+00:00",
@@ -61354,5 +61426,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-23T13:15:23.290746+00:00"
+  "last_updated_utc": "2026-12-23T22:38:42.840099+00:00"
 }
