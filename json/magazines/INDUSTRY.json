@@ -2,6 +2,22 @@
   "category": "INDUSTRY",
   "items": [
     {
+      "title": "Hi-View obtains drill permits for three properties in BC",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T07:43:12+00:00",
+      "url": "https://www.mining-technology.com/news/hi-view-drill-permits-three-properties-bc/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Trump imposes 100% tariff on imports of anthracite coal in US",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T05:40:13+00:00",
+      "url": "https://www.mining-technology.com/news/trump-100-tariff-anthracite-coal/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "New report showcases key topics and trends shaping 2027’s mining industry",
       "category": "INDUSTRY",
       "date": "2026-12-22T16:29:40+00:00",
@@ -11778,5 +11794,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-23T05:07:23.048955+00:00"
+  "last_updated_utc": "2026-12-23T13:15:23.290746+00:00"
 }

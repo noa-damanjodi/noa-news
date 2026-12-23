@@ -2,6 +2,22 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Keysight and NVIDIA demonstrate agentic AI for 6G research",
+      "category": "MECHANICAL",
+      "date": "2026-12-23T11:35:43+00:00",
+      "url": "https://www.engineering.com/keysight-and-nvidia-demonstrate-agentic-ai-for-6g-research/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Bluebeam Revu adds Arabic markup support",
+      "category": "MECHANICAL",
+      "date": "2026-12-23T09:54:36+00:00",
+      "url": "https://www.engineering.com/bluebeam-revu-adds-arabic-markup-support/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
       "title": "The missing layer between quantum computers and real business value",
       "category": "MECHANICAL",
       "date": "2026-12-22T14:00:00+00:00",
@@ -17514,5 +17530,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-23T05:07:23.048955+00:00"
+  "last_updated_utc": "2026-12-23T13:15:23.290746+00:00"
 }

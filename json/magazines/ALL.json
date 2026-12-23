@@ -2,6 +2,38 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Keysight and NVIDIA demonstrate agentic AI for 6G research",
+      "category": "MECHANICAL",
+      "date": "2026-12-23T11:35:43+00:00",
+      "url": "https://www.engineering.com/keysight-and-nvidia-demonstrate-agentic-ai-for-6g-research/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Bluebeam Revu adds Arabic markup support",
+      "category": "MECHANICAL",
+      "date": "2026-12-23T09:54:36+00:00",
+      "url": "https://www.engineering.com/bluebeam-revu-adds-arabic-markup-support/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Hi-View obtains drill permits for three properties in BC",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T07:43:12+00:00",
+      "url": "https://www.mining-technology.com/news/hi-view-drill-permits-three-properties-bc/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Trump imposes 100% tariff on imports of anthracite coal in US",
+      "category": "INDUSTRY",
+      "date": "2026-12-23T05:40:13+00:00",
+      "url": "https://www.mining-technology.com/news/trump-100-tariff-anthracite-coal/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
       "title": "How are DERs, AI, and distribution planning evolving with the grid of today and shaping it for tomorrow?",
       "category": "RENEWABLE",
       "date": "2026-12-22T17:57:36+00:00",
@@ -3682,6 +3714,14 @@
       "type": "magazine"
     },
     {
+      "title": "Power Transformers for a Stronger Grid",
+      "category": "ELECTRICAL",
+      "date": "2026-11-20T06:47:46+00:00",
+      "url": "https://www.electricalindia.in/power-transformers-for-a-stronger-grid/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Safe handling and moving of drywall",
       "category": "SAFETY",
       "date": "2026-11-20T06:00:52+00:00",
@@ -4386,6 +4426,30 @@
       "type": "magazine"
     },
     {
+      "title": "Macquarie and Blueleaf Sign Solar PPAs with Microsoft",
+      "category": "ELECTRICAL",
+      "date": "2026-11-15T06:36:36+00:00",
+      "url": "https://www.electricalindia.in/macquarie-and-blueleaf-sign-solar-ppas-with-microsoft/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "AEP, X-energy and Amazon Assess Nuclear Project",
+      "category": "ELECTRICAL",
+      "date": "2026-11-15T06:35:08+00:00",
+      "url": "https://www.electricalindia.in/aep-x-energy-and-amazon-assess-nuclear-project/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "ABB and Mitsubishi Electric Form Joint Venture",
+      "category": "ELECTRICAL",
+      "date": "2026-11-15T06:26:39+00:00",
+      "url": "https://www.electricalindia.in/abb-and-mitsubishi-electric-form-joint-venture/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Electric cooperatives detail first steps of DERMS implementation",
       "category": "RENEWABLE",
       "date": "2026-11-13T21:35:05+00:00",
@@ -4711,6 +4775,30 @@
       "date": "2026-11-12T07:12:58+00:00",
       "url": "https://www.mining-technology.com/news/altius-to-acquire-tnr-gold-86m-deal/",
       "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "JSW Energy Expands Installed Capacity to 15.1 GW",
+      "category": "ELECTRICAL",
+      "date": "2026-11-12T06:13:52+00:00",
+      "url": "https://www.electricalindia.in/jsw-energy-expands-installed-capacity-to-15-1-gw/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Vikram Solar Secures NLC India Module Order",
+      "category": "ELECTRICAL",
+      "date": "2026-11-12T06:12:23+00:00",
+      "url": "https://www.electricalindia.in/vikram-solar-secures-nlc-india-module-order/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "ReNew Secures $100 Million FMO Financing",
+      "category": "ELECTRICAL",
+      "date": "2026-11-12T06:05:23+00:00",
+      "url": "https://www.electricalindia.in/renew-secures-100-million-fmo-financing/",
+      "source": "Electrical India Magazine",
       "type": "magazine"
     },
     {
@@ -61266,5 +61354,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-23T05:07:23.048955+00:00"
+  "last_updated_utc": "2026-12-23T13:15:23.290746+00:00"
 }
