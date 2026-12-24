@@ -2,6 +2,14 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "Could floating offshore data centers fix the siting problem? — This Week in Cleantech",
+      "category": "RENEWABLE",
+      "date": "2026-12-23T23:42:46+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/could-floating-offshore-data-centers-fix-the-siting-problem-this-week-in-cleantech/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "How are DERs, AI, and distribution planning evolving with the grid of today and shaping it for tomorrow?",
       "category": "RENEWABLE",
       "date": "2026-12-22T17:57:36+00:00",
@@ -4890,5 +4898,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-23T22:38:42.840099+00:00"
+  "last_updated_utc": "2026-12-24T05:13:53.245256+00:00"
 }
