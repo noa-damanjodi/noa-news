@@ -26,10 +26,42 @@
       "type": "magazine"
     },
     {
+      "title": "TTP offers Galvanized Transformer Radiators for Longevity",
+      "category": "ELECTRICAL",
+      "date": "2026-11-22T07:01:31+00:00",
+      "url": "https://www.electricalindia.in/ttp-offers-galvanized-transformer-radiators-for-longevity/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Power Transformers for a Stronger Grid",
       "category": "ELECTRICAL",
       "date": "2026-11-20T06:47:46+00:00",
       "url": "https://www.electricalindia.in/power-transformers-for-a-stronger-grid/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Circuit Breakers Protecting Power Systems",
+      "category": "ELECTRICAL",
+      "date": "2026-11-20T04:53:27+00:00",
+      "url": "https://www.electricalindia.in/circuit-breakers-protecting-power-systems/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "BESS Integration for Flexible Operation",
+      "category": "ELECTRICAL",
+      "date": "2026-11-20T04:16:59+00:00",
+      "url": "https://www.electricalindia.in/bess-integration-for-flexible-operation/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Gensets at the Crossroads",
+      "category": "ELECTRICAL",
+      "date": "2026-11-20T02:08:02+00:00",
+      "url": "https://www.electricalindia.in/gensets-at-the-crossroads/",
       "source": "Electrical India Magazine",
       "type": "magazine"
     },
@@ -3226,5 +3258,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-28T05:10:11.213018+00:00"
+  "last_updated_utc": "2026-12-28T15:46:53.237008+00:00"
 }

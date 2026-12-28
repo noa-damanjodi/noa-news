@@ -2,6 +2,126 @@
   "category": "ALL",
   "items": [
     {
+      "title": "INPEX to deploy Cognite industrial AI at Ichthys LNG in 2027",
+      "category": "MECHANICAL",
+      "date": "2026-12-28T12:03:40+00:00",
+      "url": "https://www.engineering.com/inpex-to-deploy-cognite-industrial-ai-at-ichthys-lng-in-2027/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Advantech retains fourth place in Taiwan global brand ranking",
+      "category": "MECHANICAL",
+      "date": "2026-12-28T11:52:02+00:00",
+      "url": "https://www.engineering.com/advantech-retains-fourth-place-in-taiwan-global-brand-ranking/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "How storm restoration could help close the lineworker shortage",
+      "category": "RENEWABLE",
+      "date": "2026-12-28T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/power-grid/outage-management/how-storm-restoration-could-help-close-the-lineworker-shortage/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "Leading safety during mergers & acquisitions",
+      "category": "SAFETY",
+      "date": "2026-12-28T09:00:28+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/leading-safety-during-mergers-acquisitions/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "The 2027 edition of ‘OSHA’s most interesting cases’",
+      "category": "SAFETY",
+      "date": "2026-12-28T09:00:18+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/the-2027-edition-of-oshas-most-interesting-cases/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Work safely in the cold",
+      "category": "SAFETY",
+      "date": "2026-12-28T09:00:04+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/work-safely-in-the-cold/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Japan to invest $2.3bn in rare earth extraction off Minamitori Island",
+      "category": "INDUSTRY",
+      "date": "2026-12-28T07:36:30+00:00",
+      "url": "https://www.mining-technology.com/news/japan-invest-2-3bn-rare-earth-extraction/",
+      "source": "Mining Technology",
+      "type": "magazine"
+    },
+    {
+      "title": "Sustainability’s role in high-vis apparel",
+      "category": "SAFETY",
+      "date": "2026-12-28T07:31:52+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/sustainabilitys-role-in-high-vis-apparel-3/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Employee engagement",
+      "category": "SAFETY",
+      "date": "2026-12-28T07:31:47+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/employee-engagement/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Hand injury prevention",
+      "category": "SAFETY",
+      "date": "2026-12-28T07:31:47+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/hand-injury-prevention/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Leather work gloves",
+      "category": "SAFETY",
+      "date": "2026-12-28T07:31:41+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/leather-work-gloves/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Workplace exposures",
+      "category": "SAFETY",
+      "date": "2026-12-28T07:31:19+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/workplace-exposures/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Understanding HAVS",
+      "category": "SAFETY",
+      "date": "2026-12-28T07:30:39+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/understanding-havs/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Portable gas detector performance",
+      "category": "SAFETY",
+      "date": "2026-12-28T07:30:01+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/portable-gas-detector-performance/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "ENCY Tuner 3.3 adds touchscreen controls and GPU simulation",
+      "category": "MECHANICAL",
+      "date": "2026-12-28T07:26:46+00:00",
+      "url": "https://www.engineering.com/ency-tuner-3-3-adds-touchscreen-controls-and-gpu-simulation/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
       "title": "Is swerving to avoid an animal on the road riskier than hitting it?",
       "category": "SAFETY",
       "date": "2026-12-26T06:00:01+00:00",
@@ -3706,6 +3826,14 @@
       "type": "magazine"
     },
     {
+      "title": "TTP offers Galvanized Transformer Radiators for Longevity",
+      "category": "ELECTRICAL",
+      "date": "2026-11-22T07:01:31+00:00",
+      "url": "https://www.electricalindia.in/ttp-offers-galvanized-transformer-radiators-for-longevity/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Webinar examines strategies for preventing struck-by incidents in construction",
       "category": "SAFETY",
       "date": "2026-11-20T20:42:23+00:00",
@@ -3863,6 +3991,30 @@
       "date": "2026-11-20T06:00:06+00:00",
       "url": "https://www.safetyandhealthmagazine.com/help-prevent-coyote-encounters/",
       "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Circuit Breakers Protecting Power Systems",
+      "category": "ELECTRICAL",
+      "date": "2026-11-20T04:53:27+00:00",
+      "url": "https://www.electricalindia.in/circuit-breakers-protecting-power-systems/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "BESS Integration for Flexible Operation",
+      "category": "ELECTRICAL",
+      "date": "2026-11-20T04:16:59+00:00",
+      "url": "https://www.electricalindia.in/bess-integration-for-flexible-operation/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Gensets at the Crossroads",
+      "category": "ELECTRICAL",
+      "date": "2026-11-20T02:08:02+00:00",
+      "url": "https://www.electricalindia.in/gensets-at-the-crossroads/",
+      "source": "Electrical India Magazine",
       "type": "magazine"
     },
     {
@@ -61466,5 +61618,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-28T05:10:11.213018+00:00"
+  "last_updated_utc": "2026-12-28T15:46:53.237008+00:00"
 }
