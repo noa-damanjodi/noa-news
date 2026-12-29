@@ -2,6 +2,22 @@
   "category": "SAFETY",
   "items": [
     {
+      "title": "Measuring What Matters: Serious Injury Potential at Scale",
+      "category": "SAFETY",
+      "date": "2026-12-29T14:22:38+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/measuring-what-matters-serious-injury-potential-at-scale/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "New open access book explores ergonomics in robotics",
+      "category": "SAFETY",
+      "date": "2026-12-29T13:53:39+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/new-open-access-book-explores-ergonomics-in-robotics/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Leading safety during mergers & acquisitions",
       "category": "SAFETY",
       "date": "2026-12-28T09:00:28+00:00",
@@ -6850,5 +6866,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-29T01:32:53.481820+00:00"
+  "last_updated_utc": "2026-12-29T14:40:33.362321+00:00"
 }

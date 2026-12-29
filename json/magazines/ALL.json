@@ -2,6 +2,46 @@
   "category": "ALL",
   "items": [
     {
+      "title": "Measuring What Matters: Serious Injury Potential at Scale",
+      "category": "SAFETY",
+      "date": "2026-12-29T14:22:38+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/measuring-what-matters-serious-injury-potential-at-scale/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "New open access book explores ergonomics in robotics",
+      "category": "SAFETY",
+      "date": "2026-12-29T13:53:39+00:00",
+      "url": "https://www.safetyandhealthmagazine.com/new-open-access-book-explores-ergonomics-in-robotics/",
+      "source": "Safety+Health Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "The hidden supply chain challenges facing the energy sector",
+      "category": "RENEWABLE",
+      "date": "2026-12-29T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/the-hidden-supply-chain-challenges-facing-the-energy-sector/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
+      "title": "SimuTech ranks #13 on the 2026 Greater Rochester Chamber Top 100 list",
+      "category": "MECHANICAL",
+      "date": "2026-12-29T10:54:23+00:00",
+      "url": "https://www.engineering.com/simutech-ranks-13-on-the-2026-greater-rochester-chamber-top-100-list/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "IEEE and UNDP partner to help communities navigate responsible AI",
+      "category": "MECHANICAL",
+      "date": "2026-12-29T10:02:23+00:00",
+      "url": "https://www.engineering.com/ieee-and-undp-partner-to-help-communities-navigate-responsible-ai/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
       "title": "INPEX to deploy Cognite industrial AI at Ichthys LNG in 2027",
       "category": "MECHANICAL",
       "date": "2026-12-28T12:03:40+00:00",
@@ -3370,6 +3410,46 @@
       "type": "magazine"
     },
     {
+      "title": "Infra-Red Video Thermometer Model  KM-IRLVD-1000 & KM-IRLVD-2200",
+      "category": "ELECTRICAL",
+      "date": "2026-11-25T06:28:16+00:00",
+      "url": "https://www.electricalindia.in/infra-red-video-thermometer-model-km-irlvd-1000-km-irlvd-2200-2/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Hitachi Energy invests $479 million CAD to bring critical transformer manufacturing capability to Canada",
+      "category": "ELECTRICAL",
+      "date": "2026-11-25T06:25:49+00:00",
+      "url": "https://www.electricalindia.in/hitachi-energy-invests-479-million-cad-to-bring-critical-transformer-manufacturing-capability-to-canada/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "IGBT Rectifiers: What Changes When a Plating Line Moves off the Old Oil-Cooled Machine",
+      "category": "ELECTRICAL",
+      "date": "2026-11-25T06:20:54+00:00",
+      "url": "https://www.electricalindia.in/igbt-rectifiers-what-changes-when-a-plating-line-moves-off-the-old-oil-cooled-machine/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Introducing the New testo 862",
+      "category": "ELECTRICAL",
+      "date": "2026-11-25T06:07:36+00:00",
+      "url": "https://www.electricalindia.in/introducing-the-new-testo-862/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "INSIDE THE EV CHARGING CABLE MARKET",
+      "category": "ELECTRICAL",
+      "date": "2026-11-25T06:03:03+00:00",
+      "url": "https://www.electricalindia.in/inside-the-ev-charging-cable-market/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
       "title": "Why the future of energy belongs to the lived experience, with Jessica O. Matthews",
       "category": "RENEWABLE",
       "date": "2026-11-24T21:06:38+00:00",
@@ -3830,6 +3910,14 @@
       "category": "ELECTRICAL",
       "date": "2026-11-22T07:01:31+00:00",
       "url": "https://www.electricalindia.in/ttp-offers-galvanized-transformer-radiators-for-longevity/",
+      "source": "Electrical India Magazine",
+      "type": "magazine"
+    },
+    {
+      "title": "Making India Flexibility-Ready",
+      "category": "ELECTRICAL",
+      "date": "2026-11-22T05:42:25+00:00",
+      "url": "https://www.electricalindia.in/making-india-flexibility-ready/",
       "source": "Electrical India Magazine",
       "type": "magazine"
     },
@@ -61618,5 +61706,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-29T01:32:53.481820+00:00"
+  "last_updated_utc": "2026-12-29T14:40:33.362321+00:00"
 }
