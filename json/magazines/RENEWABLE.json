@@ -2,6 +2,14 @@
   "category": "RENEWABLE",
   "items": [
     {
+      "title": "The Energy Community Bonus Credit: Are we defining brownfields too narrowly?",
+      "category": "RENEWABLE",
+      "date": "2026-12-30T11:00:00+00:00",
+      "url": "https://www.renewableenergyworld.com/energy-business/policy-and-regulation/the-energy-community-bonus-credit-are-we-defining-brownfields-too-narrowly/",
+      "source": "Factor This™",
+      "type": "magazine"
+    },
+    {
       "title": "The hidden supply chain challenges facing the energy sector",
       "category": "RENEWABLE",
       "date": "2026-12-29T11:00:00+00:00",
@@ -4914,5 +4922,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-30T05:22:29.342563+00:00"
+  "last_updated_utc": "2026-12-30T13:47:25.683213+00:00"
 }

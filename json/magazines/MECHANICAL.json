@@ -2,6 +2,30 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Mouser offers Diodes automotive 3D magnetic Hall sensor",
+      "category": "MECHANICAL",
+      "date": "2026-12-30T10:18:52+00:00",
+      "url": "https://www.engineering.com/mouser-offers-diodes-automotive-3d-magnetic-hall-sensor/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Mouser offers Nordic nRF54LS05 DK development kit",
+      "category": "MECHANICAL",
+      "date": "2026-12-30T09:56:01+00:00",
+      "url": "https://www.engineering.com/mouser-offers-nordic-nrf54ls05-dk-development-kit/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
+      "title": "Rochester extends lifecycle support for NXP Power Architecture processors",
+      "category": "MECHANICAL",
+      "date": "2026-12-30T07:49:55+00:00",
+      "url": "https://www.engineering.com/rochester-extends-lifecycle-support-for-nxp-power-architecture-processors/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
       "title": "One more AI engineering platform to close out 2026",
       "category": "MECHANICAL",
       "date": "2026-12-29T16:07:37+00:00",
@@ -17610,5 +17634,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-30T05:22:29.342563+00:00"
+  "last_updated_utc": "2026-12-30T13:47:25.683213+00:00"
 }
