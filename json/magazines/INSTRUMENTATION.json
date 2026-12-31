@@ -2,6 +2,14 @@
   "category": "INSTRUMENTATION",
   "items": [
     {
+      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada’s forecast",
+      "category": "INSTRUMENTATION",
+      "date": "2026-12-30T14:59:06+00:00",
+      "url": "https://www.automationmag.com/economy-rebounds-in-october-but-q4-is-tracking-below-bank-of-canadas-forecast/",
+      "source": "Manufacturing AUTOMATION",
+      "type": "magazine"
+    },
+    {
       "title": "Sync Robotics receives $765,000 investment from PacifiCan",
       "category": "INSTRUMENTATION",
       "date": "2026-12-29T18:07:27+00:00",
@@ -3730,5 +3738,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2026-12-31T05:24:58.308840+00:00"
+  "last_updated_utc": "2026-12-31T13:59:22.597886+00:00"
 }
