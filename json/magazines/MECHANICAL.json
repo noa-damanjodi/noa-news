@@ -2,6 +2,14 @@
   "category": "MECHANICAL",
   "items": [
     {
+      "title": "Choosing PCB Software That Grows with Your Design Skills",
+      "category": "MECHANICAL",
+      "date": "2027-01-01T08:00:00+00:00",
+      "url": "https://www.engineering.com/choosing-pcb-software-that-grows-with-your-design-skills/",
+      "source": "Engineering.com®",
+      "type": "magazine"
+    },
+    {
       "title": "Rochester extends lifecycle support for NXP QorIQ processors",
       "category": "MECHANICAL",
       "date": "2026-12-31T07:23:44+00:00",
@@ -17650,5 +17658,5 @@
       "type": "magazine"
     }
   ],
-  "last_updated_utc": "2027-01-01T05:45:48.405302+00:00"
+  "last_updated_utc": "2027-01-01T14:38:50.426772+00:00"
 }
